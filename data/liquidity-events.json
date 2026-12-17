@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T00:59:19.189Z",
+  "generatedAt": "2026-12-17T22:57:21.085Z",
   "lookbackDays": 30,
   "enrichment": "off (no ANTHROPIC_API_KEY secret set)",
   "sources": [
     {
       "id": "founder-exit",
       "ok": true,
-      "count": 79
+      "count": 80
     },
     {
       "id": "trade-sale",
@@ -16,7 +16,7 @@
     {
       "id": "private-equity",
       "ok": true,
-      "count": 58
+      "count": 54
     },
     {
       "id": "pe-firms",
@@ -36,32 +36,32 @@
     {
       "id": "ipo",
       "ok": true,
-      "count": 56
+      "count": 58
     },
     {
       "id": "takeover",
       "ok": true,
-      "count": 66
+      "count": 65
     },
     {
       "id": "selldown",
       "ok": true,
-      "count": 7
+      "count": 6
     },
     {
       "id": "site-startupdaily",
       "ok": true,
-      "count": 40
+      "count": 41
     },
     {
       "id": "site-smartcompany",
       "ok": true,
-      "count": 31
+      "count": 34
     },
     {
       "id": "site-businessnews",
       "ok": true,
-      "count": 18
+      "count": 21
     },
     {
       "id": "site-capitalbrief",
@@ -141,41 +141,8 @@
         "~A$17140.5m deal (+25)",
         "founder/family-owned mention (+12)",
         "Australian signal 2/3 (+7)",
-        "recent (6d ago, +8)",
+        "recent (7d ago, +8)",
         "4 articles (+6)"
-      ]
-    },
-    {
-      "id": "co:50pc",
-      "company": "50pc",
-      "counterparty": "JY Group",
-      "type": "exit",
-      "tags": [
-        "exit"
-      ],
-      "amountAudM": 190,
-      "amountText": "$190m",
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 3,
-      "text": "JY Group acquires 50pc stake in Melbourne's Westfield Airport West for $190m JY Group acquires 50pc stake in Melbourne's Westfield Airport West for $190m Business News Australia",
-      "firstSeen": "2026-12-10T08:28:34.042Z",
-      "articles": [
-        {
-          "title": "JY Group acquires 50pc stake in Melbourne's Westfield Airport West for $190m",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOM3R5SGZBbVlFMGxmRHZVNTZPYUk3OVpaYW8wN1BHdVRhMGlLdEdxV09KMUNudjAwZkVFWDNOdGJ0c0s2LTh6NFN5TmNzdXJ6Q0RZQ1QtLTNoRTNJV1FYbFNPLUdVejhfbmFYRVRKWnp3LTFvNnoxMDZEZzVrOHhNS2xTTEJVZ1liemFESXZWLWJpaVhHSFJuM3ZzOFl6SDJ0dVJvZ1J2M3dxM3dJN3hwVFUtbkhvV0xSbk54d1RNOFE5SWNiOFBfY3lHS0pNOWRp0gHQAUFVX3lxTE4zdHlIZkFtWUUwbGZEdlU1Nk9hSTc5WlphbzA3UEd1VGEwaUt0R3FXT0oxQ252MDBmRUVYM050YnRzSzYtOHo0U3lOY3N1cnpDRFlDVC0tM2hFM0lXUVhsU08tR1V6OF9uYVhFVEpaenctMW82ejEwNkRnNWs4eE1LbFNMQlVnWWJ6YURJdlYtYmlpWEdIUm4zdnM4WXpIMnR1Um9nUnYzd3Ezd0k3eHBUVS1uSG9XTFJuTnh3VE04UTlJY2I4UF9jeUdLSk05ZGk?oc=5",
-          "source": "Business News Australia",
-          "pubDate": "Thu, 10 Dec 2026 01:38:19 GMT",
-          "via": "private-equity"
-        }
-      ],
-      "latestPubDate": "2026-12-10T01:38:19.000Z",
-      "score": 78,
-      "reasons": [
-        "Acquisition / trade sale (+40)",
-        "~A$190m deal (+20)",
-        "Australian signal 3/3 (+10)",
-        "recent (7d ago, +8)"
       ]
     },
     {
@@ -208,7 +175,7 @@
         "Acquisition / trade sale (+40)",
         "~A$900m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (2d ago, +8)"
+        "recent (3d ago, +8)"
       ]
     },
     {
@@ -241,7 +208,7 @@
         "Acquisition / trade sale (+40)",
         "~A$2300m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (2d ago, +8)"
+        "recent (3d ago, +8)"
       ]
     },
     {
@@ -281,57 +248,41 @@
         "Acquisition / trade sale (+40)",
         "~A$165m deal (+20)",
         "Australian signal 3/3 (+10)",
-        "recent (9d ago, +4)",
+        "recent (10d ago, +4)",
         "2 articles (+2)"
       ]
     },
     {
-      "id": "co:aussie",
-      "company": "Aussie",
-      "counterparty": null,
+      "id": "co:50pc",
+      "company": "50pc",
+      "counterparty": "JY Group",
       "type": "exit",
       "tags": [
-        "exit",
-        "funding"
+        "exit"
       ],
-      "amountAudM": 62,
-      "amountText": "$62m",
+      "amountAudM": 190,
+      "amountText": "$190m",
       "founderSignal": false,
       "secondarySignal": false,
-      "auConfidence": 2,
-      "text": "Canadian fund buys into major Aussie mortgage lender Canadian fund buys into major Aussie mortgage lender Mortgage Professional America Aussie expat who sold his last startup to AWS, aged 25, raises $62m Series A for his Salesforce rival, Hercules Aussie expat who sold his last startup to AWS, aged 25, raises $62m Series A for his Salesforce rival, Hercules Startup Daily Aussie expat who sold his last startup to AWS, aged 25, raises $62m Series A for his Salesforce rival, Hercules Brendan Falk just raised A$62m for Hercules, the AI gunning for Salesforce.",
-      "firstSeen": "2026-11-23T09:56:46.706Z",
+      "auConfidence": 3,
+      "text": "JY Group acquires 50pc stake in Melbourne's Westfield Airport West for $190m JY Group acquires 50pc stake in Melbourne's Westfield Airport West for $190m Business News Australia",
+      "firstSeen": "2026-12-10T08:28:34.042Z",
       "articles": [
         {
-          "title": "Aussie expat who sold his last startup to AWS, aged 25, raises $62m Series A for his Salesforce rival, Hercules",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMFdONUpvbVpFaFBtUjRJVUJ2MWdZaHE4YVliMGpQNnlINExqeGt3dVNHMkU2cUc3Yy00Zk0wdGRzU3JTS1VGMVpINVFFNHFieUZadERnVWx3bGZiYko5N1BuNUsydXM0OU80YXdqRUJJSFVISy1jV3phdjBZZldYWk4xUGJ2djNBbmxETmFJTllabTM3ZlBPSFpzVF9tRTQ0b3YyUmI5YkQtMExhVTVZR1VDd1B5SEdwblJhUHN2WDE4YnhGT09tZXctd0lOSG43dE9rMm1kN2t0dkpvZGJqRDM4ZkVPdw?oc=5",
-          "source": "Startup Daily",
-          "pubDate": "Thu, 10 Dec 2026 03:28:44 GMT",
-          "via": "funding-any"
-        },
-        {
-          "title": "Aussie expat who sold his last startup to AWS, aged 25, raises $62m Series A for his Salesforce rival, Hercules",
-          "link": "https://www.startupdaily.net/topic/funding/aussie-expat-who-sold-his-last-startup-to-aws-aged-25-raises-62m-series-a-for-his-salesforce-rival-hercules/",
-          "source": "Startup Daily",
-          "pubDate": "Thu, 10 Dec 2026 03:28:44 +0000",
-          "via": "startupdaily"
-        },
-        {
-          "title": "Canadian fund buys into major Aussie mortgage lender",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY1VNVFR3eHpPVzN0ZGxfR2VCT3NOU3JLckQ5UUFSNmJoZ1FTTzJXQXRrV1dSZ3RFemNrMkFmNUJWTEp2SVdDQW5FRXRsQklRYkZFdEticm83bUFSSkRjQVd3N0IwaWZmVmVpc0xVOVVjODZVODhMSVk2RUV4R3l6ZHhMeEVjTnRRLVEzV1lVUFM5alVMWHNvYUdtOTdMXzF4dHVqYmNYV2std0wwUHFVZW94XzgzZw?oc=5",
-          "source": "Mortgage Professional America",
-          "pubDate": "Tue, 27 Oct 2026 07:00:00 GMT",
+          "title": "JY Group acquires 50pc stake in Melbourne's Westfield Airport West for $190m",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOM3R5SGZBbVlFMGxmRHZVNTZPYUk3OVpaYW8wN1BHdVRhMGlLdEdxV09KMUNudjAwZkVFWDNOdGJ0c0s2LTh6NFN5TmNzdXJ6Q0RZQ1QtLTNoRTNJV1FYbFNPLUdVejhfbmFYRVRKWnp3LTFvNnoxMDZEZzVrOHhNS2xTTEJVZ1liemFESXZWLWJpaVhHSFJuM3ZzOFl6SDJ0dVJvZ1J2M3dxM3dJN3hwVFUtbkhvV0xSbk54d1RNOFE5SWNiOFBfY3lHS0pNOWRp0gHQAUFVX3lxTE4zdHlIZkFtWUUwbGZEdlU1Nk9hSTc5WlphbzA3UEd1VGEwaUt0R3FXT0oxQ252MDBmRUVYM050YnRzSzYtOHo0U3lOY3N1cnpDRFlDVC0tM2hFM0lXUVhsU08tR1V6OF9uYVhFVEpaenctMW82ejEwNkRnNWs4eE1LbFNMQlVnWWJ6YURJdlYtYmlpWEdIUm4zdnM4WXpIMnR1Um9nUnYzd3Ezd0k3eHBUVS1uSG9XTFJuTnh3VE04UTlJY2I4UF9jeUdLSk05ZGk?oc=5",
+          "source": "Business News Australia",
+          "pubDate": "Thu, 10 Dec 2026 01:38:19 GMT",
           "via": "private-equity"
         }
       ],
-      "latestPubDate": "2026-12-10T03:28:44.000Z",
+      "latestPubDate": "2026-12-10T01:38:19.000Z",
       "score": 74,
       "reasons": [
         "Acquisition / trade sale (+40)",
-        "~A$62m deal (+15)",
-        "Australian signal 2/3 (+7)",
-        "recent (7d ago, +8)",
-        "3 articles (+4)"
+        "~A$190m deal (+20)",
+        "Australian signal 3/3 (+10)",
+        "recent (8d ago, +4)"
       ]
     },
     {
@@ -364,7 +315,7 @@
         "Acquisition / trade sale (+40)",
         "~A$1300m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (17d ago, +4)"
+        "recent (18d ago, +4)"
       ]
     },
     {
@@ -397,7 +348,7 @@
         "Acquisition / trade sale (+40)",
         "~A$800m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (25d ago, +4)"
+        "recent (26d ago, +4)"
       ]
     },
     {
@@ -430,7 +381,7 @@
         "Acquisition / trade sale (+40)",
         "~A$800m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (25d ago, +4)"
+        "recent (26d ago, +4)"
       ]
     },
     {
@@ -528,7 +479,40 @@
         "Acquisition / trade sale (+40)",
         "~A$450m deal (+20)",
         "Australian signal 2/3 (+7)",
-        "recent (22d ago, +4)"
+        "recent (23d ago, +4)"
+      ]
+    },
+    {
+      "id": "hl:japan and australia drive 52 6b private equity surge",
+      "company": null,
+      "counterparty": null,
+      "type": "pe",
+      "tags": [
+        "pe"
+      ],
+      "amountAudM": 52600,
+      "amountText": "$52.6B",
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "Japan and Australia drive $52.6B private equity surge Japan and Australia drive $52.6B private equity surge grafa.com",
+      "firstSeen": "2026-12-17T22:57:21.085Z",
+      "articles": [
+        {
+          "title": "Japan and Australia drive $52.6B private equity surge",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRENxMHN2ZmxlXzVxa0hFdzlnRlNfblNqcVpuODF2dUNLZWx1M2dzM0hBNGE5ZG5uQnItODdvZGtuUWhSRXljZXZZcFJnSExBVVhzZkFQWjM5dVRHSEx6Qkh3QXJQUVF5TUowSG5MUVBsNFpXWnNETVNnYm5VQkhocS1ycFROd2pub01hYTZ3bllaQQ?oc=5",
+          "source": "grafa.com",
+          "pubDate": "Thu, 17 Dec 2026 01:40:57 GMT",
+          "via": "private-equity"
+        }
+      ],
+      "latestPubDate": "2026-12-17T01:40:57.000Z",
+      "score": 70,
+      "reasons": [
+        "Private equity deal (+34)",
+        "~A$52600m deal (+25)",
+        "Australian signal 1/3 (+3)",
+        "recent (1d ago, +8)"
       ]
     },
     {
@@ -561,7 +545,56 @@
         "Private equity deal (+34)",
         "~A$1200m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (3d ago, +8)"
+        "recent (4d ago, +8)"
+      ]
+    },
+    {
+      "id": "co:aussie",
+      "company": "Aussie",
+      "counterparty": null,
+      "type": "exit",
+      "tags": [
+        "exit",
+        "funding"
+      ],
+      "amountAudM": 62,
+      "amountText": "$62m",
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 2,
+      "text": "Canadian fund buys into major Aussie mortgage lender Canadian fund buys into major Aussie mortgage lender Mortgage Professional America Aussie expat who sold his last startup to AWS, aged 25, raises $62m Series A for his Salesforce rival, Hercules Aussie expat who sold his last startup to AWS, aged 25, raises $62m Series A for his Salesforce rival, Hercules Startup Daily Aussie expat who sold his last startup to AWS, aged 25, raises $62m Series A for his Salesforce rival, Hercules Brendan Falk just raised A$62m for Hercules, the AI gunning for Salesforce.",
+      "firstSeen": "2026-11-23T09:56:46.706Z",
+      "articles": [
+        {
+          "title": "Aussie expat who sold his last startup to AWS, aged 25, raises $62m Series A for his Salesforce rival, Hercules",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMFdONUpvbVpFaFBtUjRJVUJ2MWdZaHE4YVliMGpQNnlINExqeGt3dVNHMkU2cUc3Yy00Zk0wdGRzU3JTS1VGMVpINVFFNHFieUZadERnVWx3bGZiYko5N1BuNUsydXM0OU80YXdqRUJJSFVISy1jV3phdjBZZldYWk4xUGJ2djNBbmxETmFJTllabTM3ZlBPSFpzVF9tRTQ0b3YyUmI5YkQtMExhVTVZR1VDd1B5SEdwblJhUHN2WDE4YnhGT09tZXctd0lOSG43dE9rMm1kN2t0dkpvZGJqRDM4ZkVPdw?oc=5",
+          "source": "Startup Daily",
+          "pubDate": "Thu, 10 Dec 2026 03:28:44 GMT",
+          "via": "funding-any"
+        },
+        {
+          "title": "Aussie expat who sold his last startup to AWS, aged 25, raises $62m Series A for his Salesforce rival, Hercules",
+          "link": "https://www.startupdaily.net/topic/funding/aussie-expat-who-sold-his-last-startup-to-aws-aged-25-raises-62m-series-a-for-his-salesforce-rival-hercules/",
+          "source": "Startup Daily",
+          "pubDate": "Thu, 10 Dec 2026 03:28:44 +0000",
+          "via": "startupdaily"
+        },
+        {
+          "title": "Canadian fund buys into major Aussie mortgage lender",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY1VNVFR3eHpPVzN0ZGxfR2VCT3NOU3JLckQ5UUFSNmJoZ1FTTzJXQXRrV1dSZ3RFemNrMkFmNUJWTEp2SVdDQW5FRXRsQklRYkZFdEticm83bUFSSkRjQVd3N0IwaWZmVmVpc0xVOVVjODZVODhMSVk2RUV4R3l6ZHhMeEVjTnRRLVEzV1lVUFM5alVMWHNvYUdtOTdMXzF4dHVqYmNYV2std0wwUHFVZW94XzgzZw?oc=5",
+          "source": "Mortgage Professional America",
+          "pubDate": "Tue, 27 Oct 2026 07:00:00 GMT",
+          "via": "private-equity"
+        }
+      ],
+      "latestPubDate": "2026-12-10T03:28:44.000Z",
+      "score": 70,
+      "reasons": [
+        "Acquisition / trade sale (+40)",
+        "~A$62m deal (+15)",
+        "Australian signal 2/3 (+7)",
+        "recent (8d ago, +4)",
+        "3 articles (+4)"
       ]
     },
     {
@@ -594,40 +627,7 @@
         "Founder sell-down (+38)",
         "~A$800m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (22d ago, +4)"
-      ]
-    },
-    {
-      "id": "hl:behind gedeon richters 604m mayne pharma buyout",
-      "company": null,
-      "counterparty": null,
-      "type": "pe",
-      "tags": [
-        "pe"
-      ],
-      "amountAudM": 604,
-      "amountText": "$604m",
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 2,
-      "text": "Behind Gedeon Richter’s $604m Mayne Pharma buyout Behind Gedeon Richter’s $604m Mayne Pharma buyout The Australian",
-      "firstSeen": "2026-11-20T01:23:30.038Z",
-      "articles": [
-        {
-          "title": "Behind Gedeon Richter’s $604m Mayne Pharma buyout",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNjM2STJYLThsSVFGaGFwWUFIcmJRZVFLVzBhb3VIQ2pfdF9ta0pKNmx2NHVzVkNMSWlQcXBKWE94TkJsMkM1aThlSktrbVZTaU0ybW9XdE9MQU5CRVVqWk4zazNHeGVDS2toOU9YSVlUTEszVVRPaVgwVEM5ZGdPamtjMzJSRGNUU0N4Zkg3OUY5TUc0LTdrbm9QSWN1d0FRRXJJNXhfWHI0SkxPd2hPT3dUaGotSUtlVWZmZnZGSmNsWTRPOWZ4djBQWWVQcVJnTGkwOEc4SDJJdw?oc=5",
-          "source": "The Australian",
-          "pubDate": "Tue, 17 Nov 2026 02:19:00 GMT",
-          "via": "private-equity"
-        }
-      ],
-      "latestPubDate": "2026-11-17T02:19:00.000Z",
-      "score": 70,
-      "reasons": [
-        "Private equity deal (+34)",
-        "~A$604m deal (+25)",
-        "Australian signal 2/3 (+7)",
-        "recent (30d ago, +4)"
+        "recent (23d ago, +4)"
       ]
     },
     {
@@ -765,7 +765,7 @@
         "IPO / listing (+28)",
         "~A$38000m deal (+25)",
         "Australian signal 3/3 (+10)",
-        "recent (8d ago, +4)"
+        "recent (9d ago, +4)"
       ]
     },
     {
@@ -798,7 +798,7 @@
         "Acquisition / trade sale (+40)",
         "~A$450m deal (+20)",
         "Australian signal 1/3 (+3)",
-        "recent (22d ago, +4)"
+        "recent (23d ago, +4)"
       ]
     },
     {
@@ -831,7 +831,7 @@
         "Acquisition / trade sale (+40)",
         "~A$450m deal (+20)",
         "Australian signal 1/3 (+3)",
-        "recent (22d ago, +4)"
+        "recent (23d ago, +4)"
       ]
     },
     {
@@ -864,7 +864,7 @@
         "Acquisition / trade sale (+40)",
         "~A$450m deal (+20)",
         "Australian signal 1/3 (+3)",
-        "recent (22d ago, +4)"
+        "recent (23d ago, +4)"
       ]
     },
     {
@@ -897,41 +897,39 @@
         "Acquisition / trade sale (+40)",
         "~A$450m deal (+20)",
         "Australian signal 1/3 (+3)",
-        "recent (22d ago, +4)"
+        "recent (23d ago, +4)"
       ]
     },
     {
-      "id": "hl:nuix receives almost 1b takeover bid from us private equity",
+      "id": "hl:behind gedeon richters 604m mayne pharma buyout",
       "company": null,
       "counterparty": null,
       "type": "pe",
       "tags": [
-        "pe",
-        "takeover"
+        "pe"
       ],
-      "amountAudM": 1000,
-      "amountText": "$1b",
+      "amountAudM": 604,
+      "amountText": "$604m",
       "founderSignal": false,
       "secondarySignal": false,
-      "auConfidence": 1,
-      "text": "Nuix receives almost $1b takeover bid from US private equity firm Nuix receives almost $1b takeover bid from US private equity firm AFR",
-      "firstSeen": "2026-11-18T01:46:18.390Z",
+      "auConfidence": 2,
+      "text": "Behind Gedeon Richter’s $604m Mayne Pharma buyout Behind Gedeon Richter’s $604m Mayne Pharma buyout The Australian",
+      "firstSeen": "2026-11-20T01:23:30.038Z",
       "articles": [
         {
-          "title": "Nuix receives almost $1b takeover bid from US private equity firm",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd3JQTVpQN2pyME5YYmc1dmRZalpEVF9lT1BtMndTdTJaWHpadTk0dG9vQU9DQmp2dTI2a0xDVGZPUXEySWpqVVJEUGxkNjFnVU9JYm1WR1ZfeS12UjBvYUtSQ2lzN0NTT0kwdXRRTTVZZ2JOSmVId0JfdFczaXZDSVhEZm5CSkREYzFiX0Ezd3Fvai0xVWs3OEZiclJVMlZLLTlEVzlvbGNoTDBQVVdIOA?oc=5",
-          "source": "AFR",
-          "pubDate": "Tue, 17 Nov 2026 22:21:00 GMT",
-          "via": "takeover"
+          "title": "Behind Gedeon Richter’s $604m Mayne Pharma buyout",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNjM2STJYLThsSVFGaGFwWUFIcmJRZVFLVzBhb3VIQ2pfdF9ta0pKNmx2NHVzVkNMSWlQcXBKWE94TkJsMkM1aThlSktrbVZTaU0ybW9XdE9MQU5CRVVqWk4zazNHeGVDS2toOU9YSVlUTEszVVRPaVgwVEM5ZGdPamtjMzJSRGNUU0N4Zkg3OUY5TUc0LTdrbm9QSWN1d0FRRXJJNXhfWHI0SkxPd2hPT3dUaGotSUtlVWZmZnZGSmNsWTRPOWZ4djBQWWVQcVJnTGkwOEc4SDJJdw?oc=5",
+          "source": "The Australian",
+          "pubDate": "Tue, 17 Nov 2026 02:19:00 GMT",
+          "via": "private-equity"
         }
       ],
-      "latestPubDate": "2026-11-17T22:21:00.000Z",
+      "latestPubDate": "2026-11-17T02:19:00.000Z",
       "score": 66,
       "reasons": [
         "Private equity deal (+34)",
-        "~A$1000m deal (+25)",
-        "Australian signal 1/3 (+3)",
-        "recent (29d ago, +4)"
+        "~A$604m deal (+25)",
+        "Australian signal 2/3 (+7)"
       ]
     },
     {
@@ -1124,7 +1122,7 @@
         "Founder sell-down (+38)",
         "~A$117m deal (+20)",
         "Australian signal 1/3 (+3)",
-        "recent (16d ago, +4)"
+        "recent (17d ago, +4)"
       ]
     },
     {
@@ -1157,7 +1155,7 @@
         "Private equity deal (+34)",
         "~A$123m deal (+20)",
         "Australian signal 2/3 (+7)",
-        "recent (24d ago, +4)"
+        "recent (25d ago, +4)"
       ]
     },
     {
@@ -1244,7 +1242,7 @@
         "Takeover / scheme (+28)",
         "~A$1400m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (3d ago, +8)"
+        "recent (4d ago, +8)"
       ]
     },
     {
@@ -1277,7 +1275,7 @@
         "Acquisition / trade sale (+40)",
         "~A$20m deal (+10)",
         "Australian signal 3/3 (+10)",
-        "recent (14d ago, +4)"
+        "recent (15d ago, +4)"
       ]
     },
     {
@@ -1310,7 +1308,7 @@
         "Takeover / scheme (+28)",
         "~A$945m deal (+25)",
         "Australian signal 2/3 (+7)",
-        "recent (14d ago, +4)"
+        "recent (15d ago, +4)"
       ]
     },
     {
@@ -1342,6 +1340,80 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "~A$244m deal (+20)",
+        "Australian signal 1/3 (+3)"
+      ]
+    },
+    {
+      "id": "hl:gold fields 3 6 billion sweetener not enough as northern",
+      "company": null,
+      "counterparty": null,
+      "type": "takeover",
+      "tags": [
+        "takeover"
+      ],
+      "amountAudM": 3600,
+      "amountText": "$3.6 billion",
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "Gold Fields’ $3.6 billion sweetener not enough as Northern Star rebuffs second takeover bid Gold Fields’ $3.6 billion sweetener not enough as Northern Star rebuffs second takeover bid SMH.com.au Gold Fields’ $3.6 billion sweetener not enough as Northern Star rebuffs second takeover bid Gold Fields’ $3.6 billion sweetener not enough as Northern Star rebuffs second takeover bid The Age",
+      "firstSeen": "2026-12-16T08:58:04.593Z",
+      "articles": [
+        {
+          "title": "Gold Fields’ $3.6 billion sweetener not enough as Northern Star rebuffs second takeover bid",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPOTExQ0N2bXAyVjRDUk9PQTNCZlRJRlNlQUZ2aVpYZ2l1WDhQbXRvOVlVcV9GRDhwdE1iMU9QQmd6M1hhVFRRaTZjMFhUNkF4V1dVOVc5RGRGaU95YVNQS0xtaUI2MFdIMjd6WlJBODNVeXBVUW14M1M0RlVldTAxU3J1em16VmxIN2JXZGh2bThFdGFWWGYtSUduSi01a21xVHUxV0hxQnFSbVRXa0VQSVpHcnVsaWpTczVHSE9VM0NIRjB0WmZqVGRvTUFza09HQTJjM0VpTWVoZmVueWtGTUY5MGVGS0ppSXdSQkU3VHNvZ3h2WlE?oc=5",
+          "source": "The Age",
+          "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT",
+          "via": "takeover"
+        },
+        {
+          "title": "Gold Fields’ $3.6 billion sweetener not enough as Northern Star rebuffs second takeover bid",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPOS04dEp4OHBUc09JUHduano3dTBzZ09zbzExNXAtLXhXZEdYYUYzY2FEaXppb2ZScXlVNGtnQ0FvV0JBM291aWNiTnZ2TUFYZ3ZuQ3E0RkRaTjd5enZibHZxZk9uUVkxdlc1aTFqM1VacEt0VldrUXFnZHR0MnN3MkkzUHlOUHA3RzdMeDg5OVBVd0lnTHFyakY4QmJMb2lZelZnRFBuRDdJcTd1bWN4bzdWenl6QmpDVE9udzNxZkFnOVZkOXNDbzRlTUJBczNBbllpM1F5WHBZRTZGNHBPVF9ZaWxZNEpJQ0tjZDdUZWY4QQ?oc=5",
+          "source": "SMH.com.au",
+          "pubDate": "Tue, 08 Dec 2026 02:15:58 GMT",
+          "via": "takeover"
+        }
+      ],
+      "latestPubDate": "2026-12-08T08:00:00.000Z",
+      "score": 62,
+      "reasons": [
+        "Takeover / scheme (+28)",
+        "~A$3600m deal (+25)",
+        "Australian signal 1/3 (+3)",
+        "recent (10d ago, +4)",
+        "2 articles (+2)"
+      ]
+    },
+    {
+      "id": "hl:nuix receives almost 1b takeover bid from us private equity",
+      "company": null,
+      "counterparty": null,
+      "type": "pe",
+      "tags": [
+        "pe",
+        "takeover"
+      ],
+      "amountAudM": 1000,
+      "amountText": "$1b",
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "Nuix receives almost $1b takeover bid from US private equity firm Nuix receives almost $1b takeover bid from US private equity firm AFR",
+      "firstSeen": "2026-11-18T01:46:18.390Z",
+      "articles": [
+        {
+          "title": "Nuix receives almost $1b takeover bid from US private equity firm",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd3JQTVpQN2pyME5YYmc1dmRZalpEVF9lT1BtMndTdTJaWHpadTk0dG9vQU9DQmp2dTI2a0xDVGZPUXEySWpqVVJEUGxkNjFnVU9JYm1WR1ZfeS12UjBvYUtSQ2lzN0NTT0kwdXRRTTVZZ2JOSmVId0JfdFczaXZDSVhEZm5CSkREYzFiX0Ezd3Fvai0xVWs3OEZiclJVMlZLLTlEVzlvbGNoTDBQVVdIOA?oc=5",
+          "source": "AFR",
+          "pubDate": "Tue, 17 Nov 2026 22:21:00 GMT",
+          "via": "takeover"
+        }
+      ],
+      "latestPubDate": "2026-11-17T22:21:00.000Z",
+      "score": 62,
+      "reasons": [
+        "Private equity deal (+34)",
+        "~A$1000m deal (+25)",
         "Australian signal 1/3 (+3)"
       ]
     },
@@ -1479,7 +1551,7 @@
         "Acquisition / trade sale (+40)",
         "founder/family-owned mention (+12)",
         "Australian signal 1/3 (+3)",
-        "recent (28d ago, +4)",
+        "recent (29d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -1512,39 +1584,6 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "~A$39300m deal (+25)",
-        "Australian signal 1/3 (+3)",
-        "recent (8d ago, +4)"
-      ]
-    },
-    {
-      "id": "hl:gold fields 3 6 billion sweetener not enough as northern",
-      "company": null,
-      "counterparty": null,
-      "type": "takeover",
-      "tags": [
-        "takeover"
-      ],
-      "amountAudM": 3600,
-      "amountText": "$3.6 billion",
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 1,
-      "text": "Gold Fields’ $3.6 billion sweetener not enough as Northern Star rebuffs second takeover bid Gold Fields’ $3.6 billion sweetener not enough as Northern Star rebuffs second takeover bid SMH.com.au",
-      "firstSeen": "2026-12-16T08:58:04.593Z",
-      "articles": [
-        {
-          "title": "Gold Fields’ $3.6 billion sweetener not enough as Northern Star rebuffs second takeover bid",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPOS04dEp4OHBUc09JUHduano3dTBzZ09zbzExNXAtLXhXZEdYYUYzY2FEaXppb2ZScXlVNGtnQ0FvV0JBM291aWNiTnZ2TUFYZ3ZuQ3E0RkRaTjd5enZibHZxZk9uUVkxdlc1aTFqM1VacEt0VldrUXFnZHR0MnN3MkkzUHlOUHA3RzdMeDg5OVBVd0lnTHFyakY4QmJMb2lZelZnRFBuRDdJcTd1bWN4bzdWenl6QmpDVE9udzNxZkFnOVZkOXNDbzRlTUJBczNBbllpM1F5WHBZRTZGNHBPVF9ZaWxZNEpJQ0tjZDdUZWY4QQ?oc=5",
-          "source": "SMH.com.au",
-          "pubDate": "Tue, 08 Dec 2026 02:15:58 GMT",
-          "via": "takeover"
-        }
-      ],
-      "latestPubDate": "2026-12-08T02:15:58.000Z",
-      "score": 60,
-      "reasons": [
-        "Takeover / scheme (+28)",
-        "~A$3600m deal (+25)",
         "Australian signal 1/3 (+3)",
         "recent (9d ago, +4)"
       ]
@@ -1579,7 +1618,7 @@
         "Takeover / scheme (+28)",
         "~A$39300m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (9d ago, +4)"
+        "recent (10d ago, +4)"
       ]
     },
     {
@@ -1612,7 +1651,7 @@
         "Takeover / scheme (+28)",
         "~A$39330m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (9d ago, +4)"
+        "recent (10d ago, +4)"
       ]
     },
     {
@@ -1645,7 +1684,7 @@
         "Takeover / scheme (+28)",
         "~A$38500m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (14d ago, +4)"
+        "recent (15d ago, +4)"
       ]
     },
     {
@@ -1678,7 +1717,7 @@
         "Takeover / scheme (+28)",
         "~A$3600m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (14d ago, +4)"
+        "recent (15d ago, +4)"
       ]
     },
     {
@@ -1711,7 +1750,7 @@
         "IPO / listing (+28)",
         "~A$1300m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (16d ago, +4)"
+        "recent (17d ago, +4)"
       ]
     },
     {
@@ -1744,7 +1783,7 @@
         "Takeover / scheme (+28)",
         "~A$945m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (29d ago, +4)"
+        "recent (30d ago, +4)"
       ]
     },
     {
@@ -1842,7 +1881,7 @@
         "Founder sell-down (+38)",
         "~A$25m deal (+10)",
         "Australian signal 2/3 (+7)",
-        "recent (14d ago, +4)"
+        "recent (15d ago, +4)"
       ]
     },
     {
@@ -1874,7 +1913,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 3/3 (+10)",
-        "recent (6d ago, +8)"
+        "recent (7d ago, +8)"
       ]
     },
     {
@@ -1979,7 +2018,7 @@
         "Founder sell-down (+38)",
         "founder/family-owned mention (+12)",
         "Australian signal 1/3 (+3)",
-        "recent (8d ago, +4)"
+        "recent (9d ago, +4)"
       ]
     },
     {
@@ -2012,7 +2051,7 @@
         "IPO / listing (+28)",
         "~A$99m deal (+15)",
         "Australian signal 3/3 (+10)",
-        "recent (11d ago, +4)"
+        "recent (12d ago, +4)"
       ]
     },
     {
@@ -2045,7 +2084,7 @@
         "Acquisition / trade sale (+40)",
         "~A$16m deal (+10)",
         "Australian signal 1/3 (+3)",
-        "recent (24d ago, +4)"
+        "recent (25d ago, +4)"
       ]
     },
     {
@@ -2093,7 +2132,7 @@
         "~A$31m deal (+8)",
         "founder/family-owned mention (+12)",
         "Australian signal 3/3 (+10)",
-        "recent (6d ago, +8)",
+        "recent (7d ago, +8)",
         "3 articles (+4)"
       ]
     },
@@ -2259,6 +2298,38 @@
       ]
     },
     {
+      "id": "hl:smartcompanys most read retail stories in 2026",
+      "company": null,
+      "counterparty": null,
+      "type": "exit",
+      "tags": [
+        "exit"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 2,
+      "text": "SmartCompany’s most read retail stories in 2026 The sale of $89 smart glasses captured the attention of SmartCompany readers amid a challenging year for Australian retail. The post SmartCompany’s most read retail stories in 2026 appeared first on SmartCompany .",
+      "firstSeen": "2026-12-17T22:57:21.085Z",
+      "articles": [
+        {
+          "title": "SmartCompany’s most read retail stories in 2026",
+          "link": "https://www.smartcompany.com.au/retail/smartcompanys-most-read-retail-stories-in-2026/",
+          "source": "SmartCompany",
+          "pubDate": "Thu, 17 Dec 2026 01:42:31 +0000",
+          "via": "smartcompany"
+        }
+      ],
+      "latestPubDate": "2026-12-17T01:42:31.000Z",
+      "score": 55,
+      "reasons": [
+        "Acquisition / trade sale (+40)",
+        "Australian signal 2/3 (+7)",
+        "recent (1d ago, +8)"
+      ]
+    },
+    {
       "id": "hl:maronan metals backs 243 million kinterra takeover bid",
       "company": null,
       "counterparty": null,
@@ -2288,7 +2359,7 @@
         "Takeover / scheme (+28)",
         "~A$243m deal (+20)",
         "Australian signal 1/3 (+3)",
-        "recent (13d ago, +4)"
+        "recent (14d ago, +4)"
       ]
     },
     {
@@ -2321,7 +2392,7 @@
         "Founder sell-down (+38)",
         "~A$20m deal (+10)",
         "Australian signal 1/3 (+3)",
-        "recent (23d ago, +4)"
+        "recent (24d ago, +4)"
       ]
     },
     {
@@ -2355,7 +2426,7 @@
         "IPO / listing (+28)",
         "~A$110m deal (+20)",
         "Australian signal 1/3 (+3)",
-        "recent (28d ago, +4)"
+        "recent (29d ago, +4)"
       ]
     },
     {
@@ -2467,7 +2538,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 3/3 (+10)",
-        "recent (16d ago, +4)"
+        "recent (17d ago, +4)"
       ]
     },
     {
@@ -2535,7 +2606,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (7d ago, +4)",
+        "recent (8d ago, +4)",
         "6 articles (+6)"
       ]
     },
@@ -2569,7 +2640,7 @@
         "Private equity deal (+34)",
         "founder/family-owned mention (+12)",
         "Australian signal 1/3 (+3)",
-        "recent (14d ago, +4)"
+        "recent (15d ago, +4)"
       ]
     },
     {
@@ -2609,7 +2680,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 2/3 (+7)",
-        "recent (21d ago, +4)",
+        "recent (22d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -2654,6 +2725,38 @@
       ]
     },
     {
+      "id": "co:spanish",
+      "company": "Spanish",
+      "counterparty": "IFM Investors",
+      "type": "exit",
+      "tags": [
+        "exit"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "IFM Investors buys full control of Spanish water utility IFM Investors buys full control of Spanish water utility Capital Brief",
+      "firstSeen": "2026-12-17T22:57:21.085Z",
+      "articles": [
+        {
+          "title": "IFM Investors buys full control of Spanish water utility",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNckVqS2FfcGxZRlFNLUdmcFBacFJ4dmgxdFdmbnJ3cC1EQlVvYjVNaURVaGN5ZGNfYmh6b3NDclFySG8wOU9QMVpCdWp4cFU2aXhMcnZwREFMOF9WZl9CbFVhSnZtcnI2Vk5uMlVISnBpTVF6ZnhMT0ljaVBOZEhSZlpob1hGRHNtNEdYakIyeGREbW1KbmhOd3Rnak54ck1ZbDlWdlNOVS1HdnJPN3o0RHR5UzF1UWRxTUtfRGhxRlB0RmRtS3p3bW5hSzU?oc=5",
+          "source": "Capital Brief",
+          "pubDate": "Thu, 17 Dec 2026 10:28:00 GMT",
+          "via": "site-capitalbrief"
+        }
+      ],
+      "latestPubDate": "2026-12-17T10:28:00.000Z",
+      "score": 51,
+      "reasons": [
+        "Acquisition / trade sale (+40)",
+        "Australian signal 1/3 (+3)",
+        "recent (1d ago, +8)"
+      ]
+    },
+    {
       "id": "co:914 000 shares",
       "company": "914,000 Shares",
       "counterparty": "Rivco Australia",
@@ -2682,7 +2785,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (2d ago, +8)"
+        "recent (3d ago, +8)"
       ]
     },
     {
@@ -2714,7 +2817,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (3d ago, +8)"
+        "recent (4d ago, +8)"
       ]
     },
     {
@@ -2746,7 +2849,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (6d ago, +8)"
+        "recent (7d ago, +8)"
       ]
     },
     {
@@ -2779,7 +2882,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 2/3 (+7)",
-        "recent (10d ago, +4)"
+        "recent (11d ago, +4)"
       ]
     },
     {
@@ -2811,7 +2914,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 2/3 (+7)",
-        "recent (17d ago, +4)"
+        "recent (18d ago, +4)"
       ]
     },
     {
@@ -2844,6 +2947,70 @@
         "IPO / listing (+28)",
         "~A$126m deal (+20)",
         "Australian signal 1/3 (+3)"
+      ]
+    },
+    {
+      "id": "hl:indie campers drives closer to tourism holdings buyout",
+      "company": null,
+      "counterparty": null,
+      "type": "pe",
+      "tags": [
+        "pe"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 2,
+      "text": "Indie Campers drives closer to Tourism Holdings buyout Indie Campers drives closer to Tourism Holdings buyout The Australian",
+      "firstSeen": "2026-12-17T22:57:21.085Z",
+      "articles": [
+        {
+          "title": "Indie Campers drives closer to Tourism Holdings buyout",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPcXFsallPSVpVQUxsZEVSZzdHUl9pOUxhRGdSZFVFbFhPcEx5SjM3U3VabERRbjFIM0o3dkZEckx3WXdKa0FBLUpfUHFNRlZvQTZoX2tsMHJQUEdYRC1oNnBWdWk4WFZEX0VnTmVKU0tPMEY3cmh3Y0hPcHBKLVJrNlEyVE0wQU1xMVZncGd4SmNiUlBwNEFkZWRldDRWSWx2SHdhYWdBWC1nek1YSlBmc0JTTlBuV3pSNUtrQjRnV3A5Y0xaTU5EQ0JJbTVhOG5PaHNDSVptQ01OVFVmdzFicTM3S0dFaEJlYnphczNzTW51b0ZCcmFLeUZ3?oc=5",
+          "source": "The Australian",
+          "pubDate": "Thu, 17 Dec 2026 08:35:40 GMT",
+          "via": "private-equity"
+        }
+      ],
+      "latestPubDate": "2026-12-17T08:35:40.000Z",
+      "score": 49,
+      "reasons": [
+        "Private equity deal (+34)",
+        "Australian signal 2/3 (+7)",
+        "recent (1d ago, +8)"
+      ]
+    },
+    {
+      "id": "hl:as cyber attacks increase the hot tip is stash some",
+      "company": null,
+      "counterparty": null,
+      "type": "selldown",
+      "tags": [
+        "selldown"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "As cyber attacks increase, the hot tip is stash some cash. Here’s what to do BRB, just heading to the ATM to withdraw a wad of cash in case the world collapses.",
+      "firstSeen": "2026-12-17T22:57:21.085Z",
+      "articles": [
+        {
+          "title": "As cyber attacks increase, the hot tip is stash some cash. Here’s what to do",
+          "link": "https://www.startupdaily.net/after-hours/life-hacks/as-cyber-attacks-increase-the-hot-tip-is-stash-some-cash-heres-what-to-do/",
+          "source": "Startup Daily",
+          "pubDate": "Tue, 15 Dec 2026 22:05:00 +0000",
+          "via": "startupdaily"
+        }
+      ],
+      "latestPubDate": "2026-12-15T22:05:00.000Z",
+      "score": 49,
+      "reasons": [
+        "Founder sell-down (+38)",
+        "Australian signal 1/3 (+3)",
+        "recent (2d ago, +8)"
       ]
     },
     {
@@ -2882,7 +3049,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (10d ago, +4)",
+        "recent (11d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -2922,7 +3089,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (21d ago, +4)",
+        "recent (22d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -2962,7 +3129,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (25d ago, +4)",
+        "recent (26d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -3002,7 +3169,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (3d ago, +8)",
+        "recent (4d ago, +8)",
         "2 articles (+2)"
       ]
     },
@@ -3035,7 +3202,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (8d ago, +4)"
+        "recent (9d ago, +4)"
       ]
     },
     {
@@ -3067,7 +3234,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (8d ago, +4)"
+        "recent (9d ago, +4)"
       ]
     },
     {
@@ -3099,7 +3266,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (9d ago, +4)"
+        "recent (10d ago, +4)"
       ]
     },
     {
@@ -3131,7 +3298,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (12d ago, +4)"
+        "recent (13d ago, +4)"
       ]
     },
     {
@@ -3163,7 +3330,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (14d ago, +4)"
+        "recent (15d ago, +4)"
       ]
     },
     {
@@ -3195,7 +3362,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (15d ago, +4)"
+        "recent (16d ago, +4)"
       ]
     },
     {
@@ -3227,7 +3394,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (16d ago, +4)"
+        "recent (17d ago, +4)"
       ]
     },
     {
@@ -3260,7 +3427,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (16d ago, +4)"
+        "recent (17d ago, +4)"
       ]
     },
     {
@@ -3292,7 +3459,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (16d ago, +4)"
+        "recent (17d ago, +4)"
       ]
     },
     {
@@ -3324,7 +3491,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (20d ago, +4)"
+        "recent (21d ago, +4)"
       ]
     },
     {
@@ -3356,7 +3523,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (21d ago, +4)"
+        "recent (22d ago, +4)"
       ]
     },
     {
@@ -3388,7 +3555,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (22d ago, +4)"
+        "recent (23d ago, +4)"
       ]
     },
     {
@@ -3420,7 +3587,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (24d ago, +4)"
+        "recent (25d ago, +4)"
       ]
     },
     {
@@ -3459,7 +3626,7 @@
       "reasons": [
         "Founder sell-down (+38)",
         "Australian signal 1/3 (+3)",
-        "recent (27d ago, +4)",
+        "recent (28d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -3492,7 +3659,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (27d ago, +4)"
+        "recent (28d ago, +4)"
       ]
     },
     {
@@ -3524,7 +3691,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (29d ago, +4)"
+        "recent (30d ago, +4)"
       ]
     },
     {
@@ -3624,6 +3791,60 @@
       ]
     },
     {
+      "id": "hl:japan australia drive asia pe revival with surge in take",
+      "company": null,
+      "counterparty": null,
+      "type": "takeover",
+      "tags": [
+        "takeover"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "Japan, Australia drive Asia PE revival with surge in take-private deals Japan, Australia drive Asia PE revival with surge in take-private deals The Mighty 790 KFGO Japan, Australia drive Asia PE revival with surge in take-private deals Japan, Australia drive Asia PE revival with surge in take-private deals Reuters Japan, Australia drive Asia PE revival with surge in take-private deals Japan, Australia drive Asia PE revival with surge in take-private deals Raleigh News & Observer Japan, Australia drive Asia PE revival with surge in take-private deals Japan, Australia drive Asia PE revival with surge in take-private deals The Lufkin Daily News",
+      "firstSeen": "2026-12-17T00:59:19.189Z",
+      "articles": [
+        {
+          "title": "Japan, Australia drive Asia PE revival with surge in take-private deals",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNelJZZFpLRkREeGVPbWRRakU5dm16Nl93MTJrczc5QkltUXpwNEhmNVBWQjU0NlFDN3pQZ0xVZG5wRHlIdnpoQnU0VV81c0hieW4zUFQ1bDBmQnh6S2hISTM2Y1gtX2tKMUhYU0g0SGdQc1ZacWpUcV9WZ2QtdGRiMGIySG9heE1JbUQ5ZWdfNDdURkdTU29hUVgybExjbVVkRDBLU296TUdaSnVKUG4zLVpDVFNjcG9jVUJDZEZTc1p2Zm0yYzJaT1BYVGZhRWdaTld4aDNuU2x6YmNXcEoyUlc2SHlWQU5zM3NQeUtWZlFEc3Baai16dGdrdjRqSFE?oc=5",
+          "source": "The Lufkin Daily News",
+          "pubDate": "Thu, 17 Dec 2026 01:17:27 GMT",
+          "via": "takeover"
+        },
+        {
+          "title": "Japan, Australia drive Asia PE revival with surge in take-private deals",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4ydllpWmNJakRoQU1XamxRcVNpOEk1eVBnVnoxRkFqeFRTek9TdmFacXctLVY0cVhFLVNNT3lLRjFmOE9UTXVwUlhrVXpldXpHdWRGVkotMzB0cDF2NmFPejNhdkxFcEN2MWM1Mjg4WnEtdw?oc=5",
+          "source": "Raleigh News & Observer",
+          "pubDate": "Thu, 17 Dec 2026 00:52:08 GMT",
+          "via": "private-equity"
+        },
+        {
+          "title": "Japan, Australia drive Asia PE revival with surge in take-private deals",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcW5TYl95NE1jUzVmb2xJLWpZUkV4VGpRcE9PV2Y2WjNYbHFKaWh1U1FWWUtuQnd6ZDRQZVNqejVmbXZFZVZkWVFHb2w5YlFtM0pLNWJpcTl3bnJkM0FRaE1NNGhxZ1ZHTHJGc0hTSWFzR2RUQm5WbmlCLVFnQXJGYzVwQi14V3B2X291TGJrOVFRRTYzd0F6SUswS2k0ZlFp?oc=5",
+          "source": "The Mighty 790 KFGO",
+          "pubDate": "Wed, 16 Dec 2026 23:34:51 GMT",
+          "via": "private-equity"
+        },
+        {
+          "title": "Japan, Australia drive Asia PE revival with surge in take-private deals",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPS0tTd1FzZWJ4TGFJbTI5WG1tZzlxVTlFRVRxNG93OGJsRkl1TGZDMWVWNWtFcWpjaFpmTHJraFUxUHFZdDJDVXJkeE9ROG55TzM3ek5vZ0d6SlVfbXE5aVB4c25zRkkwdzdoUHFiR3FEWjJiM0F5MHptU3FRUDloQVpiajZ1LXJaQ2hISTR1SFlkS2FUd1RrU3h6d2RhaDZIWUx2c2dWY0EyTzc3bngtTjhHY1NRQ1N5UHNpc0lubw?oc=5",
+          "source": "Reuters",
+          "pubDate": "Wed, 16 Dec 2026 23:12:43 GMT",
+          "via": "takeover"
+        }
+      ],
+      "latestPubDate": "2026-12-17T01:17:27.000Z",
+      "score": 45,
+      "reasons": [
+        "Takeover / scheme (+28)",
+        "Australian signal 1/3 (+3)",
+        "recent (1d ago, +8)",
+        "4 articles (+6)"
+      ]
+    },
+    {
       "id": "hl:japan and australia drive rebound in asian private equity buyouts",
       "company": null,
       "counterparty": null,
@@ -3652,7 +3873,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (0d ago, +8)"
+        "recent (1d ago, +8)"
       ]
     },
     {
@@ -3684,7 +3905,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (2d ago, +8)"
+        "recent (3d ago, +8)"
       ]
     },
     {
@@ -3716,7 +3937,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (2d ago, +8)"
+        "recent (3d ago, +8)"
       ]
     },
     {
@@ -3755,7 +3976,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (5d ago, +8)",
+        "recent (6d ago, +8)",
         "2 articles (+2)"
       ]
     },
@@ -3788,7 +4009,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 2/3 (+7)",
-        "recent (13d ago, +4)"
+        "recent (14d ago, +4)"
       ]
     },
     {
@@ -3853,7 +4074,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 2/3 (+7)",
-        "recent (14d ago, +4)"
+        "recent (15d ago, +4)"
       ]
     },
     {
@@ -3920,7 +4141,7 @@
         "~A$8000m deal (+13)",
         "late-stage round (+6)",
         "Australian signal 1/3 (+3)",
-        "recent (1d ago, +8)"
+        "recent (2d ago, +8)"
       ]
     },
     {
@@ -3953,7 +4174,7 @@
         "IPO / listing (+28)",
         "~A$8m deal (+5)",
         "Australian signal 2/3 (+7)",
-        "recent (21d ago, +4)"
+        "recent (22d ago, +4)"
       ]
     },
     {
@@ -3992,7 +4213,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 3/3 (+10)",
-        "recent (27d ago, +4)",
+        "recent (28d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -4041,6 +4262,102 @@
         "~A$8m deal (+5)",
         "Australian signal 2/3 (+7)",
         "3 articles (+4)"
+      ]
+    },
+    {
+      "id": "hl:what does the koala companys asx koa asx debut and",
+      "company": null,
+      "counterparty": null,
+      "type": "ipo",
+      "tags": [
+        "ipo"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 2,
+      "text": "What Does The Koala Company's (ASX:KOA) ASX Debut and First Annual Result Mean for the Furniture Brand? What Does The Koala Company's (ASX:KOA) ASX Debut and First Annual Result Mean for the Furniture Brand? Kalkine",
+      "firstSeen": "2026-12-17T22:57:21.085Z",
+      "articles": [
+        {
+          "title": "What Does The Koala Company's (ASX:KOA) ASX Debut and First Annual Result Mean for the Furniture Brand?",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPazBQZi1OUEJFVWRRTV9hdWNfVE9uUFFwaFM0ZU5DQ1M2OXUyZFVoTDhkXzEtUllmTzlsNFJvWEp3SXFFZnBOMUtQcWRjaXE1T2hRNWFCQld4MWlBaTRCVVNOYkx1ZmxaTjZ3ZHloYWdsbEcyWDJTcUdZbktKdGFYN2NqdkpoX3I4M2pLN0IxR1BrWGliNk03QUlyRnVGWmZ2TEl0Q1FfX3lCWktkV0FCTXdUaTR3TW9MMEdlcjBhd0tadkliT29hYW5GZkJtR2hO?oc=5",
+          "source": "Kalkine",
+          "pubDate": "Thu, 17 Dec 2026 09:12:00 GMT",
+          "via": "ipo"
+        }
+      ],
+      "latestPubDate": "2026-12-17T09:12:00.000Z",
+      "score": 43,
+      "reasons": [
+        "IPO / listing (+28)",
+        "Australian signal 2/3 (+7)",
+        "recent (1d ago, +8)"
+      ]
+    },
+    {
+      "id": "hl:what does the ai private opportunities trusts asx aix asx",
+      "company": null,
+      "counterparty": null,
+      "type": "ipo",
+      "tags": [
+        "ipo"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 2,
+      "text": "What Does the Ai Private Opportunities Trust's (ASX:AIX) ASX Debut Mean for Investors in Private AI Companies? What Does the Ai Private Opportunities Trust's (ASX:AIX) ASX Debut Mean for Investors in Private AI Companies? Kalkine",
+      "firstSeen": "2026-12-17T22:57:21.085Z",
+      "articles": [
+        {
+          "title": "What Does the Ai Private Opportunities Trust's (ASX:AIX) ASX Debut Mean for Investors in Private AI Companies?",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQXU2ZFc4aU1NRUl2NFJ6NUdVZjU3T05KQmY2SnVJWXlZdWttOHc2R1VSa3hNT2s1N3F5aDBRcFRDbGZCazNySHNPdEQwdGFETGcybnhpRUdjNGk5NjhndURPekRoWWpNNjVDdnp5UndMc2o4TnVlUjBQNi1jUHhmNFVKMGZzblU5aXFBUE5ET08xdDExX19jaUVYVVE0aGthS2hCb3FQd09zUnpaTjdIdHFDUXhIN0xXb25HX2FqY0dJMDNXWnRENU41R3dsTmlfbFNlUlNfU2E3Zy1qS0Q3Z2Q1X2VBR2h1a05mb2hn?oc=5",
+          "source": "Kalkine",
+          "pubDate": "Thu, 17 Dec 2026 06:04:00 GMT",
+          "via": "ipo"
+        }
+      ],
+      "latestPubDate": "2026-12-17T06:04:00.000Z",
+      "score": 43,
+      "reasons": [
+        "IPO / listing (+28)",
+        "Australian signal 2/3 (+7)",
+        "recent (1d ago, +8)"
+      ]
+    },
+    {
+      "id": "hl:resources top 5 resouro fields unsolicited takeover offer australian rare",
+      "company": null,
+      "counterparty": null,
+      "type": "takeover",
+      "tags": [
+        "takeover"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 2,
+      "text": "Resources Top 5: Resouro fields unsolicited takeover offer, Australian Rare Earths produces MREO Resources Top 5: Resouro fields unsolicited takeover offer, Australian Rare Earths produces MREO Stockhead",
+      "firstSeen": "2026-12-17T22:57:21.085Z",
+      "articles": [
+        {
+          "title": "Resources Top 5: Resouro fields unsolicited takeover offer, Australian Rare Earths produces MREO",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTlVzZUVHQXN1LVNiek01Mk5xRFhvV2hTazRFVkkzUGJ5X19RaGhFbERJU0hHVXJoWmRIVnRBaTdIS2NkVllxWnREcVZCaDYwQVlGS1Y0S3R0cUhEVWhmOHVBX045THIzakdhOWNINWVHMWd5UzAzSWNFekVMVTQzZDlnX3pCS1kyUUlQV0M3N0xKRGgwWXY5MmR2UHpuODZHWlNhQmRFWjdxUkRmOXJyZFJjdGMxQnlwY2tyQ3d0dnVodVdpekdTQ0R3?oc=5",
+          "source": "Stockhead",
+          "pubDate": "Thu, 17 Dec 2026 05:56:33 GMT",
+          "via": "takeover"
+        }
+      ],
+      "latestPubDate": "2026-12-17T05:56:33.000Z",
+      "score": 43,
+      "reasons": [
+        "Takeover / scheme (+28)",
+        "Australian signal 2/3 (+7)",
+        "recent (1d ago, +8)"
       ]
     },
     {
@@ -4102,7 +4419,7 @@
         "~A$160m deal (+10)",
         "late-stage round (+6)",
         "Australian signal 1/3 (+3)",
-        "recent (20d ago, +4)",
+        "recent (21d ago, +4)",
         "5 articles (+6)"
       ]
     },
@@ -4151,7 +4468,7 @@
         "~A$60m deal (+8)",
         "late-stage round (+6)",
         "Australian signal 2/3 (+7)",
-        "recent (23d ago, +4)",
+        "recent (24d ago, +4)",
         "3 articles (+4)"
       ]
     },
@@ -4655,6 +4972,39 @@
       ]
     },
     {
+      "id": "co:physical intelligence",
+      "company": "Physical Intelligence",
+      "counterparty": null,
+      "type": "funding",
+      "tags": [
+        "funding"
+      ],
+      "amountAudM": 32000,
+      "amountText": "$32 billion",
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 2,
+      "text": "Robot brain startup Physical Intelligence raises $2.3 billion at a $32 billion valuation Robot brain startup Physical Intelligence raises $2.3 billion at a $32 billion valuation Forbes Australia",
+      "firstSeen": "2026-12-17T22:57:21.085Z",
+      "articles": [
+        {
+          "title": "Robot brain startup Physical Intelligence raises $2.3 billion at a $32 billion valuation",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX3RVdmdGejlTVWNjZHlUQ1V2T3RsT1ViT2Z5UGJCYVE4NTNIUm85QlNBWk9ncHp6ckpvRjgtaXRzalhDeENJdFpMa0lYcWROXzVrazh6cUstamExRXJiTERnQTVQbmhIcURoejBaOVlVa2xFRTI5Xy0yQ2RsTlhyeDEydklNN3NLOFVleVNmSTVkUUZhdEZIVzFvTG1mR2pJLXBjN0JGS3NxNHJWMUJtR0Z1ODAyNGpoOE81NE5n?oc=5",
+          "source": "Forbes Australia",
+          "pubDate": "Wed, 16 Dec 2026 19:04:46 GMT",
+          "via": "funding-any"
+        }
+      ],
+      "latestPubDate": "2026-12-16T19:04:46.000Z",
+      "score": 42,
+      "reasons": [
+        "Funding round (+14)",
+        "~A$32000m deal (+13)",
+        "Australian signal 2/3 (+7)",
+        "recent (1d ago, +8)"
+      ]
+    },
+    {
       "id": "hl:halter hits 8 billion as 2026s biggest startup raises revealed",
       "company": null,
       "counterparty": null,
@@ -4684,7 +5034,7 @@
         "Funding round (+14)",
         "~A$8000m deal (+13)",
         "Australian signal 2/3 (+7)",
-        "recent (1d ago, +8)"
+        "recent (2d ago, +8)"
       ]
     },
     {
@@ -4729,46 +5079,6 @@
       ]
     },
     {
-      "id": "hl:japan australia drive asia pe revival with surge in take",
-      "company": null,
-      "counterparty": null,
-      "type": "takeover",
-      "tags": [
-        "takeover"
-      ],
-      "amountAudM": null,
-      "amountText": null,
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 1,
-      "text": "Japan, Australia drive Asia PE revival with surge in take-private deals Japan, Australia drive Asia PE revival with surge in take-private deals The Mighty 790 KFGO Japan, Australia drive Asia PE revival with surge in take-private deals Japan, Australia drive Asia PE revival with surge in take-private deals Reuters",
-      "firstSeen": "2026-12-17T00:59:19.189Z",
-      "articles": [
-        {
-          "title": "Japan, Australia drive Asia PE revival with surge in take-private deals",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcW5TYl95NE1jUzVmb2xJLWpZUkV4VGpRcE9PV2Y2WjNYbHFKaWh1U1FWWUtuQnd6ZDRQZVNqejVmbXZFZVZkWVFHb2w5YlFtM0pLNWJpcTl3bnJkM0FRaE1NNGhxZ1ZHTHJGc0hTSWFzR2RUQm5WbmlCLVFnQXJGYzVwQi14V3B2X291TGJrOVFRRTYzd0F6SUswS2k0ZlFp?oc=5",
-          "source": "The Mighty 790 KFGO",
-          "pubDate": "Wed, 16 Dec 2026 23:34:51 GMT",
-          "via": "private-equity"
-        },
-        {
-          "title": "Japan, Australia drive Asia PE revival with surge in take-private deals",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPS0tTd1FzZWJ4TGFJbTI5WG1tZzlxVTlFRVRxNG93OGJsRkl1TGZDMWVWNWtFcWpjaFpmTHJraFUxUHFZdDJDVXJkeE9ROG55TzM3ek5vZ0d6SlVfbXE5aVB4c25zRkkwdzdoUHFiR3FEWjJiM0F5MHptU3FRUDloQVpiajZ1LXJaQ2hISTR1SFlkS2FUd1RrU3h6d2RhaDZIWUx2c2dWY0EyTzc3bngtTjhHY1NRQ1N5UHNpc0lubw?oc=5",
-          "source": "Reuters",
-          "pubDate": "Wed, 16 Dec 2026 23:12:43 GMT",
-          "via": "takeover"
-        }
-      ],
-      "latestPubDate": "2026-12-16T23:34:51.000Z",
-      "score": 41,
-      "reasons": [
-        "Takeover / scheme (+28)",
-        "Australian signal 1/3 (+3)",
-        "recent (0d ago, +8)",
-        "2 articles (+2)"
-      ]
-    },
-    {
       "id": "hl:overwatch technologies holds inaugural annual general meeting following asx listing",
       "company": null,
       "counterparty": null,
@@ -4804,7 +5114,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (3d ago, +8)",
+        "recent (4d ago, +8)",
         "2 articles (+2)"
       ]
     },
@@ -4845,7 +5155,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (6d ago, +8)",
+        "recent (7d ago, +8)",
         "2 articles (+2)"
       ]
     },
@@ -4878,7 +5188,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (8d ago, +4)"
+        "recent (9d ago, +4)"
       ]
     },
     {
@@ -4910,7 +5220,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (9d ago, +4)"
+        "recent (10d ago, +4)"
       ]
     },
     {
@@ -4942,7 +5252,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (10d ago, +4)"
+        "recent (11d ago, +4)"
       ]
     },
     {
@@ -4974,7 +5284,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (13d ago, +4)"
+        "recent (14d ago, +4)"
       ]
     },
     {
@@ -5006,7 +5316,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (14d ago, +4)"
+        "recent (15d ago, +4)"
       ]
     },
     {
@@ -5038,7 +5348,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (16d ago, +4)"
+        "recent (17d ago, +4)"
       ]
     },
     {
@@ -5070,7 +5380,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (16d ago, +4)"
+        "recent (17d ago, +4)"
       ]
     },
     {
@@ -5109,7 +5419,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (17d ago, +4)",
+        "recent (18d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -5142,7 +5452,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (20d ago, +4)"
+        "recent (21d ago, +4)"
       ]
     },
     {
@@ -5174,7 +5484,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (20d ago, +4)"
+        "recent (21d ago, +4)"
       ]
     },
     {
@@ -5206,7 +5516,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (21d ago, +4)"
+        "recent (22d ago, +4)"
       ]
     },
     {
@@ -5245,7 +5555,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (23d ago, +4)",
+        "recent (24d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -5285,41 +5595,8 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (28d ago, +4)",
+        "recent (29d ago, +4)",
         "2 articles (+2)"
-      ]
-    },
-    {
-      "id": "hl:mayne pharma rockets 79pc on takeover bid chalmers aims to",
-      "company": null,
-      "counterparty": null,
-      "type": "pe",
-      "tags": [
-        "pe",
-        "takeover"
-      ],
-      "amountAudM": null,
-      "amountText": null,
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 1,
-      "text": "Mayne Pharma rockets 79pc on takeover bid; Chalmers aims to cut red tape on tax; Gilbert + Tobin private equity partner resigns Mayne Pharma rockets 79pc on takeover bid; Chalmers aims to cut red tape on tax; Gilbert + Tobin private equity partner resigns AFR",
-      "firstSeen": "2026-11-21T00:55:14.477Z",
-      "articles": [
-        {
-          "title": "Mayne Pharma rockets 79pc on takeover bid; Chalmers aims to cut red tape on tax; Gilbert + Tobin private equity partner resigns",
-          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPWVFBRGxwaWJ1YUQ3YnM3TkE4Z2RwN1FpNTBYMWV4V09aYmY3MlA0WDB4aE9aaHFhSHZsVnlNYkdXVDEzSXVWR2NiUTV3S2JvRHVSWk5kSW9Ga1hLRmFHMUhTeG5vSTdDZVpUQjEyMUNSY3U2MW1Fa2JYczV0UzZ6alVhbUZic0pyYkN3Q3JIUnozZmZGNE5fc0dQZ3pBek9scE1XN2NheDl0cGlrZHV5bHM5Vkp3SzVsZGR1T1RVYnI4U0tEYW84a2xNNzRiRFlCRlVKRExHaHNsTndNNjNPSVFWZDB3bFg0N3JPdTBHUWYyS3pfRXBiT0Q0X1JUYmxSMUxXM2pwN0xJak5IaW9B?oc=5",
-          "source": "AFR",
-          "pubDate": "Tue, 17 Nov 2026 01:02:00 GMT",
-          "via": "takeover"
-        }
-      ],
-      "latestPubDate": "2026-11-17T01:02:00.000Z",
-      "score": 41,
-      "reasons": [
-        "Private equity deal (+34)",
-        "Australian signal 1/3 (+3)",
-        "recent (30d ago, +4)"
       ]
     },
     {
@@ -5452,7 +5729,7 @@
         "Funding round (+14)",
         "~A$8000m deal (+13)",
         "Australian signal 1/3 (+3)",
-        "recent (1d ago, +8)",
+        "recent (2d ago, +8)",
         "2 articles (+2)"
       ]
     },
@@ -5486,7 +5763,7 @@
         "IPO / listing (+28)",
         "~A$8m deal (+5)",
         "Australian signal 1/3 (+3)",
-        "recent (10d ago, +4)"
+        "recent (11d ago, +4)"
       ]
     },
     {
@@ -5594,6 +5871,118 @@
       ]
     },
     {
+      "id": "co:grapple",
+      "company": "Grapple",
+      "counterparty": null,
+      "type": "funding",
+      "tags": [
+        "funding"
+      ],
+      "amountAudM": 165,
+      "amountText": "$165m",
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "Invoice lender Grapple raises $10 million for SME finance Grapple bags $10m and a $165m debt facility to turn unpaid SME invoices into cash. Grapple raises $10m to fuel Australian SME invoice finance Grapple raises $10m to fuel Australian SME invoice finance FinTech Global Invoice lender Grapple raises $10 million for SME finance Invoice lender Grapple raises $10 million for SME finance Startup Daily",
+      "firstSeen": "2026-12-17T00:59:19.189Z",
+      "articles": [
+        {
+          "title": "Grapple raises $10m to fuel Australian SME invoice finance",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa0h1WDdZSTNpamUtRmc0Z3JaMHlSeXYwT3BYNnNqdzdqTUtBLVE2QWxNS0l5OWF5T3VCNDBsMGRnRlhLSjBYRGlSVnM4SGNmY3ZzNXVYQW1GOEdibFhxNVQyNHQwMG1uQ2Y5RWlBUWwyUV94eklHX0ZuRDloamUydG5DM3plNG9wX3hyd285TjBVYnRqbEQ4?oc=5",
+          "source": "FinTech Global",
+          "pubDate": "Thu, 17 Dec 2026 14:21:07 GMT",
+          "via": "funding-any"
+        },
+        {
+          "title": "Invoice lender Grapple raises $10 million for SME finance",
+          "link": "https://www.startupdaily.net/topic/funding/invoice-lender-grapple-raises-10-million-for-sme-finance/",
+          "source": "Startup Daily",
+          "pubDate": "Wed, 16 Dec 2026 00:40:56 +0000",
+          "via": "startupdaily"
+        },
+        {
+          "title": "Invoice lender Grapple raises $10 million for SME finance",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSVNTcFpBdUlmQ21jZWl3cnRsalRmeXZfbHFnZTlXcktjcDd1S3FfSUdBOHFwQkVmc3BxSk9MTU0wN25yV1VEOUl3VjhGTUs0Z0tkRnBQQU05cWlubUlHTlExazlmVVF1bC1LMTBFeFo4bERsOU9NMElOaXdXNEpsUVBCMEdFcUJhenNwTnBxdzJWNmw0dGkwRVlvMXI3M2d2YUE?oc=5",
+          "source": "Startup Daily",
+          "pubDate": "Wed, 16 Dec 2026 00:40:56 GMT",
+          "via": "funding-any"
+        }
+      ],
+      "latestPubDate": "2026-12-17T14:21:07.000Z",
+      "score": 39,
+      "reasons": [
+        "Funding round (+14)",
+        "~A$165m deal (+10)",
+        "Australian signal 1/3 (+3)",
+        "recent (0d ago, +8)",
+        "3 articles (+4)"
+      ]
+    },
+    {
+      "id": "hl:what happened to the czr resources takeover offer for zuleika",
+      "company": null,
+      "counterparty": null,
+      "type": "takeover",
+      "tags": [
+        "takeover"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "What Happened to the CZR Resources Takeover Offer for Zuleika Gold (ASX:ZAG)? What Happened to the CZR Resources Takeover Offer for Zuleika Gold (ASX:ZAG)? Kalkine",
+      "firstSeen": "2026-12-17T22:57:21.085Z",
+      "articles": [
+        {
+          "title": "What Happened to the CZR Resources Takeover Offer for Zuleika Gold (ASX:ZAG)?",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdmF5MjdFNk04NVRtQ0hjVC1DVzNXbGZ5eWNqWmsxNzBsVEg2U2cyZ1VzeGZBX0NDaFk5cDI1YUNsNlBFbGNZZklpRGxOTHh4eFRQUjJUM3VwSTlpTllPSWpWLWdJZ3NYeVBrX0F6VEJ6Ym04MlNZNU5ueHJyM0I5TjhaOUl0bHFCYlFndWpmRGhOVmhJSllEcjg1ZTJBaE1HS0k0VVJrbVFUSXRk?oc=5",
+          "source": "Kalkine",
+          "pubDate": "Thu, 17 Dec 2026 11:55:00 GMT",
+          "via": "takeover"
+        }
+      ],
+      "latestPubDate": "2026-12-17T11:55:00.000Z",
+      "score": 39,
+      "reasons": [
+        "Takeover / scheme (+28)",
+        "Australian signal 1/3 (+3)",
+        "recent (0d ago, +8)"
+      ]
+    },
+    {
+      "id": "hl:news charter halls new property trust edges above 5 issue",
+      "company": null,
+      "counterparty": null,
+      "type": "ipo",
+      "tags": [
+        "ipo"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "News | Charter Hall's new property trust edges above $5 issue price on ASX debut News | Charter Hall's new property trust edges above $5 issue price on ASX debut CoStar",
+      "firstSeen": "2026-12-17T22:57:21.085Z",
+      "articles": [
+        {
+          "title": "News | Charter Hall's new property trust edges above $5 issue price on ASX debut",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM2ozazBfVVNtNU1sQUZ1aHhwbm5LWmY3OXV4cDdhS1BIY3I4RzZFYUtTM1doc3lOM0RLdm8tSElKU0h5VmFBbi1SbTA0MzNZeFpxc2F6QzJFckNJZDczUWdQUFNFUnFGT21EX2MwenRfMzA5MHRKWXRnak9jQnpqSzI4Y19CX3BsQUd6UERaY3ViejNoWWE4a2c3ZWxIdmVVZEwwWFRPX21aZHdYMTBJMF9IZw?oc=5",
+          "source": "CoStar",
+          "pubDate": "Thu, 17 Dec 2026 03:21:58 GMT",
+          "via": "ipo"
+        }
+      ],
+      "latestPubDate": "2026-12-17T03:21:58.000Z",
+      "score": 39,
+      "reasons": [
+        "IPO / listing (+28)",
+        "Australian signal 1/3 (+3)",
+        "recent (1d ago, +8)"
+      ]
+    },
+    {
       "id": "hl:japan and australia take privates put asian pe back on",
       "company": null,
       "counterparty": null,
@@ -5622,7 +6011,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (0d ago, +8)"
+        "recent (1d ago, +8)"
       ]
     },
     {
@@ -5654,7 +6043,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (1d ago, +8)"
+        "recent (2d ago, +8)"
       ]
     },
     {
@@ -5686,7 +6075,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (3d ago, +8)"
+        "recent (4d ago, +8)"
       ]
     },
     {
@@ -5718,7 +6107,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (5d ago, +8)"
+        "recent (6d ago, +8)"
       ]
     },
     {
@@ -5750,7 +6139,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (6d ago, +8)"
+        "recent (7d ago, +8)"
       ]
     },
     {
@@ -5782,7 +6171,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (6d ago, +8)"
+        "recent (7d ago, +8)"
       ]
     },
     {
@@ -5814,7 +6203,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (6d ago, +8)"
+        "recent (7d ago, +8)"
       ]
     },
     {
@@ -5846,7 +6235,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (6d ago, +8)"
+        "recent (7d ago, +8)"
       ]
     },
     {
@@ -5878,7 +6267,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (6d ago, +8)"
+        "recent (7d ago, +8)"
       ]
     },
     {
@@ -5910,7 +6299,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (6d ago, +8)"
+        "recent (7d ago, +8)"
       ]
     },
     {
@@ -5938,38 +6327,6 @@
         }
       ],
       "latestPubDate": "2026-12-11T01:35:00.000Z",
-      "score": 39,
-      "reasons": [
-        "Takeover / scheme (+28)",
-        "Australian signal 1/3 (+3)",
-        "recent (6d ago, +8)"
-      ]
-    },
-    {
-      "id": "hl:first au limited asx fau extends takeover offer for javelin",
-      "company": null,
-      "counterparty": null,
-      "type": "takeover",
-      "tags": [
-        "takeover"
-      ],
-      "amountAudM": null,
-      "amountText": null,
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 1,
-      "text": "First Au Limited (ASX:FAU) Extends Takeover Offer for Javelin Minerals to 21 December 2026 First Au Limited (ASX:FAU) Extends Takeover Offer for Javelin Minerals to 21 December 2026 Kalkine",
-      "firstSeen": "2026-12-11T09:49:46.720Z",
-      "articles": [
-        {
-          "title": "First Au Limited (ASX:FAU) Extends Takeover Offer for Javelin Minerals to 21 December 2026",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOT1pFa2FyTHBjUWRLRHFhdmdTUE1WZXdIX2tLc0h5c3N4VjFySTB0VGwwcGhHTmZNbWpub083b2NMek5ydnZjTENLR1lHNWpaY3JBR0JfUC10eGZOdEpCMmxYVGlPbXlLQ3A1T19hUlFvbGgxUE5wcmJIbElpSHYwRWFWYmxBSlA3a3luQVRNMC1zMHBNVDFGTHVlRm5nR2FaZFluTFppc0hqWjBPYWFoQ0JXbVdTckZ3UnJHdTRVQQ?oc=5",
-          "source": "Kalkine",
-          "pubDate": "Thu, 10 Dec 2026 03:47:00 GMT",
-          "via": "takeover"
-        }
-      ],
-      "latestPubDate": "2026-12-10T03:47:00.000Z",
       "score": 39,
       "reasons": [
         "Takeover / scheme (+28)",
@@ -6006,7 +6363,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (7d ago, +4)"
+        "recent (8d ago, +4)"
       ]
     },
     {
@@ -6038,7 +6395,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (13d ago, +4)"
+        "recent (14d ago, +4)"
       ]
     },
     {
@@ -6070,7 +6427,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (14d ago, +4)"
+        "recent (15d ago, +4)"
       ]
     },
     {
@@ -6134,7 +6491,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (15d ago, +4)"
+        "recent (16d ago, +4)"
       ]
     },
     {
@@ -6175,7 +6532,7 @@
         "~A$186m deal (+10)",
         "late-stage round (+6)",
         "Australian signal 1/3 (+3)",
-        "recent (15d ago, +4)",
+        "recent (16d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -6208,7 +6565,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (16d ago, +4)"
+        "recent (17d ago, +4)"
       ]
     },
     {
@@ -6240,7 +6597,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (20d ago, +4)"
+        "recent (21d ago, +4)"
       ]
     },
     {
@@ -6272,7 +6629,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (21d ago, +4)"
+        "recent (22d ago, +4)"
       ]
     },
     {
@@ -6304,7 +6661,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (21d ago, +4)"
+        "recent (22d ago, +4)"
       ]
     },
     {
@@ -6336,7 +6693,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (22d ago, +4)"
+        "recent (23d ago, +4)"
       ]
     },
     {
@@ -6382,7 +6739,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (23d ago, +4)",
+        "recent (24d ago, +4)",
         "3 articles (+4)"
       ]
     },
@@ -6415,7 +6772,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (23d ago, +4)"
+        "recent (24d ago, +4)"
       ]
     },
     {
@@ -6447,7 +6804,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (24d ago, +4)"
+        "recent (25d ago, +4)"
       ]
     },
     {
@@ -6479,7 +6836,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (24d ago, +4)"
+        "recent (25d ago, +4)"
       ]
     },
     {
@@ -6511,7 +6868,39 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (24d ago, +4)"
+        "recent (25d ago, +4)"
+      ]
+    },
+    {
+      "id": "hl:anthropic value drops after record breaking ipo",
+      "company": null,
+      "counterparty": null,
+      "type": "ipo",
+      "tags": [
+        "ipo"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 2,
+      "text": "Anthropic value drops after record-breaking IPO Anthropic value drops after record-breaking IPO ABC News & Headlines – Australian Broadcasting Corporation",
+      "firstSeen": "2026-12-17T22:57:21.085Z",
+      "articles": [
+        {
+          "title": "Anthropic value drops after record-breaking IPO",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQUVLNFRkMm16c0xPNldrT0M3RzFNcGNzVWtJV3ZpRFdsQ0hNSUlPelcwb1Q5eDFKUWlWbGNaemROZEhSUk5fVEczQ3k4QzY2XzZFV0xfNE0xUTdmVDRBR0h1NVVQamNLa2o5Q2ZqWGd5ekJZUElrbjFPY3VOVkVLOVg0VXdPTmNEcllvaFdnV1hNSi13d2tERGU4aW8xakJfcHFKNUd4bE9Mdw?oc=5",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+          "pubDate": "Fri, 20 Nov 2026 08:00:00 GMT",
+          "via": "ipo"
+        }
+      ],
+      "latestPubDate": "2026-11-20T08:00:00.000Z",
+      "score": 39,
+      "reasons": [
+        "IPO / listing (+28)",
+        "Australian signal 2/3 (+7)",
+        "recent (28d ago, +4)"
       ]
     },
     {
@@ -6543,7 +6932,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (28d ago, +4)"
+        "recent (29d ago, +4)"
       ]
     },
     {
@@ -6575,7 +6964,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (28d ago, +4)"
+        "recent (29d ago, +4)"
       ]
     },
     {
@@ -6681,6 +7070,39 @@
       ]
     },
     {
+      "id": "hl:record funding fewer deals what vcs bumper 2026 isnt telling",
+      "company": null,
+      "counterparty": null,
+      "type": "funding",
+      "tags": [
+        "funding"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": true,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "Record funding, fewer deals: What VC’s bumper 2026 isn’t telling founders Times are changing for startups trying to raise capital. Here's what 2027 could bring.",
+      "firstSeen": "2026-12-17T22:57:21.085Z",
+      "articles": [
+        {
+          "title": "Record funding, fewer deals: What VC’s bumper 2026 isn’t telling founders",
+          "link": "https://www.startupdaily.net/topic/venture-capital/record-funding-fewer-deals-what-vcs-bumper-2026-isnt-telling-founders/",
+          "source": "Startup Daily",
+          "pubDate": "Thu, 17 Dec 2026 01:27:39 +0000",
+          "via": "startupdaily"
+        }
+      ],
+      "latestPubDate": "2026-12-17T01:27:39.000Z",
+      "score": 37,
+      "reasons": [
+        "Funding round (+14)",
+        "founder/family-owned mention (+12)",
+        "Australian signal 1/3 (+3)",
+        "recent (1d ago, +8)"
+      ]
+    },
+    {
       "id": "co:eight aussie",
       "company": "Eight Aussie",
       "counterparty": null,
@@ -6717,8 +7139,40 @@
         "Funding round (+14)",
         "~A$111.2m deal (+10)",
         "Australian signal 2/3 (+7)",
-        "recent (20d ago, +4)",
+        "recent (21d ago, +4)",
         "2 articles (+2)"
+      ]
+    },
+    {
+      "id": "hl:mayne pharma rockets 79pc on takeover bid chalmers aims to",
+      "company": null,
+      "counterparty": null,
+      "type": "pe",
+      "tags": [
+        "pe",
+        "takeover"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "Mayne Pharma rockets 79pc on takeover bid; Chalmers aims to cut red tape on tax; Gilbert + Tobin private equity partner resigns Mayne Pharma rockets 79pc on takeover bid; Chalmers aims to cut red tape on tax; Gilbert + Tobin private equity partner resigns AFR",
+      "firstSeen": "2026-11-21T00:55:14.477Z",
+      "articles": [
+        {
+          "title": "Mayne Pharma rockets 79pc on takeover bid; Chalmers aims to cut red tape on tax; Gilbert + Tobin private equity partner resigns",
+          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPWVFBRGxwaWJ1YUQ3YnM3TkE4Z2RwN1FpNTBYMWV4V09aYmY3MlA0WDB4aE9aaHFhSHZsVnlNYkdXVDEzSXVWR2NiUTV3S2JvRHVSWk5kSW9Ga1hLRmFHMUhTeG5vSTdDZVpUQjEyMUNSY3U2MW1Fa2JYczV0UzZ6alVhbUZic0pyYkN3Q3JIUnozZmZGNE5fc0dQZ3pBek9scE1XN2NheDl0cGlrZHV5bHM5Vkp3SzVsZGR1T1RVYnI4U0tEYW84a2xNNzRiRFlCRlVKRExHaHNsTndNNjNPSVFWZDB3bFg0N3JPdTBHUWYyS3pfRXBiT0Q0X1JUYmxSMUxXM2pwN0xJak5IaW9B?oc=5",
+          "source": "AFR",
+          "pubDate": "Tue, 17 Nov 2026 01:02:00 GMT",
+          "via": "takeover"
+        }
+      ],
+      "latestPubDate": "2026-11-17T01:02:00.000Z",
+      "score": 37,
+      "reasons": [
+        "Private equity deal (+34)",
+        "Australian signal 1/3 (+3)"
       ]
     },
     {
@@ -7052,36 +7506,35 @@
       ]
     },
     {
-      "id": "co:grapple",
-      "company": "Grapple",
+      "id": "hl:first au limited asx fau extends takeover offer for javelin",
+      "company": null,
       "counterparty": null,
-      "type": "funding",
+      "type": "takeover",
       "tags": [
-        "funding"
+        "takeover"
       ],
-      "amountAudM": 165,
-      "amountText": "$165m",
+      "amountAudM": null,
+      "amountText": null,
       "founderSignal": false,
       "secondarySignal": false,
       "auConfidence": 1,
-      "text": "Invoice lender Grapple raises $10 million for SME finance Grapple bags $10m and a $165m debt facility to turn unpaid SME invoices into cash.",
-      "firstSeen": "2026-12-17T00:59:19.189Z",
+      "text": "First Au Limited (ASX:FAU) Extends Takeover Offer for Javelin Minerals to 21 December 2026 First Au Limited (ASX:FAU) Extends Takeover Offer for Javelin Minerals to 21 December 2026 Kalkine",
+      "firstSeen": "2026-12-11T09:49:46.720Z",
       "articles": [
         {
-          "title": "Invoice lender Grapple raises $10 million for SME finance",
-          "link": "https://www.startupdaily.net/topic/funding/invoice-lender-grapple-raises-10-million-for-sme-finance/",
-          "source": "Startup Daily",
-          "pubDate": "Wed, 16 Dec 2026 00:40:56 +0000",
-          "via": "startupdaily"
+          "title": "First Au Limited (ASX:FAU) Extends Takeover Offer for Javelin Minerals to 21 December 2026",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOT1pFa2FyTHBjUWRLRHFhdmdTUE1WZXdIX2tLc0h5c3N4VjFySTB0VGwwcGhHTmZNbWpub083b2NMek5ydnZjTENLR1lHNWpaY3JBR0JfUC10eGZOdEpCMmxYVGlPbXlLQ3A1T19hUlFvbGgxUE5wcmJIbElpSHYwRWFWYmxBSlA3a3luQVRNMC1zMHBNVDFGTHVlRm5nR2FaZFluTFppc0hqWjBPYWFoQ0JXbVdTckZ3UnJHdTRVQQ?oc=5",
+          "source": "Kalkine",
+          "pubDate": "Thu, 10 Dec 2026 03:47:00 GMT",
+          "via": "takeover"
         }
       ],
-      "latestPubDate": "2026-12-16T00:40:56.000Z",
+      "latestPubDate": "2026-12-10T03:47:00.000Z",
       "score": 35,
       "reasons": [
-        "Funding round (+14)",
-        "~A$165m deal (+10)",
+        "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (1d ago, +8)"
+        "recent (8d ago, +4)"
       ]
     },
     {
@@ -7113,7 +7566,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (7d ago, +4)"
+        "recent (8d ago, +4)"
       ]
     },
     {
@@ -7145,7 +7598,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (8d ago, +4)"
+        "recent (9d ago, +4)"
       ]
     },
     {
@@ -7177,7 +7630,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (8d ago, +4)"
+        "recent (9d ago, +4)"
       ]
     },
     {
@@ -7209,7 +7662,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (8d ago, +4)"
+        "recent (9d ago, +4)"
       ]
     },
     {
@@ -7241,7 +7694,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (9d ago, +4)"
+        "recent (10d ago, +4)"
       ]
     },
     {
@@ -7273,7 +7726,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (9d ago, +4)"
+        "recent (10d ago, +4)"
       ]
     },
     {
@@ -7337,7 +7790,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (10d ago, +4)"
+        "recent (11d ago, +4)"
       ]
     },
     {
@@ -7369,7 +7822,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (12d ago, +4)"
+        "recent (13d ago, +4)"
       ]
     },
     {
@@ -7433,7 +7886,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (13d ago, +4)"
+        "recent (14d ago, +4)"
       ]
     },
     {
@@ -7465,7 +7918,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (13d ago, +4)"
+        "recent (14d ago, +4)"
       ]
     },
     {
@@ -7497,7 +7950,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (13d ago, +4)"
+        "recent (14d ago, +4)"
       ]
     },
     {
@@ -7529,7 +7982,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (13d ago, +4)"
+        "recent (14d ago, +4)"
       ]
     },
     {
@@ -7561,7 +8014,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (14d ago, +4)"
+        "recent (15d ago, +4)"
       ]
     },
     {
@@ -7593,7 +8046,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (14d ago, +4)"
+        "recent (15d ago, +4)"
       ]
     },
     {
@@ -7625,7 +8078,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (14d ago, +4)"
+        "recent (15d ago, +4)"
       ]
     },
     {
@@ -7689,7 +8142,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (16d ago, +4)"
+        "recent (17d ago, +4)"
       ]
     },
     {
@@ -7721,7 +8174,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (16d ago, +4)"
+        "recent (17d ago, +4)"
       ]
     },
     {
@@ -7754,7 +8207,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (16d ago, +4)"
+        "recent (17d ago, +4)"
       ]
     },
     {
@@ -7818,7 +8271,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (17d ago, +4)"
+        "recent (18d ago, +4)"
       ]
     },
     {
@@ -7850,7 +8303,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (17d ago, +4)"
+        "recent (18d ago, +4)"
       ]
     },
     {
@@ -7882,7 +8335,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (17d ago, +4)"
+        "recent (18d ago, +4)"
       ]
     },
     {
@@ -7914,7 +8367,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (17d ago, +4)"
+        "recent (18d ago, +4)"
       ]
     },
     {
@@ -7978,7 +8431,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (20d ago, +4)"
+        "recent (21d ago, +4)"
       ]
     },
     {
@@ -8010,7 +8463,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (20d ago, +4)"
+        "recent (21d ago, +4)"
       ]
     },
     {
@@ -8043,7 +8496,7 @@
         "Funding round (+14)",
         "~A$111.2m deal (+10)",
         "Australian signal 2/3 (+7)",
-        "recent (20d ago, +4)"
+        "recent (21d ago, +4)"
       ]
     },
     {
@@ -8075,7 +8528,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (20d ago, +4)"
+        "recent (21d ago, +4)"
       ]
     },
     {
@@ -8107,7 +8560,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (20d ago, +4)"
+        "recent (21d ago, +4)"
       ]
     },
     {
@@ -8139,7 +8592,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (21d ago, +4)"
+        "recent (22d ago, +4)"
       ]
     },
     {
@@ -8171,7 +8624,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (21d ago, +4)"
+        "recent (22d ago, +4)"
       ]
     },
     {
@@ -8205,7 +8658,7 @@
         "~A$40m deal (+8)",
         "late-stage round (+6)",
         "Australian signal 1/3 (+3)",
-        "recent (22d ago, +4)"
+        "recent (23d ago, +4)"
       ]
     },
     {
@@ -8237,7 +8690,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (22d ago, +4)"
+        "recent (23d ago, +4)"
       ]
     },
     {
@@ -8269,7 +8722,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (22d ago, +4)"
+        "recent (23d ago, +4)"
       ]
     },
     {
@@ -8301,7 +8754,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (22d ago, +4)"
+        "recent (23d ago, +4)"
       ]
     },
     {
@@ -8333,7 +8786,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (22d ago, +4)"
+        "recent (23d ago, +4)"
       ]
     },
     {
@@ -8365,7 +8818,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (23d ago, +4)"
+        "recent (24d ago, +4)"
       ]
     },
     {
@@ -8397,7 +8850,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (23d ago, +4)"
+        "recent (24d ago, +4)"
       ]
     },
     {
@@ -8431,7 +8884,7 @@
         "~A$60m deal (+8)",
         "late-stage round (+6)",
         "Australian signal 1/3 (+3)",
-        "recent (23d ago, +4)"
+        "recent (24d ago, +4)"
       ]
     },
     {
@@ -8463,7 +8916,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (24d ago, +4)"
+        "recent (25d ago, +4)"
       ]
     },
     {
@@ -8495,7 +8948,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (27d ago, +4)"
+        "recent (28d ago, +4)"
       ]
     },
     {
@@ -8527,7 +8980,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (27d ago, +4)"
+        "recent (28d ago, +4)"
       ]
     },
     {
@@ -8559,7 +9012,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (27d ago, +4)"
+        "recent (28d ago, +4)"
       ]
     },
     {
@@ -8591,7 +9044,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (28d ago, +4)"
+        "recent (29d ago, +4)"
       ]
     },
     {
@@ -8623,7 +9076,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (28d ago, +4)"
+        "recent (29d ago, +4)"
       ]
     },
     {
@@ -8655,7 +9108,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (28d ago, +4)"
+        "recent (29d ago, +4)"
       ]
     },
     {
@@ -8687,7 +9140,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (28d ago, +4)"
+        "recent (29d ago, +4)"
       ]
     },
     {
@@ -8751,7 +9204,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (29d ago, +4)"
+        "recent (30d ago, +4)"
       ]
     },
     {
@@ -8783,7 +9236,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (29d ago, +4)"
+        "recent (30d ago, +4)"
       ]
     },
     {
@@ -8811,102 +9264,6 @@
         }
       ],
       "latestPubDate": "2026-11-17T23:24:11.000Z",
-      "score": 35,
-      "reasons": [
-        "Takeover / scheme (+28)",
-        "Australian signal 1/3 (+3)",
-        "recent (29d ago, +4)"
-      ]
-    },
-    {
-      "id": "hl:anthropic ipo to be priced at top of range bloomberg",
-      "company": null,
-      "counterparty": null,
-      "type": "ipo",
-      "tags": [
-        "ipo"
-      ],
-      "amountAudM": null,
-      "amountText": null,
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 1,
-      "text": "Anthropic IPO to be priced at top of range: Bloomberg Anthropic IPO to be priced at top of range: Bloomberg Capital Brief",
-      "firstSeen": "2026-11-23T10:17:48.546Z",
-      "articles": [
-        {
-          "title": "Anthropic IPO to be priced at top of range: Bloomberg",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVzQzVlBUM2VlMHJrdnVOanRuOFg0ME04cnZPZGczRENEdTN6ZG5tQXhIc203d0RTT252b05ubV9FU0dCcXMzeGFJMzBZcFdNRE4xTDQ2OF9iS3ZoNHV3WDRBUEhVTl9SNXlMME5nbmdxSThUSFV1M2pDU1RTMTg4S19HQ2Vkb1dFS3N4c25qWlNPaDgtWjV3ZzMzaXlaeVM0WTVubUdEamNUT3JGNWJqTGhqTVJKUEYyOHNoakRGX3hnTzlEQ1Jv?oc=5",
-          "source": "Capital Brief",
-          "pubDate": "Tue, 17 Nov 2026 16:56:20 GMT",
-          "via": "site-capitalbrief"
-        }
-      ],
-      "latestPubDate": "2026-11-17T16:56:20.000Z",
-      "score": 35,
-      "reasons": [
-        "IPO / listing (+28)",
-        "Australian signal 1/3 (+3)",
-        "recent (29d ago, +4)"
-      ]
-    },
-    {
-      "id": "hl:amazon google set to own 28 of anthropic after ipo",
-      "company": null,
-      "counterparty": null,
-      "type": "ipo",
-      "tags": [
-        "ipo"
-      ],
-      "amountAudM": null,
-      "amountText": null,
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 1,
-      "text": "Amazon, Google set to own 28% of Anthropic after IPO Amazon, Google set to own 28% of Anthropic after IPO Capital Brief",
-      "firstSeen": "2026-11-24T04:21:58.314Z",
-      "articles": [
-        {
-          "title": "Amazon, Google set to own 28% of Anthropic after IPO",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSFg4UnRPSGpRZkdzVjBNRWVqcUVjU2thcHNBdnl4bXBnN014YmlZNThwc0tvbDB1S0dabnpvS0xuU1BMMnNxYWhsVFdpb3RLemc2a19iZkpLb1A4dEhtWkJiTXY1NW9Pd2NhMzRPak13MWZaTnQxUlpHMHk1ZndYbnJpNk9EZmxPSTc3M0p4VXotbkR0VVBOMWprYlFNODZjSXo5SzJ5ek9LUVJTRjlDTS1nYVBGbjBXYzk1czdxeUQ0Sng1?oc=5",
-          "source": "Capital Brief",
-          "pubDate": "Tue, 17 Nov 2026 13:51:18 GMT",
-          "via": "site-capitalbrief"
-        }
-      ],
-      "latestPubDate": "2026-11-17T13:51:18.000Z",
-      "score": 35,
-      "reasons": [
-        "IPO / listing (+28)",
-        "Australian signal 1/3 (+3)",
-        "recent (29d ago, +4)"
-      ]
-    },
-    {
-      "id": "hl:mayne pharma shares surge on 407 mln takeover offer from",
-      "company": null,
-      "counterparty": null,
-      "type": "takeover",
-      "tags": [
-        "takeover"
-      ],
-      "amountAudM": null,
-      "amountText": null,
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 1,
-      "text": "Mayne Pharma shares surge on $407 mln takeover offer from Gedeon Richter Mayne Pharma shares surge on $407 mln takeover offer from Gedeon Richter Yahoo Finance Australia",
-      "firstSeen": "2026-11-21T00:55:14.477Z",
-      "articles": [
-        {
-          "title": "Mayne Pharma shares surge on $407 mln takeover offer from Gedeon Richter",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOUYtdGFZZTdtQnloZEtrTFMwNlZkb1pveV9YSFl5YjFENms5SkNyZE9PSnd6RkRJMlpnTl9ZcUhZekh0UG4yVThOckRVbEpEY2hFRWp1aW5zbmI1TUd6UHNsZzNtSHF1ME0xMkZUeWJvX1FsbkFicmZhQXlabnF5U2M0VXc?oc=5",
-          "source": "Yahoo Finance Australia",
-          "pubDate": "Tue, 17 Nov 2026 01:31:00 GMT",
-          "via": "takeover"
-        }
-      ],
-      "latestPubDate": "2026-11-17T01:31:00.000Z",
       "score": 35,
       "reasons": [
         "Takeover / scheme (+28)",
@@ -9225,6 +9582,39 @@
       ]
     },
     {
+      "id": "hl:perth robotics firm ends 12 years of bootstrapping with 10",
+      "company": null,
+      "counterparty": null,
+      "type": "funding",
+      "tags": [
+        "funding"
+      ],
+      "amountAudM": 10.5,
+      "amountText": "$10.5 million",
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 2,
+      "text": "Perth robotics firm ends 12 years of bootstrapping with $10.5 million raise Perth’s Nexxis ends 12 years of bootstrapping to take maintenance robots global.",
+      "firstSeen": "2026-12-17T22:57:21.085Z",
+      "articles": [
+        {
+          "title": "Perth robotics firm ends 12 years of bootstrapping with $10.5 million raise",
+          "link": "https://www.startupdaily.net/topic/funding/perth-robotics-firm-ends-12-years-of-bootstrapping-with-10-5-million-raise/",
+          "source": "Startup Daily",
+          "pubDate": "Thu, 17 Dec 2026 03:37:50 +0000",
+          "via": "startupdaily"
+        }
+      ],
+      "latestPubDate": "2026-12-17T03:37:50.000Z",
+      "score": 34,
+      "reasons": [
+        "Funding round (+14)",
+        "~A$10.5m deal (+5)",
+        "Australian signal 2/3 (+7)",
+        "recent (1d ago, +8)"
+      ]
+    },
+    {
       "id": "hl:quadrant pe weighs 600m plus raising for new strategic equity",
       "company": null,
       "counterparty": null,
@@ -9254,7 +9644,7 @@
         "Funding round (+14)",
         "~A$600m deal (+13)",
         "Australian signal 1/3 (+3)",
-        "recent (11d ago, +4)"
+        "recent (12d ago, +4)"
       ]
     },
     {
@@ -9287,40 +9677,7 @@
         "Funding round (+14)",
         "~A$9300m deal (+13)",
         "Australian signal 1/3 (+3)",
-        "recent (14d ago, +4)"
-      ]
-    },
-    {
-      "id": "co:hercules",
-      "company": "Hercules",
-      "counterparty": null,
-      "type": "funding",
-      "tags": [
-        "funding"
-      ],
-      "amountAudM": 62,
-      "amountText": "$62m",
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 1,
-      "text": "AI software builder Hercules raises $62m in Series A funding AI software builder Hercules raises $62m in Series A funding Capital Brief",
-      "firstSeen": "2026-12-10T08:28:34.042Z",
-      "articles": [
-        {
-          "title": "AI software builder Hercules raises $62m in Series A funding",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcExXQl9IVlNzNk1tRU1wXzZDemE4eG5rXzlWVkVRQ1pTQS16OURaR1BqdTBvX1h1Qmt5bXZRaWw5Q2x2MTFORlp5Y0FvWlBhV3VZY0pnc1FBeHRaY2U0NXo3OHZIcFpoRURCVkk3dnlJYU0zVl9famRwcTVVRlcyYkhZTGtXdUlhZE81OTZjc00tb3NGRWtNa1BTckdidURBV0ZodWlGMmxsZ0xKcHdObTQ0bGhvU1FiRVFZZFE0VkhsZHNEcHJtZ1YxNVotaHR0?oc=5",
-          "source": "Capital Brief",
-          "pubDate": "Thu, 10 Dec 2026 02:09:00 GMT",
-          "via": "funding-any"
-        }
-      ],
-      "latestPubDate": "2026-12-10T02:09:00.000Z",
-      "score": 33,
-      "reasons": [
-        "Funding round (+14)",
-        "~A$62m deal (+8)",
-        "Australian signal 1/3 (+3)",
-        "recent (7d ago, +8)"
+        "recent (15d ago, +4)"
       ]
     },
     {
@@ -9353,7 +9710,7 @@
         "Funding round (+14)",
         "~A$60m deal (+8)",
         "Australian signal 2/3 (+7)",
-        "recent (23d ago, +4)"
+        "recent (24d ago, +4)"
       ]
     },
     {
@@ -9386,7 +9743,7 @@
         "Funding round (+14)",
         "~A$46.5m deal (+8)",
         "Australian signal 2/3 (+7)",
-        "recent (29d ago, +4)"
+        "recent (30d ago, +4)"
       ]
     },
     {
@@ -9420,6 +9777,38 @@
         "~A$415m deal (+10)",
         "late-stage round (+6)",
         "Australian signal 1/3 (+3)"
+      ]
+    },
+    {
+      "id": "hl:gaming what australias games industry thinks about grand theft auto",
+      "company": null,
+      "counterparty": null,
+      "type": "funding",
+      "tags": [
+        "funding"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 3,
+      "text": "GAMING: What Australia’s games industry thinks about Grand Theft Auto VI Aussie devs call GTA VI a bar-raiser, but warn it may drown indies. Here's what they praise, fear and steal.",
+      "firstSeen": "2026-12-17T22:57:21.085Z",
+      "articles": [
+        {
+          "title": "GAMING: What Australia’s games industry thinks about Grand Theft Auto VI",
+          "link": "https://www.startupdaily.net/after-hours/gaming/gaming-what-australias-games-industry-thinks-about-grand-theft-auto-vi/",
+          "source": "Startup Daily",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 +0000",
+          "via": "startupdaily"
+        }
+      ],
+      "latestPubDate": "2026-12-16T05:00:00.000Z",
+      "score": 32,
+      "reasons": [
+        "Funding round (+14)",
+        "Australian signal 3/3 (+10)",
+        "recent (2d ago, +8)"
       ]
     },
     {
@@ -9525,7 +9914,7 @@
         "Funding round (+14)",
         "~A$232.7m deal (+10)",
         "Australian signal 1/3 (+3)",
-        "recent (13d ago, +4)"
+        "recent (14d ago, +4)"
       ]
     },
     {
@@ -9558,7 +9947,7 @@
         "Funding round (+14)",
         "~A$232.7m deal (+10)",
         "Australian signal 1/3 (+3)",
-        "recent (13d ago, +4)"
+        "recent (14d ago, +4)"
       ]
     },
     {
@@ -9591,7 +9980,7 @@
         "Funding round (+14)",
         "~A$111.2m deal (+10)",
         "Australian signal 1/3 (+3)",
-        "recent (17d ago, +4)"
+        "recent (18d ago, +4)"
       ]
     },
     {
@@ -9624,7 +10013,7 @@
         "Funding round (+14)",
         "~A$100m deal (+10)",
         "Australian signal 1/3 (+3)",
-        "recent (18d ago, +4)"
+        "recent (19d ago, +4)"
       ]
     },
     {
@@ -9657,7 +10046,7 @@
         "Funding round (+14)",
         "~A$111.2m deal (+10)",
         "Australian signal 1/3 (+3)",
-        "recent (21d ago, +4)"
+        "recent (22d ago, +4)"
       ]
     },
     {
@@ -9690,7 +10079,100 @@
         "Funding round (+14)",
         "~A$240m deal (+10)",
         "Australian signal 1/3 (+3)",
-        "recent (22d ago, +4)"
+        "recent (23d ago, +4)"
+      ]
+    },
+    {
+      "id": "hl:anthropic ipo to be priced at top of range bloomberg",
+      "company": null,
+      "counterparty": null,
+      "type": "ipo",
+      "tags": [
+        "ipo"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "Anthropic IPO to be priced at top of range: Bloomberg Anthropic IPO to be priced at top of range: Bloomberg Capital Brief",
+      "firstSeen": "2026-11-23T10:17:48.546Z",
+      "articles": [
+        {
+          "title": "Anthropic IPO to be priced at top of range: Bloomberg",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVzQzVlBUM2VlMHJrdnVOanRuOFg0ME04cnZPZGczRENEdTN6ZG5tQXhIc203d0RTT252b05ubV9FU0dCcXMzeGFJMzBZcFdNRE4xTDQ2OF9iS3ZoNHV3WDRBUEhVTl9SNXlMME5nbmdxSThUSFV1M2pDU1RTMTg4S19HQ2Vkb1dFS3N4c25qWlNPaDgtWjV3ZzMzaXlaeVM0WTVubUdEamNUT3JGNWJqTGhqTVJKUEYyOHNoakRGX3hnTzlEQ1Jv?oc=5",
+          "source": "Capital Brief",
+          "pubDate": "Tue, 17 Nov 2026 16:56:20 GMT",
+          "via": "site-capitalbrief"
+        }
+      ],
+      "latestPubDate": "2026-11-17T16:56:20.000Z",
+      "score": 31,
+      "reasons": [
+        "IPO / listing (+28)",
+        "Australian signal 1/3 (+3)"
+      ]
+    },
+    {
+      "id": "hl:amazon google set to own 28 of anthropic after ipo",
+      "company": null,
+      "counterparty": null,
+      "type": "ipo",
+      "tags": [
+        "ipo"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "Amazon, Google set to own 28% of Anthropic after IPO Amazon, Google set to own 28% of Anthropic after IPO Capital Brief",
+      "firstSeen": "2026-11-24T04:21:58.314Z",
+      "articles": [
+        {
+          "title": "Amazon, Google set to own 28% of Anthropic after IPO",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSFg4UnRPSGpRZkdzVjBNRWVqcUVjU2thcHNBdnl4bXBnN014YmlZNThwc0tvbDB1S0dabnpvS0xuU1BMMnNxYWhsVFdpb3RLemc2a19iZkpLb1A4dEhtWkJiTXY1NW9Pd2NhMzRPak13MWZaTnQxUlpHMHk1ZndYbnJpNk9EZmxPSTc3M0p4VXotbkR0VVBOMWprYlFNODZjSXo5SzJ5ek9LUVJTRjlDTS1nYVBGbjBXYzk1czdxeUQ0Sng1?oc=5",
+          "source": "Capital Brief",
+          "pubDate": "Tue, 17 Nov 2026 13:51:18 GMT",
+          "via": "site-capitalbrief"
+        }
+      ],
+      "latestPubDate": "2026-11-17T13:51:18.000Z",
+      "score": 31,
+      "reasons": [
+        "IPO / listing (+28)",
+        "Australian signal 1/3 (+3)"
+      ]
+    },
+    {
+      "id": "hl:mayne pharma shares surge on 407 mln takeover offer from",
+      "company": null,
+      "counterparty": null,
+      "type": "takeover",
+      "tags": [
+        "takeover"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "Mayne Pharma shares surge on $407 mln takeover offer from Gedeon Richter Mayne Pharma shares surge on $407 mln takeover offer from Gedeon Richter Yahoo Finance Australia",
+      "firstSeen": "2026-11-21T00:55:14.477Z",
+      "articles": [
+        {
+          "title": "Mayne Pharma shares surge on $407 mln takeover offer from Gedeon Richter",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOUYtdGFZZTdtQnloZEtrTFMwNlZkb1pveV9YSFl5YjFENms5SkNyZE9PSnd6RkRJMlpnTl9ZcUhZekh0UG4yVThOckRVbEpEY2hFRWp1aW5zbmI1TUd6UHNsZzNtSHF1ME0xMkZUeWJvX1FsbkFicmZhQXlabnF5U2M0VXc?oc=5",
+          "source": "Yahoo Finance Australia",
+          "pubDate": "Tue, 17 Nov 2026 01:31:00 GMT",
+          "via": "takeover"
+        }
+      ],
+      "latestPubDate": "2026-11-17T01:31:00.000Z",
+      "score": 31,
+      "reasons": [
+        "Takeover / scheme (+28)",
+        "Australian signal 1/3 (+3)"
       ]
     },
     {
@@ -11183,7 +11665,7 @@
         "Funding round (+14)",
         "~A$14.3m deal (+5)",
         "Australian signal 1/3 (+3)",
-        "recent (5d ago, +8)"
+        "recent (6d ago, +8)"
       ]
     },
     {
@@ -11223,7 +11705,7 @@
         "Funding round (+14)",
         "~A$5m deal (+3)",
         "Australian signal 2/3 (+7)",
-        "recent (24d ago, +4)",
+        "recent (25d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -11264,8 +11746,41 @@
         "Funding round (+14)",
         "~A$7m deal (+3)",
         "Australian signal 2/3 (+7)",
-        "recent (29d ago, +4)",
+        "recent (30d ago, +4)",
         "2 articles (+2)"
+      ]
+    },
+    {
+      "id": "co:hercules",
+      "company": "Hercules",
+      "counterparty": null,
+      "type": "funding",
+      "tags": [
+        "funding"
+      ],
+      "amountAudM": 62,
+      "amountText": "$62m",
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "AI software builder Hercules raises $62m in Series A funding AI software builder Hercules raises $62m in Series A funding Capital Brief",
+      "firstSeen": "2026-12-10T08:28:34.042Z",
+      "articles": [
+        {
+          "title": "AI software builder Hercules raises $62m in Series A funding",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcExXQl9IVlNzNk1tRU1wXzZDemE4eG5rXzlWVkVRQ1pTQS16OURaR1BqdTBvX1h1Qmt5bXZRaWw5Q2x2MTFORlp5Y0FvWlBhV3VZY0pnc1FBeHRaY2U0NXo3OHZIcFpoRURCVkk3dnlJYU0zVl9famRwcTVVRlcyYkhZTGtXdUlhZE81OTZjc00tb3NGRWtNa1BTckdidURBV0ZodWlGMmxsZ0xKcHdObTQ0bGhvU1FiRVFZZFE0VkhsZHNEcHJtZ1YxNVotaHR0?oc=5",
+          "source": "Capital Brief",
+          "pubDate": "Thu, 10 Dec 2026 02:09:00 GMT",
+          "via": "funding-any"
+        }
+      ],
+      "latestPubDate": "2026-12-10T02:09:00.000Z",
+      "score": 29,
+      "reasons": [
+        "Funding round (+14)",
+        "~A$62m deal (+8)",
+        "Australian signal 1/3 (+3)",
+        "recent (8d ago, +4)"
       ]
     },
     {
@@ -11298,7 +11813,7 @@
         "Funding round (+14)",
         "~A$62m deal (+8)",
         "Australian signal 1/3 (+3)",
-        "recent (15d ago, +4)"
+        "recent (16d ago, +4)"
       ]
     },
     {
@@ -11331,7 +11846,7 @@
         "Funding round (+14)",
         "~A$9.3m deal (+3)",
         "Australian signal 1/3 (+3)",
-        "recent (1d ago, +8)"
+        "recent (2d ago, +8)"
       ]
     },
     {
@@ -11363,7 +11878,7 @@
       "reasons": [
         "Funding round (+14)",
         "Australian signal 3/3 (+10)",
-        "recent (17d ago, +4)"
+        "recent (18d ago, +4)"
       ]
     },
     {
@@ -11396,7 +11911,7 @@
         "Funding round (+14)",
         "~A$9.5m deal (+3)",
         "Australian signal 2/3 (+7)",
-        "recent (23d ago, +4)"
+        "recent (24d ago, +4)"
       ]
     },
     {
@@ -11429,7 +11944,7 @@
         "Funding round (+14)",
         "~A$9.5m deal (+3)",
         "Australian signal 2/3 (+7)",
-        "recent (23d ago, +4)"
+        "recent (24d ago, +4)"
       ]
     },
     {
@@ -11469,7 +11984,7 @@
         "Funding round (+14)",
         "~A$16.7m deal (+5)",
         "Australian signal 1/3 (+3)",
-        "recent (27d ago, +4)",
+        "recent (28d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -11549,7 +12064,7 @@
       "reasons": [
         "Funding round (+14)",
         "Australian signal 1/3 (+3)",
-        "recent (1d ago, +8)",
+        "recent (2d ago, +8)",
         "2 articles (+2)"
       ]
     },
@@ -11589,7 +12104,7 @@
       "reasons": [
         "Funding round (+14)",
         "Australian signal 2/3 (+7)",
-        "recent (9d ago, +4)",
+        "recent (10d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -11623,7 +12138,7 @@
         "Funding round (+14)",
         "late-stage round (+6)",
         "Australian signal 1/3 (+3)",
-        "recent (27d ago, +4)"
+        "recent (28d ago, +4)"
       ]
     },
     {
@@ -11662,7 +12177,7 @@
       "reasons": [
         "Funding round (+14)",
         "Australian signal 2/3 (+7)",
-        "recent (27d ago, +4)",
+        "recent (28d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -11832,7 +12347,7 @@
         "Funding round (+14)",
         "~A$20m deal (+5)",
         "Australian signal 1/3 (+3)",
-        "recent (10d ago, +4)"
+        "recent (11d ago, +4)"
       ]
     },
     {
@@ -11872,7 +12387,7 @@
         "Funding round (+14)",
         "~A$7.6m deal (+3)",
         "Australian signal 1/3 (+3)",
-        "recent (10d ago, +4)",
+        "recent (11d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -11906,7 +12421,7 @@
         "Funding round (+14)",
         "~A$15m deal (+5)",
         "Australian signal 1/3 (+3)",
-        "recent (15d ago, +4)"
+        "recent (16d ago, +4)"
       ]
     },
     {
@@ -11939,7 +12454,7 @@
         "Funding round (+14)",
         "~A$20m deal (+5)",
         "Australian signal 1/3 (+3)",
-        "recent (15d ago, +4)"
+        "recent (16d ago, +4)"
       ]
     },
     {
@@ -11979,7 +12494,7 @@
         "Funding round (+14)",
         "~A$5.5m deal (+3)",
         "Australian signal 1/3 (+3)",
-        "recent (22d ago, +4)",
+        "recent (23d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -12013,7 +12528,7 @@
         "Funding round (+14)",
         "~A$11m deal (+5)",
         "Australian signal 1/3 (+3)",
-        "recent (29d ago, +4)"
+        "recent (30d ago, +4)"
       ]
     },
     {
@@ -12125,7 +12640,7 @@
       "reasons": [
         "Funding round (+14)",
         "Australian signal 1/3 (+3)",
-        "recent (1d ago, +8)"
+        "recent (2d ago, +8)"
       ]
     },
     {
@@ -12157,7 +12672,7 @@
       "reasons": [
         "Funding round (+14)",
         "Australian signal 1/3 (+3)",
-        "recent (3d ago, +8)"
+        "recent (4d ago, +8)"
       ]
     },
     {
@@ -12221,7 +12736,7 @@
       "reasons": [
         "Funding round (+14)",
         "Australian signal 2/3 (+7)",
-        "recent (8d ago, +4)"
+        "recent (9d ago, +4)"
       ]
     },
     {
@@ -12267,7 +12782,7 @@
       "reasons": [
         "Funding round (+14)",
         "Australian signal 1/3 (+3)",
-        "recent (9d ago, +4)",
+        "recent (10d ago, +4)",
         "3 articles (+4)"
       ]
     },
@@ -12314,7 +12829,7 @@
       "reasons": [
         "Funding round (+14)",
         "Australian signal 1/3 (+3)",
-        "recent (22d ago, +4)",
+        "recent (23d ago, +4)",
         "3 articles (+4)"
       ]
     },
