@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:58:04.593Z",
+  "generatedAt": "2026-12-17T00:59:19.189Z",
   "lookbackDays": 30,
   "enrichment": "off (no ANTHROPIC_API_KEY secret set)",
   "sources": [
@@ -11,12 +11,12 @@
     {
       "id": "trade-sale",
       "ok": true,
-      "count": 49
+      "count": 50
     },
     {
       "id": "private-equity",
       "ok": true,
-      "count": 68
+      "count": 58
     },
     {
       "id": "pe-firms",
@@ -31,7 +31,7 @@
     {
       "id": "funding-any",
       "ok": true,
-      "count": 71
+      "count": 70
     },
     {
       "id": "ipo",
@@ -41,27 +41,27 @@
     {
       "id": "takeover",
       "ok": true,
-      "count": 65
+      "count": 66
     },
     {
       "id": "selldown",
       "ok": true,
-      "count": 8
+      "count": 7
     },
     {
       "id": "site-startupdaily",
       "ok": true,
-      "count": 39
+      "count": 40
     },
     {
       "id": "site-smartcompany",
       "ok": true,
-      "count": 29
+      "count": 31
     },
     {
       "id": "site-businessnews",
       "ok": true,
-      "count": 17
+      "count": 18
     },
     {
       "id": "site-capitalbrief",
@@ -141,7 +141,7 @@
         "~A$17140.5m deal (+25)",
         "founder/family-owned mention (+12)",
         "Australian signal 2/3 (+7)",
-        "recent (5d ago, +8)",
+        "recent (6d ago, +8)",
         "4 articles (+6)"
       ]
     },
@@ -175,7 +175,7 @@
         "Acquisition / trade sale (+40)",
         "~A$190m deal (+20)",
         "Australian signal 3/3 (+10)",
-        "recent (6d ago, +8)"
+        "recent (7d ago, +8)"
       ]
     },
     {
@@ -208,7 +208,7 @@
         "Acquisition / trade sale (+40)",
         "~A$900m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (1d ago, +8)"
+        "recent (2d ago, +8)"
       ]
     },
     {
@@ -281,7 +281,7 @@
         "Acquisition / trade sale (+40)",
         "~A$165m deal (+20)",
         "Australian signal 3/3 (+10)",
-        "recent (8d ago, +4)",
+        "recent (9d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -330,7 +330,7 @@
         "Acquisition / trade sale (+40)",
         "~A$62m deal (+15)",
         "Australian signal 2/3 (+7)",
-        "recent (6d ago, +8)",
+        "recent (7d ago, +8)",
         "3 articles (+4)"
       ]
     },
@@ -364,7 +364,7 @@
         "Acquisition / trade sale (+40)",
         "~A$1300m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (16d ago, +4)"
+        "recent (17d ago, +4)"
       ]
     },
     {
@@ -397,7 +397,7 @@
         "Acquisition / trade sale (+40)",
         "~A$800m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (24d ago, +4)"
+        "recent (25d ago, +4)"
       ]
     },
     {
@@ -430,7 +430,7 @@
         "Acquisition / trade sale (+40)",
         "~A$800m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (24d ago, +4)"
+        "recent (25d ago, +4)"
       ]
     },
     {
@@ -499,39 +499,6 @@
       ]
     },
     {
-      "id": "hl:asx listing could seal a 38bn gold deal",
-      "company": null,
-      "counterparty": null,
-      "type": "ipo",
-      "tags": [
-        "ipo"
-      ],
-      "amountAudM": 38000,
-      "amountText": "$38bn",
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 3,
-      "text": "ASX listing could seal a $38bn gold deal ASX listing could seal a $38bn gold deal The Australian",
-      "firstSeen": "2026-12-10T08:28:34.042Z",
-      "articles": [
-        {
-          "title": "ASX listing could seal a $38bn gold deal",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNeUROb1hoNzJtUncyY3RENmJWVmphSkx0UDRzSFNjWjBieTJjeERmbWk3V1dIcmQzMHBweTBoOEZnTFdLbFdtdkdtSG5QRUUtZlhQUFUyLUNVeUFZUjhjNHlKdE5GTWtYVUVmQ2ZfQUh2RDVQbngtb2ExMnVTRTJ6Q3k2MEt4SHhKcGc0RmFvSEdlUGd5ZHZTMFo0QlB4QzhQWGMzeW11azk1OXUwZk8wMThBT1pQQmNOOW81bkh5aHMxT1llRWhmTWtBRER3VWhnYnNsRy03NHlwanA2MTA4S0tHYk9BNzZ4dkkydGdtRXFVallxeGwzbHl3?oc=5",
-          "source": "The Australian",
-          "pubDate": "Wed, 09 Dec 2026 09:38:12 GMT",
-          "via": "takeover"
-        }
-      ],
-      "latestPubDate": "2026-12-09T09:38:12.000Z",
-      "score": 71,
-      "reasons": [
-        "IPO / listing (+28)",
-        "~A$38000m deal (+25)",
-        "Australian signal 3/3 (+10)",
-        "recent (7d ago, +8)"
-      ]
-    },
-    {
       "id": "co:me u",
       "company": "Me&u",
       "counterparty": "From QR",
@@ -561,7 +528,7 @@
         "Acquisition / trade sale (+40)",
         "~A$450m deal (+20)",
         "Australian signal 2/3 (+7)",
-        "recent (21d ago, +4)"
+        "recent (22d ago, +4)"
       ]
     },
     {
@@ -594,7 +561,7 @@
         "Private equity deal (+34)",
         "~A$1200m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (2d ago, +8)"
+        "recent (3d ago, +8)"
       ]
     },
     {
@@ -627,7 +594,7 @@
         "Founder sell-down (+38)",
         "~A$800m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (21d ago, +4)"
+        "recent (22d ago, +4)"
       ]
     },
     {
@@ -660,7 +627,7 @@
         "Private equity deal (+34)",
         "~A$604m deal (+25)",
         "Australian signal 2/3 (+7)",
-        "recent (29d ago, +4)"
+        "recent (30d ago, +4)"
       ]
     },
     {
@@ -769,6 +736,39 @@
       ]
     },
     {
+      "id": "hl:asx listing could seal a 38bn gold deal",
+      "company": null,
+      "counterparty": null,
+      "type": "ipo",
+      "tags": [
+        "ipo"
+      ],
+      "amountAudM": 38000,
+      "amountText": "$38bn",
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 3,
+      "text": "ASX listing could seal a $38bn gold deal ASX listing could seal a $38bn gold deal The Australian",
+      "firstSeen": "2026-12-10T08:28:34.042Z",
+      "articles": [
+        {
+          "title": "ASX listing could seal a $38bn gold deal",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNeUROb1hoNzJtUncyY3RENmJWVmphSkx0UDRzSFNjWjBieTJjeERmbWk3V1dIcmQzMHBweTBoOEZnTFdLbFdtdkdtSG5QRUUtZlhQUFUyLUNVeUFZUjhjNHlKdE5GTWtYVUVmQ2ZfQUh2RDVQbngtb2ExMnVTRTJ6Q3k2MEt4SHhKcGc0RmFvSEdlUGd5ZHZTMFo0QlB4QzhQWGMzeW11azk1OXUwZk8wMThBT1pQQmNOOW81bkh5aHMxT1llRWhmTWtBRER3VWhnYnNsRy03NHlwanA2MTA4S0tHYk9BNzZ4dkkydGdtRXFVallxeGwzbHl3?oc=5",
+          "source": "The Australian",
+          "pubDate": "Wed, 09 Dec 2026 09:38:12 GMT",
+          "via": "takeover"
+        }
+      ],
+      "latestPubDate": "2026-12-09T09:38:12.000Z",
+      "score": 67,
+      "reasons": [
+        "IPO / listing (+28)",
+        "~A$38000m deal (+25)",
+        "Australian signal 3/3 (+10)",
+        "recent (8d ago, +4)"
+      ]
+    },
+    {
       "id": "hl:ordering platform me u exits to opentable for 450 million",
       "company": null,
       "counterparty": null,
@@ -798,7 +798,7 @@
         "Acquisition / trade sale (+40)",
         "~A$450m deal (+20)",
         "Australian signal 1/3 (+3)",
-        "recent (21d ago, +4)"
+        "recent (22d ago, +4)"
       ]
     },
     {
@@ -831,7 +831,7 @@
         "Acquisition / trade sale (+40)",
         "~A$450m deal (+20)",
         "Australian signal 1/3 (+3)",
-        "recent (21d ago, +4)"
+        "recent (22d ago, +4)"
       ]
     },
     {
@@ -864,7 +864,7 @@
         "Acquisition / trade sale (+40)",
         "~A$450m deal (+20)",
         "Australian signal 1/3 (+3)",
-        "recent (21d ago, +4)"
+        "recent (22d ago, +4)"
       ]
     },
     {
@@ -897,7 +897,7 @@
         "Acquisition / trade sale (+40)",
         "~A$450m deal (+20)",
         "Australian signal 1/3 (+3)",
-        "recent (21d ago, +4)"
+        "recent (22d ago, +4)"
       ]
     },
     {
@@ -931,7 +931,7 @@
         "Private equity deal (+34)",
         "~A$1000m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (28d ago, +4)"
+        "recent (29d ago, +4)"
       ]
     },
     {
@@ -1124,7 +1124,7 @@
         "Founder sell-down (+38)",
         "~A$117m deal (+20)",
         "Australian signal 1/3 (+3)",
-        "recent (15d ago, +4)"
+        "recent (16d ago, +4)"
       ]
     },
     {
@@ -1157,7 +1157,7 @@
         "Private equity deal (+34)",
         "~A$123m deal (+20)",
         "Australian signal 2/3 (+7)",
-        "recent (23d ago, +4)"
+        "recent (24d ago, +4)"
       ]
     },
     {
@@ -1244,7 +1244,7 @@
         "Takeover / scheme (+28)",
         "~A$1400m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (2d ago, +8)"
+        "recent (3d ago, +8)"
       ]
     },
     {
@@ -1277,7 +1277,7 @@
         "Acquisition / trade sale (+40)",
         "~A$20m deal (+10)",
         "Australian signal 3/3 (+10)",
-        "recent (13d ago, +4)"
+        "recent (14d ago, +4)"
       ]
     },
     {
@@ -1310,7 +1310,7 @@
         "Takeover / scheme (+28)",
         "~A$945m deal (+25)",
         "Australian signal 2/3 (+7)",
-        "recent (13d ago, +4)"
+        "recent (14d ago, +4)"
       ]
     },
     {
@@ -1479,7 +1479,7 @@
         "Acquisition / trade sale (+40)",
         "founder/family-owned mention (+12)",
         "Australian signal 1/3 (+3)",
-        "recent (27d ago, +4)",
+        "recent (28d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -1513,7 +1513,7 @@
         "Takeover / scheme (+28)",
         "~A$39300m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (7d ago, +4)"
+        "recent (8d ago, +4)"
       ]
     },
     {
@@ -1546,7 +1546,7 @@
         "Takeover / scheme (+28)",
         "~A$3600m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (8d ago, +4)"
+        "recent (9d ago, +4)"
       ]
     },
     {
@@ -1579,7 +1579,7 @@
         "Takeover / scheme (+28)",
         "~A$39300m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (8d ago, +4)"
+        "recent (9d ago, +4)"
       ]
     },
     {
@@ -1612,7 +1612,7 @@
         "Takeover / scheme (+28)",
         "~A$39330m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (8d ago, +4)"
+        "recent (9d ago, +4)"
       ]
     },
     {
@@ -1645,7 +1645,7 @@
         "Takeover / scheme (+28)",
         "~A$38500m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (13d ago, +4)"
+        "recent (14d ago, +4)"
       ]
     },
     {
@@ -1682,6 +1682,39 @@
       ]
     },
     {
+      "id": "hl:pay com au hits 1 3b valuation after shelving ipo",
+      "company": null,
+      "counterparty": null,
+      "type": "ipo",
+      "tags": [
+        "ipo"
+      ],
+      "amountAudM": 1300,
+      "amountText": "$1.3b",
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "Pay.com.au hits $1.3b valuation after shelving IPO Pay.com.au hits $1.3b valuation after shelving IPO AFR",
+      "firstSeen": "2026-12-17T00:59:19.189Z",
+      "articles": [
+        {
+          "title": "Pay.com.au hits $1.3b valuation after shelving IPO",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcVlFZXJpdTc1NGMwWmZ6V1MzNGRKR0hvc0tPYzVKU2luM05fSkxYaTdFbTBpcklCbDZiUl9vQm5DZnJNRHhuWS01c2pldlBsZFU5RV9Leng5ZkNzWlVMMVhXMVp4Y05jRFkxbFc2U1NYeU1DSzF2TE1VQ0x3d0ZPV2ZvS3AxTVpSeV9lQVZ1N1hXQ2RHcnlyZzllcDc?oc=5",
+          "source": "AFR",
+          "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
+          "via": "funding-any"
+        }
+      ],
+      "latestPubDate": "2026-12-01T08:00:00.000Z",
+      "score": 60,
+      "reasons": [
+        "IPO / listing (+28)",
+        "~A$1300m deal (+25)",
+        "Australian signal 1/3 (+3)",
+        "recent (16d ago, +4)"
+      ]
+    },
+    {
       "id": "hl:nuix shares surge as 945 million haveli takeover bid gains",
       "company": null,
       "counterparty": null,
@@ -1710,72 +1743,6 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "~A$945m deal (+25)",
-        "Australian signal 1/3 (+3)",
-        "recent (28d ago, +4)"
-      ]
-    },
-    {
-      "id": "hl:mayne tips 604m takeover bid to pass regulator scrutiny",
-      "company": null,
-      "counterparty": null,
-      "type": "takeover",
-      "tags": [
-        "takeover"
-      ],
-      "amountAudM": 604,
-      "amountText": "$604m",
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 1,
-      "text": "Mayne tips $604m takeover bid to pass regulator scrutiny Mayne tips $604m takeover bid to pass regulator scrutiny AFR",
-      "firstSeen": "2026-11-19T01:20:51.225Z",
-      "articles": [
-        {
-          "title": "Mayne tips $604m takeover bid to pass regulator scrutiny",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNejdIX0N2VUtBNXJrV0d5bXBtM2VsMGZnTkRRQTVUR28tRXhQTXNBMGl5dU5tM01KUU4xUms2TUVqYW1MZ2xCcjJCQ19pR0NsQ2FfZDdZNGYtbDRnZ0lnMmhjdG56WHZDd3RuNUJBcXdiS21FU01DZDNLT0NfWGR3cGhKZlZqVUktSVFMNW1wUnM5VkFyN040bG00YWk2a0R6ZXhqeG5rN2JIWTJzbk12RnA1d3FWTVdMOEhBbEtWb08?oc=5",
-          "source": "AFR",
-          "pubDate": "Tue, 17 Nov 2026 00:09:00 GMT",
-          "via": "trade-sale"
-        }
-      ],
-      "latestPubDate": "2026-11-17T00:09:00.000Z",
-      "score": 60,
-      "reasons": [
-        "Takeover / scheme (+28)",
-        "~A$604m deal (+25)",
-        "Australian signal 1/3 (+3)",
-        "recent (29d ago, +4)"
-      ]
-    },
-    {
-      "id": "hl:mayne pharma asx myx gets a a 604m takeover bid",
-      "company": null,
-      "counterparty": null,
-      "type": "takeover",
-      "tags": [
-        "takeover"
-      ],
-      "amountAudM": 604,
-      "amountText": "A$604m",
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 1,
-      "text": "Mayne Pharma (ASX:MYX) Gets a A$604m Takeover Bid at a 99% Premium Mayne Pharma (ASX:MYX) Gets a A$604m Takeover Bid at a 99% Premium Stocks Down Under",
-      "firstSeen": "2026-11-17T02:34:03.253Z",
-      "articles": [
-        {
-          "title": "Mayne Pharma (ASX:MYX) Gets a A$604m Takeover Bid at a 99% Premium",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzS2lNZGpkMWx3M1JLZnB6ZE1tYXVFN1dKZXEyRjUxRG9jcHFMcmJOdjdCSWQ0bHlpNU54WTdZaFBYZkpVbDQwU1FXTW91czJaLWUzd3FqU1Rta0w4d1hjMlNsS1FoZFlkZlNHdkNQNlI4TVV6alloMFZjWUk?oc=5",
-          "source": "Stocks Down Under",
-          "pubDate": "Mon, 16 Nov 2026 23:08:29 GMT",
-          "via": "takeover"
-        }
-      ],
-      "latestPubDate": "2026-11-16T23:08:29.000Z",
-      "score": 60,
-      "reasons": [
-        "Takeover / scheme (+28)",
-        "~A$604m deal (+25)",
         "Australian signal 1/3 (+3)",
         "recent (29d ago, +4)"
       ]
@@ -1875,7 +1842,7 @@
         "Founder sell-down (+38)",
         "~A$25m deal (+10)",
         "Australian signal 2/3 (+7)",
-        "recent (13d ago, +4)"
+        "recent (14d ago, +4)"
       ]
     },
     {
@@ -1907,7 +1874,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 3/3 (+10)",
-        "recent (5d ago, +8)"
+        "recent (6d ago, +8)"
       ]
     },
     {
@@ -1983,75 +1950,6 @@
       ]
     },
     {
-      "id": "co:majority stake",
-      "company": "Majority Stake",
-      "counterparty": "PAG Agrees",
-      "type": "exit",
-      "tags": [
-        "exit",
-        "pe"
-      ],
-      "amountAudM": null,
-      "amountText": null,
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 1,
-      "text": "PAG Agrees to Acquire Majority Stake in Aidacare, Australia’s Largest Assistive Technology Provider PAG Agrees to Acquire Majority Stake in Aidacare, Australia’s Largest Assistive Technology Provider PAG Private Equity PAG Agrees to Acquire Majority Stake in Australia’s Aidacare PAG Agrees to Acquire Majority Stake in Australia’s Aidacare Bloomberg.com Beach House Group Acquires Majority Stake in Australian Sunscreen Brand Standard Procedure Beach House Group Acquires Majority Stake in Australian Sunscreen Brand Standard Procedure The Malaysian Reserve PAG To Acquire Majority Stake In Aidacare From Quadrant Private Equity To Expand Australian Healthcare Equipment Platform PAG To Acquire Majority Stake In Aidacare From Quadrant Private Equity To Expand Australian Healthcare Equipment Platform Pulse 2.0 Beach House Group Acquires Majority Stake in Australian Sunscreen Brand Standard Procedure Beach House Group Acquires Majority Stake in Australian Sunscreen Brand Standard Procedure malaysiasun.com Beach House Group Acquires Majority Stake in Australian Sunscreen Brand Standard Procedure Beach House Group Acquires Majority Stake in Australian Sunscreen Brand Standard Procedure Macau Business",
-      "firstSeen": "2026-12-01T09:02:16.971Z",
-      "articles": [
-        {
-          "title": "PAG To Acquire Majority Stake In Aidacare From Quadrant Private Equity To Expand Australian Healthcare Equipment Platform",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYmlnVXU3ZWlWd3FJdmFfdnl5S3ducFZ5MVlQSlV2N1hQMWhJUFlkVEdqVlBLdU1pcmRkVEwxQ2l3U0lhYVZOVTFqRFF6RnVnQzNiM0IxQWVCWEdQTDAwS1VnNXJyTWZBNHlWOXlxWDVCTGc2VlpTOHpYdy1MTUhiTVFjVVhsNjFEQVVlMzY1SHVVUUVzN25UT2hfbmpWeG5LcnRlMGk5MjZHN3JGTE1CNG9PNVM3dVRjSFV3RUxQQUY1c3ZrYlYyd1NlN01kMVFfMmhaUVBWeXE?oc=5",
-          "source": "Pulse 2.0",
-          "pubDate": "Wed, 09 Dec 2026 20:11:09 GMT",
-          "via": "private-equity"
-        },
-        {
-          "title": "Beach House Group Acquires Majority Stake in Australian Sunscreen Brand Standard Procedure",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYTZVQXZINWk0WVB3cW5uRlNCVGx3dU0zR2hZVllQZTRpT3NhU0czV1RKYW1nemJwQzczc3lHeDRpTjNpS2lYRjF4ajI3bVBoRktpakZCeW1jVGF4NHc3Q2o4T3Q3czFJY0JwUWxRd0k5eEdRS19TNXlCT29UYWdiMGlmQTlHLVFQdG1KeENMdi03S1hwcUVfaFV1ZlJJc29WN29ITlNadUxmU0FycHJ4UHZPdnpYdVh2?oc=5",
-          "source": "Macau Business",
-          "pubDate": "Tue, 08 Dec 2026 15:02:17 GMT",
-          "via": "founder-exit"
-        },
-        {
-          "title": "Beach House Group Acquires Majority Stake in Australian Sunscreen Brand Standard Procedure",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQ2FEVG5NeE9YOEJ3Y2tiT1hmRENkdUxpaGI3dDEzcXN0Q0N3OFJvdEhucDlLay1OSV9aSkFCZWNhNlZrX0h4dEx2QWZMN2NiY0oyWHVfN1RySVpDVXRKTHAza3NnQktTRGxrZ3FqaDJyaGJCVGRqeDMyLV81TU1YYlVvRTBCWmFQX3VRNGs4SHVEbmFLTkktamJHdkRUc3RDLTJSS2hiMVFPUFh2aWRSdS1rZkJKbERabFNTWGM2QV9acmhlQXVTeFp1T19mclU?oc=5",
-          "source": "The Malaysian Reserve",
-          "pubDate": "Tue, 08 Dec 2026 14:45:31 GMT",
-          "via": "founder-exit"
-        },
-        {
-          "title": "Beach House Group Acquires Majority Stake in Australian Sunscreen Brand Standard Procedure",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZUg5amtJcFlTQWFpb0lCbE9EZ3RzWVo4LXhid2tZRzRoWm5OQTVIZGVrUjN4YmZiNEJhTUtVaV9sS3BkUmx4bXJldHVoSW8xLTZqdm1kdVhYRVJRN1R6VTRacWFtVGtVZFZ5Rm96MlhRSDVBVU82eEJGd19MdHlPYWdrTnRKN2U4ZVVKaVYyZ19OMmNMLWd5YzJRNGxuRDRWS1VScVl1ZkFzOVBOWjRUWUNGazNTRDFMR2ItSjd2Sm9GT2lnMS1GNHVaSnk?oc=5",
-          "source": "malaysiasun.com",
-          "pubDate": "Tue, 08 Dec 2026 09:30:00 GMT",
-          "via": "founder-exit"
-        },
-        {
-          "title": "PAG Agrees to Acquire Majority Stake in Aidacare, Australia’s Largest Assistive Technology Provider",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5OSTB5UHpKMzR4WEZoWk5FLXppZzF1aTBjbDhUYk1LNzRYM2EyOWhVYVRLb2tGa2Mtd1ZJcFFNRDkyUC1Cd0M2VUhYNmtEeEpLQUVnRWhpamF2Q1lwZTN1aV9NNVl1Q2p4dVNaSkpTMjNjQVg1YVBVR3VuSQ?oc=5",
-          "source": "PAG Private Equity",
-          "pubDate": "Tue, 01 Dec 2026 03:23:43 GMT",
-          "via": "private-equity"
-        },
-        {
-          "title": "PAG Agrees to Acquire Majority Stake in Australia’s Aidacare",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX3lSLThXeGgyV0h3WEFnZ3k4eEhIRS1MYXlCVXlIYzBkSXVxZFpnc3VvM2xJWGRPeHR6bEhtTXZuUERXejZkd2xNRmNra1oxaFl2eGZ0MUo4NGp4VFVJeXVuMl9uc3l3Uzk3Nk0wUXRQVGlLbkQyMHpPYjBWWk13UWZ5ZVNoVG1aZ2IxdjZzQWxhd0JBcElJVjNkMUJldEtSWE1EZ0VsZDZveU54RUNLVQ?oc=5",
-          "source": "Bloomberg.com",
-          "pubDate": "Tue, 01 Dec 2026 02:25:00 GMT",
-          "via": "private-equity"
-        }
-      ],
-      "latestPubDate": "2026-12-09T20:11:09.000Z",
-      "score": 57,
-      "reasons": [
-        "Acquisition / trade sale (+40)",
-        "Australian signal 1/3 (+3)",
-        "recent (7d ago, +8)",
-        "6 articles (+6)"
-      ]
-    },
-    {
       "id": "hl:wisetech global ltd asx wtc what does the founder linked",
       "company": null,
       "counterparty": null,
@@ -2081,7 +1979,7 @@
         "Founder sell-down (+38)",
         "founder/family-owned mention (+12)",
         "Australian signal 1/3 (+3)",
-        "recent (7d ago, +4)"
+        "recent (8d ago, +4)"
       ]
     },
     {
@@ -2114,7 +2012,7 @@
         "IPO / listing (+28)",
         "~A$99m deal (+15)",
         "Australian signal 3/3 (+10)",
-        "recent (10d ago, +4)"
+        "recent (11d ago, +4)"
       ]
     },
     {
@@ -2147,7 +2045,7 @@
         "Acquisition / trade sale (+40)",
         "~A$16m deal (+10)",
         "Australian signal 1/3 (+3)",
-        "recent (23d ago, +4)"
+        "recent (24d ago, +4)"
       ]
     },
     {
@@ -2195,8 +2093,72 @@
         "~A$31m deal (+8)",
         "founder/family-owned mention (+12)",
         "Australian signal 3/3 (+10)",
-        "recent (5d ago, +8)",
+        "recent (6d ago, +8)",
         "3 articles (+4)"
+      ]
+    },
+    {
+      "id": "hl:mayne tips 604m takeover bid to pass regulator scrutiny",
+      "company": null,
+      "counterparty": null,
+      "type": "takeover",
+      "tags": [
+        "takeover"
+      ],
+      "amountAudM": 604,
+      "amountText": "$604m",
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "Mayne tips $604m takeover bid to pass regulator scrutiny Mayne tips $604m takeover bid to pass regulator scrutiny AFR",
+      "firstSeen": "2026-11-19T01:20:51.225Z",
+      "articles": [
+        {
+          "title": "Mayne tips $604m takeover bid to pass regulator scrutiny",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNejdIX0N2VUtBNXJrV0d5bXBtM2VsMGZnTkRRQTVUR28tRXhQTXNBMGl5dU5tM01KUU4xUms2TUVqYW1MZ2xCcjJCQ19pR0NsQ2FfZDdZNGYtbDRnZ0lnMmhjdG56WHZDd3RuNUJBcXdiS21FU01DZDNLT0NfWGR3cGhKZlZqVUktSVFMNW1wUnM5VkFyN040bG00YWk2a0R6ZXhqeG5rN2JIWTJzbk12RnA1d3FWTVdMOEhBbEtWb08?oc=5",
+          "source": "AFR",
+          "pubDate": "Tue, 17 Nov 2026 00:09:00 GMT",
+          "via": "trade-sale"
+        }
+      ],
+      "latestPubDate": "2026-11-17T00:09:00.000Z",
+      "score": 56,
+      "reasons": [
+        "Takeover / scheme (+28)",
+        "~A$604m deal (+25)",
+        "Australian signal 1/3 (+3)"
+      ]
+    },
+    {
+      "id": "hl:mayne pharma asx myx gets a a 604m takeover bid",
+      "company": null,
+      "counterparty": null,
+      "type": "takeover",
+      "tags": [
+        "takeover"
+      ],
+      "amountAudM": 604,
+      "amountText": "A$604m",
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "Mayne Pharma (ASX:MYX) Gets a A$604m Takeover Bid at a 99% Premium Mayne Pharma (ASX:MYX) Gets a A$604m Takeover Bid at a 99% Premium Stocks Down Under",
+      "firstSeen": "2026-11-17T02:34:03.253Z",
+      "articles": [
+        {
+          "title": "Mayne Pharma (ASX:MYX) Gets a A$604m Takeover Bid at a 99% Premium",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzS2lNZGpkMWx3M1JLZnB6ZE1tYXVFN1dKZXEyRjUxRG9jcHFMcmJOdjdCSWQ0bHlpNU54WTdZaFBYZkpVbDQwU1FXTW91czJaLWUzd3FqU1Rta0w4d1hjMlNsS1FoZFlkZlNHdkNQNlI4TVV6alloMFZjWUk?oc=5",
+          "source": "Stocks Down Under",
+          "pubDate": "Mon, 16 Nov 2026 23:08:29 GMT",
+          "via": "takeover"
+        }
+      ],
+      "latestPubDate": "2026-11-16T23:08:29.000Z",
+      "score": 56,
+      "reasons": [
+        "Takeover / scheme (+28)",
+        "~A$604m deal (+25)",
+        "Australian signal 1/3 (+3)"
       ]
     },
     {
@@ -2326,7 +2288,7 @@
         "Takeover / scheme (+28)",
         "~A$243m deal (+20)",
         "Australian signal 1/3 (+3)",
-        "recent (12d ago, +4)"
+        "recent (13d ago, +4)"
       ]
     },
     {
@@ -2359,7 +2321,7 @@
         "Founder sell-down (+38)",
         "~A$20m deal (+10)",
         "Australian signal 1/3 (+3)",
-        "recent (22d ago, +4)"
+        "recent (23d ago, +4)"
       ]
     },
     {
@@ -2393,7 +2355,7 @@
         "IPO / listing (+28)",
         "~A$110m deal (+20)",
         "Australian signal 1/3 (+3)",
-        "recent (27d ago, +4)"
+        "recent (28d ago, +4)"
       ]
     },
     {
@@ -2505,7 +2467,76 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 3/3 (+10)",
-        "recent (15d ago, +4)"
+        "recent (16d ago, +4)"
+      ]
+    },
+    {
+      "id": "co:majority stake",
+      "company": "Majority Stake",
+      "counterparty": "PAG Agrees",
+      "type": "exit",
+      "tags": [
+        "exit",
+        "pe"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "PAG Agrees to Acquire Majority Stake in Aidacare, Australia’s Largest Assistive Technology Provider PAG Agrees to Acquire Majority Stake in Aidacare, Australia’s Largest Assistive Technology Provider PAG Private Equity PAG Agrees to Acquire Majority Stake in Australia’s Aidacare PAG Agrees to Acquire Majority Stake in Australia’s Aidacare Bloomberg.com Beach House Group Acquires Majority Stake in Australian Sunscreen Brand Standard Procedure Beach House Group Acquires Majority Stake in Australian Sunscreen Brand Standard Procedure The Malaysian Reserve PAG To Acquire Majority Stake In Aidacare From Quadrant Private Equity To Expand Australian Healthcare Equipment Platform PAG To Acquire Majority Stake In Aidacare From Quadrant Private Equity To Expand Australian Healthcare Equipment Platform Pulse 2.0 Beach House Group Acquires Majority Stake in Australian Sunscreen Brand Standard Procedure Beach House Group Acquires Majority Stake in Australian Sunscreen Brand Standard Procedure malaysiasun.com Beach House Group Acquires Majority Stake in Australian Sunscreen Brand Standard Procedure Beach House Group Acquires Majority Stake in Australian Sunscreen Brand Standard Procedure Macau Business",
+      "firstSeen": "2026-12-01T09:02:16.971Z",
+      "articles": [
+        {
+          "title": "PAG To Acquire Majority Stake In Aidacare From Quadrant Private Equity To Expand Australian Healthcare Equipment Platform",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYmlnVXU3ZWlWd3FJdmFfdnl5S3ducFZ5MVlQSlV2N1hQMWhJUFlkVEdqVlBLdU1pcmRkVEwxQ2l3U0lhYVZOVTFqRFF6RnVnQzNiM0IxQWVCWEdQTDAwS1VnNXJyTWZBNHlWOXlxWDVCTGc2VlpTOHpYdy1MTUhiTVFjVVhsNjFEQVVlMzY1SHVVUUVzN25UT2hfbmpWeG5LcnRlMGk5MjZHN3JGTE1CNG9PNVM3dVRjSFV3RUxQQUY1c3ZrYlYyd1NlN01kMVFfMmhaUVBWeXE?oc=5",
+          "source": "Pulse 2.0",
+          "pubDate": "Wed, 09 Dec 2026 20:11:09 GMT",
+          "via": "private-equity"
+        },
+        {
+          "title": "Beach House Group Acquires Majority Stake in Australian Sunscreen Brand Standard Procedure",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYTZVQXZINWk0WVB3cW5uRlNCVGx3dU0zR2hZVllQZTRpT3NhU0czV1RKYW1nemJwQzczc3lHeDRpTjNpS2lYRjF4ajI3bVBoRktpakZCeW1jVGF4NHc3Q2o4T3Q3czFJY0JwUWxRd0k5eEdRS19TNXlCT29UYWdiMGlmQTlHLVFQdG1KeENMdi03S1hwcUVfaFV1ZlJJc29WN29ITlNadUxmU0FycHJ4UHZPdnpYdVh2?oc=5",
+          "source": "Macau Business",
+          "pubDate": "Tue, 08 Dec 2026 15:02:17 GMT",
+          "via": "founder-exit"
+        },
+        {
+          "title": "Beach House Group Acquires Majority Stake in Australian Sunscreen Brand Standard Procedure",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQ2FEVG5NeE9YOEJ3Y2tiT1hmRENkdUxpaGI3dDEzcXN0Q0N3OFJvdEhucDlLay1OSV9aSkFCZWNhNlZrX0h4dEx2QWZMN2NiY0oyWHVfN1RySVpDVXRKTHAza3NnQktTRGxrZ3FqaDJyaGJCVGRqeDMyLV81TU1YYlVvRTBCWmFQX3VRNGs4SHVEbmFLTkktamJHdkRUc3RDLTJSS2hiMVFPUFh2aWRSdS1rZkJKbERabFNTWGM2QV9acmhlQXVTeFp1T19mclU?oc=5",
+          "source": "The Malaysian Reserve",
+          "pubDate": "Tue, 08 Dec 2026 14:45:31 GMT",
+          "via": "founder-exit"
+        },
+        {
+          "title": "Beach House Group Acquires Majority Stake in Australian Sunscreen Brand Standard Procedure",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZUg5amtJcFlTQWFpb0lCbE9EZ3RzWVo4LXhid2tZRzRoWm5OQTVIZGVrUjN4YmZiNEJhTUtVaV9sS3BkUmx4bXJldHVoSW8xLTZqdm1kdVhYRVJRN1R6VTRacWFtVGtVZFZ5Rm96MlhRSDVBVU82eEJGd19MdHlPYWdrTnRKN2U4ZVVKaVYyZ19OMmNMLWd5YzJRNGxuRDRWS1VScVl1ZkFzOVBOWjRUWUNGazNTRDFMR2ItSjd2Sm9GT2lnMS1GNHVaSnk?oc=5",
+          "source": "malaysiasun.com",
+          "pubDate": "Tue, 08 Dec 2026 09:30:00 GMT",
+          "via": "founder-exit"
+        },
+        {
+          "title": "PAG Agrees to Acquire Majority Stake in Aidacare, Australia’s Largest Assistive Technology Provider",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5OSTB5UHpKMzR4WEZoWk5FLXppZzF1aTBjbDhUYk1LNzRYM2EyOWhVYVRLb2tGa2Mtd1ZJcFFNRDkyUC1Cd0M2VUhYNmtEeEpLQUVnRWhpamF2Q1lwZTN1aV9NNVl1Q2p4dVNaSkpTMjNjQVg1YVBVR3VuSQ?oc=5",
+          "source": "PAG Private Equity",
+          "pubDate": "Tue, 01 Dec 2026 03:23:43 GMT",
+          "via": "private-equity"
+        },
+        {
+          "title": "PAG Agrees to Acquire Majority Stake in Australia’s Aidacare",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX3lSLThXeGgyV0h3WEFnZ3k4eEhIRS1MYXlCVXlIYzBkSXVxZFpnc3VvM2xJWGRPeHR6bEhtTXZuUERXejZkd2xNRmNra1oxaFl2eGZ0MUo4NGp4VFVJeXVuMl9uc3l3Uzk3Nk0wUXRQVGlLbkQyMHpPYjBWWk13UWZ5ZVNoVG1aZ2IxdjZzQWxhd0JBcElJVjNkMUJldEtSWE1EZ0VsZDZveU54RUNLVQ?oc=5",
+          "source": "Bloomberg.com",
+          "pubDate": "Tue, 01 Dec 2026 02:25:00 GMT",
+          "via": "private-equity"
+        }
+      ],
+      "latestPubDate": "2026-12-09T20:11:09.000Z",
+      "score": 53,
+      "reasons": [
+        "Acquisition / trade sale (+40)",
+        "Australian signal 1/3 (+3)",
+        "recent (7d ago, +4)",
+        "6 articles (+6)"
       ]
     },
     {
@@ -2538,7 +2569,7 @@
         "Private equity deal (+34)",
         "founder/family-owned mention (+12)",
         "Australian signal 1/3 (+3)",
-        "recent (13d ago, +4)"
+        "recent (14d ago, +4)"
       ]
     },
     {
@@ -2578,7 +2609,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 2/3 (+7)",
-        "recent (20d ago, +4)",
+        "recent (21d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -2651,7 +2682,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (1d ago, +8)"
+        "recent (2d ago, +8)"
       ]
     },
     {
@@ -2715,7 +2746,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (5d ago, +8)"
+        "recent (6d ago, +8)"
       ]
     },
     {
@@ -2748,7 +2779,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 2/3 (+7)",
-        "recent (9d ago, +4)"
+        "recent (10d ago, +4)"
       ]
     },
     {
@@ -2780,7 +2811,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 2/3 (+7)",
-        "recent (16d ago, +4)"
+        "recent (17d ago, +4)"
       ]
     },
     {
@@ -2851,7 +2882,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (9d ago, +4)",
+        "recent (10d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -2891,7 +2922,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (20d ago, +4)",
+        "recent (21d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -2931,7 +2962,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (24d ago, +4)",
+        "recent (25d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -2971,7 +3002,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (2d ago, +8)",
+        "recent (3d ago, +8)",
         "2 articles (+2)"
       ]
     },
@@ -3004,7 +3035,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (7d ago, +4)"
+        "recent (8d ago, +4)"
       ]
     },
     {
@@ -3068,7 +3099,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (8d ago, +4)"
+        "recent (9d ago, +4)"
       ]
     },
     {
@@ -3132,7 +3163,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (13d ago, +4)"
+        "recent (14d ago, +4)"
       ]
     },
     {
@@ -3164,7 +3195,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (14d ago, +4)"
+        "recent (15d ago, +4)"
       ]
     },
     {
@@ -3196,7 +3227,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (15d ago, +4)"
+        "recent (16d ago, +4)"
       ]
     },
     {
@@ -3229,7 +3260,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (15d ago, +4)"
+        "recent (16d ago, +4)"
       ]
     },
     {
@@ -3261,7 +3292,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (15d ago, +4)"
+        "recent (16d ago, +4)"
       ]
     },
     {
@@ -3293,7 +3324,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (19d ago, +4)"
+        "recent (20d ago, +4)"
       ]
     },
     {
@@ -3325,7 +3356,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (20d ago, +4)"
+        "recent (21d ago, +4)"
       ]
     },
     {
@@ -3357,7 +3388,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (21d ago, +4)"
+        "recent (22d ago, +4)"
       ]
     },
     {
@@ -3389,7 +3420,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (23d ago, +4)"
+        "recent (24d ago, +4)"
       ]
     },
     {
@@ -3428,7 +3459,7 @@
       "reasons": [
         "Founder sell-down (+38)",
         "Australian signal 1/3 (+3)",
-        "recent (26d ago, +4)",
+        "recent (27d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -3461,7 +3492,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (26d ago, +4)"
+        "recent (27d ago, +4)"
       ]
     },
     {
@@ -3493,7 +3524,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (28d ago, +4)"
+        "recent (29d ago, +4)"
       ]
     },
     {
@@ -3593,6 +3624,38 @@
       ]
     },
     {
+      "id": "hl:japan and australia drive rebound in asian private equity buyouts",
+      "company": null,
+      "counterparty": null,
+      "type": "pe",
+      "tags": [
+        "pe"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "Japan and Australia drive rebound in Asian private equity buyouts Japan and Australia drive rebound in Asian private equity buyouts Traders Union",
+      "firstSeen": "2026-12-17T00:59:19.189Z",
+      "articles": [
+        {
+          "title": "Japan and Australia drive rebound in Asian private equity buyouts",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcDR2eEdROE5ka0pXWElrYXpIa3lFdnl2X0xsN3NGWUtrRmFYaFpIRG9xd3g5X1JaTWVnODcwTi1oZmZkT05RYlRlTmRKV0hnbzlOQzFsOTJVVFllWDloVHR4QWlBYlpDams2TzJiemh5QXpVdnFwT2VURmVoZEs3dllXeG41OW1JbXc0SmFqaFplNjNSdlJuMWYxa2FVY1U?oc=5",
+          "source": "Traders Union",
+          "pubDate": "Wed, 16 Dec 2026 23:09:41 GMT",
+          "via": "private-equity"
+        }
+      ],
+      "latestPubDate": "2026-12-16T23:09:41.000Z",
+      "score": 45,
+      "reasons": [
+        "Private equity deal (+34)",
+        "Australian signal 1/3 (+3)",
+        "recent (0d ago, +8)"
+      ]
+    },
+    {
       "id": "hl:maas group buyout bid puts firmus lofty valuation to the",
       "company": null,
       "counterparty": null,
@@ -3621,7 +3684,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (1d ago, +8)"
+        "recent (2d ago, +8)"
       ]
     },
     {
@@ -3653,7 +3716,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (1d ago, +8)"
+        "recent (2d ago, +8)"
       ]
     },
     {
@@ -3725,7 +3788,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 2/3 (+7)",
-        "recent (12d ago, +4)"
+        "recent (13d ago, +4)"
       ]
     },
     {
@@ -3758,7 +3821,7 @@
         "IPO / listing (+28)",
         "~A$12m deal (+10)",
         "Australian signal 1/3 (+3)",
-        "recent (13d ago, +4)"
+        "recent (14d ago, +4)"
       ]
     },
     {
@@ -3790,7 +3853,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 2/3 (+7)",
-        "recent (13d ago, +4)"
+        "recent (14d ago, +4)"
       ]
     },
     {
@@ -3929,7 +3992,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 3/3 (+10)",
-        "recent (26d ago, +4)",
+        "recent (27d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -3978,38 +4041,6 @@
         "~A$8m deal (+5)",
         "Australian signal 2/3 (+7)",
         "3 articles (+4)"
-      ]
-    },
-    {
-      "id": "hl:bankers start shopping ipo hopeful evolution precast to investors",
-      "company": null,
-      "counterparty": null,
-      "type": "ipo",
-      "tags": [
-        "ipo"
-      ],
-      "amountAudM": null,
-      "amountText": null,
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 2,
-      "text": "Bankers start shopping IPO hopeful Evolution Precast to investors Bankers start shopping IPO hopeful Evolution Precast to investors The Australian",
-      "firstSeen": "2026-12-13T08:05:28.768Z",
-      "articles": [
-        {
-          "title": "Bankers start shopping IPO hopeful Evolution Precast to investors",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNzJMNjh6LVFNbk1SaDV3czd4TGJ6SHM1dDI1c0ZnZUVhemh1ajhoVGxraUM0Ri1JNlhPMTZRUkFzcGhQM2FSdVJRZURIMjU2TmZXRlZCcG9kWmZsQmVkeEZlUUROY0FhM29qMloyVDRxd19Pb1dtQTB0cU5IOEQyQ3NtajRzOEdWVk1yQ1N2ZGZsdmcycDk4RnFFLTJnOUZNVUdIQUNrVUhHZHJ6NnNvTVZDaXFYdlBpX2paSXdwVFZ4LXNrVHRMd1MtaGh0Wl92UG51SjZWOUdSWEJyVEFxUTZQWGVyMjVwa1VUUW8wemRFdw?oc=5",
-          "source": "The Australian",
-          "pubDate": "Wed, 09 Dec 2026 21:48:00 GMT",
-          "via": "ipo"
-        }
-      ],
-      "latestPubDate": "2026-12-09T21:48:00.000Z",
-      "score": 43,
-      "reasons": [
-        "IPO / listing (+28)",
-        "Australian signal 2/3 (+7)",
-        "recent (6d ago, +8)"
       ]
     },
     {
@@ -4071,7 +4102,7 @@
         "~A$160m deal (+10)",
         "late-stage round (+6)",
         "Australian signal 1/3 (+3)",
-        "recent (19d ago, +4)",
+        "recent (20d ago, +4)",
         "5 articles (+6)"
       ]
     },
@@ -4120,7 +4151,7 @@
         "~A$60m deal (+8)",
         "late-stage round (+6)",
         "Australian signal 2/3 (+7)",
-        "recent (22d ago, +4)",
+        "recent (23d ago, +4)",
         "3 articles (+4)"
       ]
     },
@@ -4653,7 +4684,7 @@
         "Funding round (+14)",
         "~A$8000m deal (+13)",
         "Australian signal 2/3 (+7)",
-        "recent (0d ago, +8)"
+        "recent (1d ago, +8)"
       ]
     },
     {
@@ -4698,6 +4729,46 @@
       ]
     },
     {
+      "id": "hl:japan australia drive asia pe revival with surge in take",
+      "company": null,
+      "counterparty": null,
+      "type": "takeover",
+      "tags": [
+        "takeover"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "Japan, Australia drive Asia PE revival with surge in take-private deals Japan, Australia drive Asia PE revival with surge in take-private deals The Mighty 790 KFGO Japan, Australia drive Asia PE revival with surge in take-private deals Japan, Australia drive Asia PE revival with surge in take-private deals Reuters",
+      "firstSeen": "2026-12-17T00:59:19.189Z",
+      "articles": [
+        {
+          "title": "Japan, Australia drive Asia PE revival with surge in take-private deals",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcW5TYl95NE1jUzVmb2xJLWpZUkV4VGpRcE9PV2Y2WjNYbHFKaWh1U1FWWUtuQnd6ZDRQZVNqejVmbXZFZVZkWVFHb2w5YlFtM0pLNWJpcTl3bnJkM0FRaE1NNGhxZ1ZHTHJGc0hTSWFzR2RUQm5WbmlCLVFnQXJGYzVwQi14V3B2X291TGJrOVFRRTYzd0F6SUswS2k0ZlFp?oc=5",
+          "source": "The Mighty 790 KFGO",
+          "pubDate": "Wed, 16 Dec 2026 23:34:51 GMT",
+          "via": "private-equity"
+        },
+        {
+          "title": "Japan, Australia drive Asia PE revival with surge in take-private deals",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPS0tTd1FzZWJ4TGFJbTI5WG1tZzlxVTlFRVRxNG93OGJsRkl1TGZDMWVWNWtFcWpjaFpmTHJraFUxUHFZdDJDVXJkeE9ROG55TzM3ek5vZ0d6SlVfbXE5aVB4c25zRkkwdzdoUHFiR3FEWjJiM0F5MHptU3FRUDloQVpiajZ1LXJaQ2hISTR1SFlkS2FUd1RrU3h6d2RhaDZIWUx2c2dWY0EyTzc3bngtTjhHY1NRQ1N5UHNpc0lubw?oc=5",
+          "source": "Reuters",
+          "pubDate": "Wed, 16 Dec 2026 23:12:43 GMT",
+          "via": "takeover"
+        }
+      ],
+      "latestPubDate": "2026-12-16T23:34:51.000Z",
+      "score": 41,
+      "reasons": [
+        "Takeover / scheme (+28)",
+        "Australian signal 1/3 (+3)",
+        "recent (0d ago, +8)",
+        "2 articles (+2)"
+      ]
+    },
+    {
       "id": "hl:overwatch technologies holds inaugural annual general meeting following asx listing",
       "company": null,
       "counterparty": null,
@@ -4733,7 +4804,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (2d ago, +8)",
+        "recent (3d ago, +8)",
         "2 articles (+2)"
       ]
     },
@@ -4774,7 +4845,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (5d ago, +8)",
+        "recent (6d ago, +8)",
         "2 articles (+2)"
       ]
     },
@@ -4807,7 +4878,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (7d ago, +4)"
+        "recent (8d ago, +4)"
       ]
     },
     {
@@ -4871,7 +4942,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (9d ago, +4)"
+        "recent (10d ago, +4)"
       ]
     },
     {
@@ -4903,7 +4974,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (12d ago, +4)"
+        "recent (13d ago, +4)"
       ]
     },
     {
@@ -4935,7 +5006,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (13d ago, +4)"
+        "recent (14d ago, +4)"
       ]
     },
     {
@@ -4967,7 +5038,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (15d ago, +4)"
+        "recent (16d ago, +4)"
       ]
     },
     {
@@ -4999,7 +5070,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (15d ago, +4)"
+        "recent (16d ago, +4)"
       ]
     },
     {
@@ -5038,7 +5109,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (16d ago, +4)",
+        "recent (17d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -5071,7 +5142,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (19d ago, +4)"
+        "recent (20d ago, +4)"
       ]
     },
     {
@@ -5135,7 +5206,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (20d ago, +4)"
+        "recent (21d ago, +4)"
       ]
     },
     {
@@ -5174,7 +5245,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (22d ago, +4)",
+        "recent (23d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -5214,7 +5285,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (27d ago, +4)",
+        "recent (28d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -5248,7 +5319,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (29d ago, +4)"
+        "recent (30d ago, +4)"
       ]
     },
     {
@@ -5381,7 +5452,7 @@
         "Funding round (+14)",
         "~A$8000m deal (+13)",
         "Australian signal 1/3 (+3)",
-        "recent (0d ago, +8)",
+        "recent (1d ago, +8)",
         "2 articles (+2)"
       ]
     },
@@ -5415,7 +5486,7 @@
         "IPO / listing (+28)",
         "~A$8m deal (+5)",
         "Australian signal 1/3 (+3)",
-        "recent (9d ago, +4)"
+        "recent (10d ago, +4)"
       ]
     },
     {
@@ -5523,6 +5594,38 @@
       ]
     },
     {
+      "id": "hl:japan and australia take privates put asian pe back on",
+      "company": null,
+      "counterparty": null,
+      "type": "takeover",
+      "tags": [
+        "takeover"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "Japan And Australia Take-Privates Put Asian PE Back On Track Japan And Australia Take-Privates Put Asian PE Back On Track Finimize",
+      "firstSeen": "2026-12-17T00:59:19.189Z",
+      "articles": [
+        {
+          "title": "Japan And Australia Take-Privates Put Asian PE Back On Track",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRW9JUWJSdG9RenNqRGJCWHcxTXJ4c2xhTnFYSFpUdG1Fck1oNExHOXFPbTRDSHV1ZHg0aGNUXzRWRXZZZUNnOWFXNzZKeUp0RXBWdEhRZE94MG0tOGxlemZCUEx6T2h4Z0ZHa3ZpbXhhcDhhTU52RS13c01wdG5UMEZPaWt1amsyTnBndWdNVjIyRXM?oc=5",
+          "source": "Finimize",
+          "pubDate": "Wed, 16 Dec 2026 23:01:59 GMT",
+          "via": "private-equity"
+        }
+      ],
+      "latestPubDate": "2026-12-16T23:01:59.000Z",
+      "score": 39,
+      "reasons": [
+        "Takeover / scheme (+28)",
+        "Australian signal 1/3 (+3)",
+        "recent (0d ago, +8)"
+      ]
+    },
+    {
       "id": "hl:charter hall deep value yield reit completes ipo of 28",
       "company": null,
       "counterparty": null,
@@ -5551,7 +5654,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (0d ago, +8)"
+        "recent (1d ago, +8)"
       ]
     },
     {
@@ -5583,7 +5686,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (2d ago, +8)"
+        "recent (3d ago, +8)"
       ]
     },
     {
@@ -5647,7 +5750,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (5d ago, +8)"
+        "recent (6d ago, +8)"
       ]
     },
     {
@@ -5679,7 +5782,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (5d ago, +8)"
+        "recent (6d ago, +8)"
       ]
     },
     {
@@ -5711,7 +5814,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (5d ago, +8)"
+        "recent (6d ago, +8)"
       ]
     },
     {
@@ -5743,7 +5846,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (5d ago, +8)"
+        "recent (6d ago, +8)"
       ]
     },
     {
@@ -5775,7 +5878,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (5d ago, +8)"
+        "recent (6d ago, +8)"
       ]
     },
     {
@@ -5807,7 +5910,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (5d ago, +8)"
+        "recent (6d ago, +8)"
       ]
     },
     {
@@ -5839,7 +5942,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (5d ago, +8)"
+        "recent (6d ago, +8)"
       ]
     },
     {
@@ -5871,39 +5974,39 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (6d ago, +8)"
+        "recent (7d ago, +8)"
       ]
     },
     {
-      "id": "hl:nuix asx nxl takeover bid holds at a 2 75",
+      "id": "hl:bankers start shopping ipo hopeful evolution precast to investors",
       "company": null,
       "counterparty": null,
-      "type": "takeover",
+      "type": "ipo",
       "tags": [
-        "takeover"
+        "ipo"
       ],
       "amountAudM": null,
       "amountText": null,
       "founderSignal": false,
       "secondarySignal": false,
-      "auConfidence": 1,
-      "text": "Nuix (ASX:NXL) Takeover Bid Holds at A$2.75. The Clock Is Ticking Nuix (ASX:NXL) Takeover Bid Holds at A$2.75. The Clock Is Ticking Stocks Down Under",
-      "firstSeen": "2026-12-10T08:28:34.042Z",
+      "auConfidence": 2,
+      "text": "Bankers start shopping IPO hopeful Evolution Precast to investors Bankers start shopping IPO hopeful Evolution Precast to investors The Australian",
+      "firstSeen": "2026-12-13T08:05:28.768Z",
       "articles": [
         {
-          "title": "Nuix (ASX:NXL) Takeover Bid Holds at A$2.75. The Clock Is Ticking",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40S0M3ZkpqVHl6MVhCemh6MGlmVkpSdDk1UDViWGQ2MHZSSnNzV2VVdGJENUVRdFI5akk4VnlMT0RRYXVZMDVSb014MHlMd3MwdW8xZVJHTHNhdktxS19KZ1dzYXo5aG96VTllMg?oc=5",
-          "source": "Stocks Down Under",
-          "pubDate": "Wed, 09 Dec 2026 23:27:23 GMT",
-          "via": "takeover"
+          "title": "Bankers start shopping IPO hopeful Evolution Precast to investors",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNzJMNjh6LVFNbk1SaDV3czd4TGJ6SHM1dDI1c0ZnZUVhemh1ajhoVGxraUM0Ri1JNlhPMTZRUkFzcGhQM2FSdVJRZURIMjU2TmZXRlZCcG9kWmZsQmVkeEZlUUROY0FhM29qMloyVDRxd19Pb1dtQTB0cU5IOEQyQ3NtajRzOEdWVk1yQ1N2ZGZsdmcycDk4RnFFLTJnOUZNVUdIQUNrVUhHZHJ6NnNvTVZDaXFYdlBpX2paSXdwVFZ4LXNrVHRMd1MtaGh0Wl92UG51SjZWOUdSWEJyVEFxUTZQWGVyMjVwa1VUUW8wemRFdw?oc=5",
+          "source": "The Australian",
+          "pubDate": "Wed, 09 Dec 2026 21:48:00 GMT",
+          "via": "ipo"
         }
       ],
-      "latestPubDate": "2026-12-09T23:27:23.000Z",
+      "latestPubDate": "2026-12-09T21:48:00.000Z",
       "score": 39,
       "reasons": [
-        "Takeover / scheme (+28)",
-        "Australian signal 1/3 (+3)",
-        "recent (6d ago, +8)"
+        "IPO / listing (+28)",
+        "Australian signal 2/3 (+7)",
+        "recent (7d ago, +4)"
       ]
     },
     {
@@ -5935,7 +6038,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (12d ago, +4)"
+        "recent (13d ago, +4)"
       ]
     },
     {
@@ -5967,7 +6070,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (13d ago, +4)"
+        "recent (14d ago, +4)"
       ]
     },
     {
@@ -5999,7 +6102,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (14d ago, +4)"
+        "recent (15d ago, +4)"
       ]
     },
     {
@@ -6031,7 +6134,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (14d ago, +4)"
+        "recent (15d ago, +4)"
       ]
     },
     {
@@ -6072,7 +6175,7 @@
         "~A$186m deal (+10)",
         "late-stage round (+6)",
         "Australian signal 1/3 (+3)",
-        "recent (14d ago, +4)",
+        "recent (15d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -6105,7 +6208,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (15d ago, +4)"
+        "recent (16d ago, +4)"
       ]
     },
     {
@@ -6137,7 +6240,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (19d ago, +4)"
+        "recent (20d ago, +4)"
       ]
     },
     {
@@ -6169,7 +6272,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (20d ago, +4)"
+        "recent (21d ago, +4)"
       ]
     },
     {
@@ -6201,7 +6304,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (20d ago, +4)"
+        "recent (21d ago, +4)"
       ]
     },
     {
@@ -6233,7 +6336,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (21d ago, +4)"
+        "recent (22d ago, +4)"
       ]
     },
     {
@@ -6279,7 +6382,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (22d ago, +4)",
+        "recent (23d ago, +4)",
         "3 articles (+4)"
       ]
     },
@@ -6312,7 +6415,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (22d ago, +4)"
+        "recent (23d ago, +4)"
       ]
     },
     {
@@ -6344,7 +6447,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (23d ago, +4)"
+        "recent (24d ago, +4)"
       ]
     },
     {
@@ -6376,7 +6479,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (23d ago, +4)"
+        "recent (24d ago, +4)"
       ]
     },
     {
@@ -6408,7 +6511,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (23d ago, +4)"
+        "recent (24d ago, +4)"
       ]
     },
     {
@@ -6440,7 +6543,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (27d ago, +4)"
+        "recent (28d ago, +4)"
       ]
     },
     {
@@ -6472,7 +6575,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (27d ago, +4)"
+        "recent (28d ago, +4)"
       ]
     },
     {
@@ -6614,7 +6717,7 @@
         "Funding round (+14)",
         "~A$111.2m deal (+10)",
         "Australian signal 2/3 (+7)",
-        "recent (19d ago, +4)",
+        "recent (20d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -6949,6 +7052,71 @@
       ]
     },
     {
+      "id": "co:grapple",
+      "company": "Grapple",
+      "counterparty": null,
+      "type": "funding",
+      "tags": [
+        "funding"
+      ],
+      "amountAudM": 165,
+      "amountText": "$165m",
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "Invoice lender Grapple raises $10 million for SME finance Grapple bags $10m and a $165m debt facility to turn unpaid SME invoices into cash.",
+      "firstSeen": "2026-12-17T00:59:19.189Z",
+      "articles": [
+        {
+          "title": "Invoice lender Grapple raises $10 million for SME finance",
+          "link": "https://www.startupdaily.net/topic/funding/invoice-lender-grapple-raises-10-million-for-sme-finance/",
+          "source": "Startup Daily",
+          "pubDate": "Wed, 16 Dec 2026 00:40:56 +0000",
+          "via": "startupdaily"
+        }
+      ],
+      "latestPubDate": "2026-12-16T00:40:56.000Z",
+      "score": 35,
+      "reasons": [
+        "Funding round (+14)",
+        "~A$165m deal (+10)",
+        "Australian signal 1/3 (+3)",
+        "recent (1d ago, +8)"
+      ]
+    },
+    {
+      "id": "hl:nuix asx nxl takeover bid holds at a 2 75",
+      "company": null,
+      "counterparty": null,
+      "type": "takeover",
+      "tags": [
+        "takeover"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "Nuix (ASX:NXL) Takeover Bid Holds at A$2.75. The Clock Is Ticking Nuix (ASX:NXL) Takeover Bid Holds at A$2.75. The Clock Is Ticking Stocks Down Under",
+      "firstSeen": "2026-12-10T08:28:34.042Z",
+      "articles": [
+        {
+          "title": "Nuix (ASX:NXL) Takeover Bid Holds at A$2.75. The Clock Is Ticking",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40S0M3ZkpqVHl6MVhCemh6MGlmVkpSdDk1UDViWGQ2MHZSSnNzV2VVdGJENUVRdFI5akk4VnlMT0RRYXVZMDVSb014MHlMd3MwdW8xZVJHTHNhdktxS19KZ1dzYXo5aG96VTllMg?oc=5",
+          "source": "Stocks Down Under",
+          "pubDate": "Wed, 09 Dec 2026 23:27:23 GMT",
+          "via": "takeover"
+        }
+      ],
+      "latestPubDate": "2026-12-09T23:27:23.000Z",
+      "score": 35,
+      "reasons": [
+        "Takeover / scheme (+28)",
+        "Australian signal 1/3 (+3)",
+        "recent (7d ago, +4)"
+      ]
+    },
+    {
       "id": "hl:evening wrap asx 200 slumps as nst takeover bid pulled",
       "company": null,
       "counterparty": null,
@@ -6977,7 +7145,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (7d ago, +4)"
+        "recent (8d ago, +4)"
       ]
     },
     {
@@ -7009,7 +7177,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (7d ago, +4)"
+        "recent (8d ago, +4)"
       ]
     },
     {
@@ -7041,7 +7209,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (7d ago, +4)"
+        "recent (8d ago, +4)"
       ]
     },
     {
@@ -7073,7 +7241,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (8d ago, +4)"
+        "recent (9d ago, +4)"
       ]
     },
     {
@@ -7105,7 +7273,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (8d ago, +4)"
+        "recent (9d ago, +4)"
       ]
     },
     {
@@ -7137,7 +7305,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (9d ago, +4)"
+        "recent (10d ago, +4)"
       ]
     },
     {
@@ -7169,7 +7337,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (9d ago, +4)"
+        "recent (10d ago, +4)"
       ]
     },
     {
@@ -7201,7 +7369,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (11d ago, +4)"
+        "recent (12d ago, +4)"
       ]
     },
     {
@@ -7233,7 +7401,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (12d ago, +4)"
+        "recent (13d ago, +4)"
       ]
     },
     {
@@ -7265,7 +7433,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (12d ago, +4)"
+        "recent (13d ago, +4)"
       ]
     },
     {
@@ -7297,7 +7465,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (12d ago, +4)"
+        "recent (13d ago, +4)"
       ]
     },
     {
@@ -7329,7 +7497,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (12d ago, +4)"
+        "recent (13d ago, +4)"
       ]
     },
     {
@@ -7361,7 +7529,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (12d ago, +4)"
+        "recent (13d ago, +4)"
       ]
     },
     {
@@ -7393,7 +7561,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (13d ago, +4)"
+        "recent (14d ago, +4)"
       ]
     },
     {
@@ -7425,7 +7593,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (13d ago, +4)"
+        "recent (14d ago, +4)"
       ]
     },
     {
@@ -7457,7 +7625,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (13d ago, +4)"
+        "recent (14d ago, +4)"
       ]
     },
     {
@@ -7489,7 +7657,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (14d ago, +4)"
+        "recent (15d ago, +4)"
       ]
     },
     {
@@ -7521,7 +7689,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (15d ago, +4)"
+        "recent (16d ago, +4)"
       ]
     },
     {
@@ -7553,7 +7721,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (15d ago, +4)"
+        "recent (16d ago, +4)"
       ]
     },
     {
@@ -7586,7 +7754,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (15d ago, +4)"
+        "recent (16d ago, +4)"
       ]
     },
     {
@@ -7618,7 +7786,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (16d ago, +4)"
+        "recent (17d ago, +4)"
       ]
     },
     {
@@ -7650,7 +7818,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (16d ago, +4)"
+        "recent (17d ago, +4)"
       ]
     },
     {
@@ -7682,7 +7850,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (16d ago, +4)"
+        "recent (17d ago, +4)"
       ]
     },
     {
@@ -7714,7 +7882,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (16d ago, +4)"
+        "recent (17d ago, +4)"
       ]
     },
     {
@@ -7746,7 +7914,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (16d ago, +4)"
+        "recent (17d ago, +4)"
       ]
     },
     {
@@ -7778,7 +7946,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (19d ago, +4)"
+        "recent (20d ago, +4)"
       ]
     },
     {
@@ -7810,7 +7978,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (19d ago, +4)"
+        "recent (20d ago, +4)"
       ]
     },
     {
@@ -7842,7 +8010,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (19d ago, +4)"
+        "recent (20d ago, +4)"
       ]
     },
     {
@@ -7875,7 +8043,7 @@
         "Funding round (+14)",
         "~A$111.2m deal (+10)",
         "Australian signal 2/3 (+7)",
-        "recent (19d ago, +4)"
+        "recent (20d ago, +4)"
       ]
     },
     {
@@ -7907,7 +8075,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (19d ago, +4)"
+        "recent (20d ago, +4)"
       ]
     },
     {
@@ -7939,7 +8107,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (19d ago, +4)"
+        "recent (20d ago, +4)"
       ]
     },
     {
@@ -7971,7 +8139,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (20d ago, +4)"
+        "recent (21d ago, +4)"
       ]
     },
     {
@@ -8003,7 +8171,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (20d ago, +4)"
+        "recent (21d ago, +4)"
       ]
     },
     {
@@ -8037,7 +8205,7 @@
         "~A$40m deal (+8)",
         "late-stage round (+6)",
         "Australian signal 1/3 (+3)",
-        "recent (21d ago, +4)"
+        "recent (22d ago, +4)"
       ]
     },
     {
@@ -8069,7 +8237,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (21d ago, +4)"
+        "recent (22d ago, +4)"
       ]
     },
     {
@@ -8101,7 +8269,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (21d ago, +4)"
+        "recent (22d ago, +4)"
       ]
     },
     {
@@ -8133,7 +8301,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (21d ago, +4)"
+        "recent (22d ago, +4)"
       ]
     },
     {
@@ -8197,7 +8365,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (22d ago, +4)"
+        "recent (23d ago, +4)"
       ]
     },
     {
@@ -8229,7 +8397,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (22d ago, +4)"
+        "recent (23d ago, +4)"
       ]
     },
     {
@@ -8263,7 +8431,7 @@
         "~A$60m deal (+8)",
         "late-stage round (+6)",
         "Australian signal 1/3 (+3)",
-        "recent (22d ago, +4)"
+        "recent (23d ago, +4)"
       ]
     },
     {
@@ -8295,7 +8463,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (23d ago, +4)"
+        "recent (24d ago, +4)"
       ]
     },
     {
@@ -8327,7 +8495,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (26d ago, +4)"
+        "recent (27d ago, +4)"
       ]
     },
     {
@@ -8359,7 +8527,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (26d ago, +4)"
+        "recent (27d ago, +4)"
       ]
     },
     {
@@ -8423,7 +8591,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (27d ago, +4)"
+        "recent (28d ago, +4)"
       ]
     },
     {
@@ -8455,7 +8623,39 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (27d ago, +4)"
+        "recent (28d ago, +4)"
+      ]
+    },
+    {
+      "id": "hl:challenger bidder returns with revised takeover offer",
+      "company": null,
+      "counterparty": null,
+      "type": "takeover",
+      "tags": [
+        "takeover"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "Challenger bidder returns with revised takeover offer Challenger bidder returns with revised takeover offer Money Management",
+      "firstSeen": "2026-12-17T00:59:19.189Z",
+      "articles": [
+        {
+          "title": "Challenger bidder returns with revised takeover offer",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdnFycVZfbVJDbU9vQVprem0wTF9ZblV3bUl3cVlTRDE4SnVyeUtJQ3VRNnJiX01tZDR1eWJVakNwNVJjVnhuMmpVcmV1dGk0NERMSFFkVjIweW80dDNKdk1oM3BSaE1BclNGMV8tMDN6TFktY0Jmamx0b3VwV0pjTEVEanFSaF84azZXaU12eFY3S2c?oc=5",
+          "source": "Money Management",
+          "pubDate": "Thu, 19 Nov 2026 08:00:00 GMT",
+          "via": "takeover"
+        }
+      ],
+      "latestPubDate": "2026-11-19T08:00:00.000Z",
+      "score": 35,
+      "reasons": [
+        "Takeover / scheme (+28)",
+        "Australian signal 1/3 (+3)",
+        "recent (28d ago, +4)"
       ]
     },
     {
@@ -8487,7 +8687,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (27d ago, +4)"
+        "recent (28d ago, +4)"
       ]
     },
     {
@@ -8519,7 +8719,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (28d ago, +4)"
+        "recent (29d ago, +4)"
       ]
     },
     {
@@ -8551,7 +8751,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (28d ago, +4)"
+        "recent (29d ago, +4)"
       ]
     },
     {
@@ -8583,7 +8783,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (28d ago, +4)"
+        "recent (29d ago, +4)"
       ]
     },
     {
@@ -8615,7 +8815,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (28d ago, +4)"
+        "recent (29d ago, +4)"
       ]
     },
     {
@@ -8707,70 +8907,6 @@
         }
       ],
       "latestPubDate": "2026-11-17T01:31:00.000Z",
-      "score": 35,
-      "reasons": [
-        "Takeover / scheme (+28)",
-        "Australian signal 1/3 (+3)",
-        "recent (29d ago, +4)"
-      ]
-    },
-    {
-      "id": "hl:gedeon richter lobs 6 40 a share takeover bid for",
-      "company": null,
-      "counterparty": null,
-      "type": "takeover",
-      "tags": [
-        "takeover"
-      ],
-      "amountAudM": null,
-      "amountText": null,
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 1,
-      "text": "Gedeon Richter lobs $6.40 a share takeover bid for Mayne Pharma Gedeon Richter lobs $6.40 a share takeover bid for Mayne Pharma Capital Brief",
-      "firstSeen": "2026-11-17T02:34:03.253Z",
-      "articles": [
-        {
-          "title": "Gedeon Richter lobs $6.40 a share takeover bid for Mayne Pharma",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNenpsYzMwWnEyWnV3NnFBOHAzbkF2bXBMT19KeFJ4dnlTS1ZvLVV0OFJwTE00ZkpnUFQ1NmkzRWlma1EwdnZmazg2Y0N6bWZJR1d5VER2SDRnUmFxXzJrUHV2d3o4X1ZZYVRGTWZyVXdETDk5SWIwa0NzdXpXN0QyeTF3aEVzLV9ESGhwbnZHdVJUcUVkNURLOHBELTB2eUk4S1JTN3VoenRBVjJnZ19acGFNSmNJMGNCNmw5bVFmVm9JV1BOc2ZaOHQteFN2ZVNUc0hr?oc=5",
-          "source": "Capital Brief",
-          "pubDate": "Mon, 16 Nov 2026 23:01:00 GMT",
-          "via": "site-capitalbrief"
-        }
-      ],
-      "latestPubDate": "2026-11-16T23:01:00.000Z",
-      "score": 35,
-      "reasons": [
-        "Takeover / scheme (+28)",
-        "Australian signal 1/3 (+3)",
-        "recent (29d ago, +4)"
-      ]
-    },
-    {
-      "id": "hl:ingenia communities shares gain as takeover bid matched",
-      "company": null,
-      "counterparty": null,
-      "type": "takeover",
-      "tags": [
-        "takeover"
-      ],
-      "amountAudM": null,
-      "amountText": null,
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 1,
-      "text": "Ingenia Communities Shares Gain As Takeover Bid Matched Ingenia Communities Shares Gain As Takeover Bid Matched TheBull.com.au",
-      "firstSeen": "2026-11-17T02:34:03.253Z",
-      "articles": [
-        {
-          "title": "Ingenia Communities Shares Gain As Takeover Bid Matched",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSWZUSlBYcHFUR1JjMjhEdUxXSEhYU2V0dVpjRlUwQUpnaVFTQjlEWVJKRkp5aldZRjFzMld0ZHJZYU5RRjd5cGVsNHFMLVRCRlZLTkFXSWhENkN4VF9IZXc2eTUxX0NhZk9yUmZJalo5ZHZBTFNXMDI2dW1QS0RpRnBEZ2RWNGo0bFlrcQ?oc=5",
-          "source": "TheBull.com.au",
-          "pubDate": "Mon, 16 Nov 2026 18:53:27 GMT",
-          "via": "takeover"
-        }
-      ],
-      "latestPubDate": "2026-11-16T18:53:27.000Z",
       "score": 35,
       "reasons": [
         "Takeover / scheme (+28)",
@@ -9118,7 +9254,7 @@
         "Funding round (+14)",
         "~A$600m deal (+13)",
         "Australian signal 1/3 (+3)",
-        "recent (10d ago, +4)"
+        "recent (11d ago, +4)"
       ]
     },
     {
@@ -9184,7 +9320,7 @@
         "Funding round (+14)",
         "~A$62m deal (+8)",
         "Australian signal 1/3 (+3)",
-        "recent (6d ago, +8)"
+        "recent (7d ago, +8)"
       ]
     },
     {
@@ -9217,7 +9353,7 @@
         "Funding round (+14)",
         "~A$60m deal (+8)",
         "Australian signal 2/3 (+7)",
-        "recent (22d ago, +4)"
+        "recent (23d ago, +4)"
       ]
     },
     {
@@ -9250,7 +9386,7 @@
         "Funding round (+14)",
         "~A$46.5m deal (+8)",
         "Australian signal 2/3 (+7)",
-        "recent (28d ago, +4)"
+        "recent (29d ago, +4)"
       ]
     },
     {
@@ -9389,7 +9525,7 @@
         "Funding round (+14)",
         "~A$232.7m deal (+10)",
         "Australian signal 1/3 (+3)",
-        "recent (12d ago, +4)"
+        "recent (13d ago, +4)"
       ]
     },
     {
@@ -9422,7 +9558,7 @@
         "Funding round (+14)",
         "~A$232.7m deal (+10)",
         "Australian signal 1/3 (+3)",
-        "recent (12d ago, +4)"
+        "recent (13d ago, +4)"
       ]
     },
     {
@@ -9455,7 +9591,7 @@
         "Funding round (+14)",
         "~A$111.2m deal (+10)",
         "Australian signal 1/3 (+3)",
-        "recent (16d ago, +4)"
+        "recent (17d ago, +4)"
       ]
     },
     {
@@ -9488,7 +9624,7 @@
         "Funding round (+14)",
         "~A$100m deal (+10)",
         "Australian signal 1/3 (+3)",
-        "recent (17d ago, +4)"
+        "recent (18d ago, +4)"
       ]
     },
     {
@@ -9554,48 +9690,69 @@
         "Funding round (+14)",
         "~A$240m deal (+10)",
         "Australian signal 1/3 (+3)",
-        "recent (21d ago, +4)"
+        "recent (22d ago, +4)"
       ]
     },
     {
-      "id": "co:expat",
-      "company": "Expat",
+      "id": "hl:gedeon richter lobs 6 40 a share takeover bid for",
+      "company": null,
       "counterparty": null,
-      "type": "funding",
+      "type": "takeover",
       "tags": [
-        "funding"
+        "takeover"
       ],
-      "amountAudM": 92,
-      "amountText": "$92 million",
+      "amountAudM": null,
+      "amountText": null,
       "founderSignal": false,
       "secondarySignal": false,
       "auConfidence": 1,
-      "text": "Expat’s remote surgery medtech scores $92 million Series B for stroke care Expat’s remote surgery medtech scores $92 million Series B for stroke care Startup Daily Expat’s remote surgery medtech scores $92 million Series B for stroke care Remedy Robotics just banked $92m to make remote stroke surgery real.",
+      "text": "Gedeon Richter lobs $6.40 a share takeover bid for Mayne Pharma Gedeon Richter lobs $6.40 a share takeover bid for Mayne Pharma Capital Brief",
       "firstSeen": "2026-11-17T02:34:03.253Z",
       "articles": [
         {
-          "title": "Expat’s remote surgery medtech scores $92 million Series B for stroke care",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY2hwamtRVlowUVJQck1yXzV5b21KeFJjWmFxT1FxUlBscWs4TmRGa3NtX1NsWnotbmlSOC1tYU5RalowUHRJR2g4UjZPX2NITGVDaXZoQUEyTlctM2duNTZlSWRlRDZxTWFPMFBXZFpvMUZYMGp4MkpIdmlSVmw4VkFmdldpTEJuVXdZREtrX3Q1OHUwMXJlbTFwcFpEaUhZTWdSS0MtXzZqWlN1Z21odXc0S3dUMTQ?oc=5",
-          "source": "Startup Daily",
-          "pubDate": "Mon, 16 Nov 2026 23:33:41 GMT",
-          "via": "funding-late"
-        },
-        {
-          "title": "Expat’s remote surgery medtech scores $92 million Series B for stroke care",
-          "link": "https://www.startupdaily.net/topic/funding/expats-remote-surgery-medtech-scores-92-million-series-b-for-stroke-care/",
-          "source": "Startup Daily",
-          "pubDate": "Mon, 16 Nov 2026 23:33:41 +0000",
-          "via": "startupdaily"
+          "title": "Gedeon Richter lobs $6.40 a share takeover bid for Mayne Pharma",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNenpsYzMwWnEyWnV3NnFBOHAzbkF2bXBMT19KeFJ4dnlTS1ZvLVV0OFJwTE00ZkpnUFQ1NmkzRWlma1EwdnZmazg2Y0N6bWZJR1d5VER2SDRnUmFxXzJrUHV2d3o4X1ZZYVRGTWZyVXdETDk5SWIwa0NzdXpXN0QyeTF3aEVzLV9ESGhwbnZHdVJUcUVkNURLOHBELTB2eUk4S1JTN3VoenRBVjJnZ19acGFNSmNJMGNCNmw5bVFmVm9JV1BOc2ZaOHQteFN2ZVNUc0hr?oc=5",
+          "source": "Capital Brief",
+          "pubDate": "Mon, 16 Nov 2026 23:01:00 GMT",
+          "via": "site-capitalbrief"
         }
       ],
-      "latestPubDate": "2026-11-16T23:33:41.000Z",
+      "latestPubDate": "2026-11-16T23:01:00.000Z",
       "score": 31,
       "reasons": [
-        "Funding round (+14)",
-        "~A$92m deal (+8)",
-        "Australian signal 1/3 (+3)",
-        "recent (29d ago, +4)",
-        "2 articles (+2)"
+        "Takeover / scheme (+28)",
+        "Australian signal 1/3 (+3)"
+      ]
+    },
+    {
+      "id": "hl:ingenia communities shares gain as takeover bid matched",
+      "company": null,
+      "counterparty": null,
+      "type": "takeover",
+      "tags": [
+        "takeover"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "Ingenia Communities Shares Gain As Takeover Bid Matched Ingenia Communities Shares Gain As Takeover Bid Matched TheBull.com.au",
+      "firstSeen": "2026-11-17T02:34:03.253Z",
+      "articles": [
+        {
+          "title": "Ingenia Communities Shares Gain As Takeover Bid Matched",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSWZUSlBYcHFUR1JjMjhEdUxXSEhYU2V0dVpjRlUwQUpnaVFTQjlEWVJKRkp5aldZRjFzMld0ZHJZYU5RRjd5cGVsNHFMLVRCRlZLTkFXSWhENkN4VF9IZXc2eTUxX0NhZk9yUmZJalo5ZHZBTFNXMDI2dW1QS0RpRnBEZ2RWNGo0bFlrcQ?oc=5",
+          "source": "TheBull.com.au",
+          "pubDate": "Mon, 16 Nov 2026 18:53:27 GMT",
+          "via": "takeover"
+        }
+      ],
+      "latestPubDate": "2026-11-16T18:53:27.000Z",
+      "score": 31,
+      "reasons": [
+        "Takeover / scheme (+28)",
+        "Australian signal 1/3 (+3)"
       ]
     },
     {
@@ -11026,7 +11183,7 @@
         "Funding round (+14)",
         "~A$14.3m deal (+5)",
         "Australian signal 1/3 (+3)",
-        "recent (4d ago, +8)"
+        "recent (5d ago, +8)"
       ]
     },
     {
@@ -11066,7 +11223,7 @@
         "Funding round (+14)",
         "~A$5m deal (+3)",
         "Australian signal 2/3 (+7)",
-        "recent (23d ago, +4)",
+        "recent (24d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -11107,7 +11264,7 @@
         "Funding round (+14)",
         "~A$7m deal (+3)",
         "Australian signal 2/3 (+7)",
-        "recent (28d ago, +4)",
+        "recent (29d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -11141,40 +11298,7 @@
         "Funding round (+14)",
         "~A$62m deal (+8)",
         "Australian signal 1/3 (+3)",
-        "recent (14d ago, +4)"
-      ]
-    },
-    {
-      "id": "co:remedy robotics",
-      "company": "Remedy Robotics",
-      "counterparty": null,
-      "type": "funding",
-      "tags": [
-        "funding"
-      ],
-      "amountAudM": 62,
-      "amountText": "$62 million",
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 1,
-      "text": "Remedy Robotics raises $62 million in round led by DCVC Remedy Robotics raises $62 million in round led by DCVC Capital Brief",
-      "firstSeen": "2026-11-17T02:34:03.253Z",
-      "articles": [
-        {
-          "title": "Remedy Robotics raises $62 million in round led by DCVC",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMkp5T2IzQlJLRHhaLVdUZXV2N1hBOVRVcmtkV2dPYjE2UjE3ZHU0VEZwVHZvYUVLcjRxS0IwaXE3TFZYeWRhdmJNeXJnR1l2MndDMVI0OUREeWZQRERha084QWt6aXhCSTRSNHRjOHBNZEpOSXBUek80QWZXRV9OcjBYQkRMTTVCcWF2TFZUTnl6TkJhaUdabmE2MUN6WjZHSnJiMU5FYk5QUHc3MEpoNXJMakQ3d2xzNDRsUWwyaDlGMHd6R3NGSlR3?oc=5",
-          "source": "Capital Brief",
-          "pubDate": "Mon, 16 Nov 2026 22:58:00 GMT",
-          "via": "site-capitalbrief"
-        }
-      ],
-      "latestPubDate": "2026-11-16T22:58:00.000Z",
-      "score": 29,
-      "reasons": [
-        "Funding round (+14)",
-        "~A$62m deal (+8)",
-        "Australian signal 1/3 (+3)",
-        "recent (29d ago, +4)"
+        "recent (15d ago, +4)"
       ]
     },
     {
@@ -11207,7 +11331,7 @@
         "Funding round (+14)",
         "~A$9.3m deal (+3)",
         "Australian signal 1/3 (+3)",
-        "recent (0d ago, +8)"
+        "recent (1d ago, +8)"
       ]
     },
     {
@@ -11239,7 +11363,7 @@
       "reasons": [
         "Funding round (+14)",
         "Australian signal 3/3 (+10)",
-        "recent (16d ago, +4)"
+        "recent (17d ago, +4)"
       ]
     },
     {
@@ -11272,7 +11396,7 @@
         "Funding round (+14)",
         "~A$9.5m deal (+3)",
         "Australian signal 2/3 (+7)",
-        "recent (22d ago, +4)"
+        "recent (23d ago, +4)"
       ]
     },
     {
@@ -11345,7 +11469,7 @@
         "Funding round (+14)",
         "~A$16.7m deal (+5)",
         "Australian signal 1/3 (+3)",
-        "recent (26d ago, +4)",
+        "recent (27d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -11430,46 +11554,6 @@
       ]
     },
     {
-      "id": "hl:former iselect execs raise 2 9 million for ai health",
-      "company": null,
-      "counterparty": null,
-      "type": "funding",
-      "tags": [
-        "funding"
-      ],
-      "amountAudM": 2.9,
-      "amountText": "$2.9 million",
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 1,
-      "text": "Former iSelect execs raise $2.9 million for AI health insurance broker Former iSelect execs raise $2.9 million for AI health insurance broker Startup Daily Former iSelect execs raise $2.9 million for AI health insurance broker Konkrd grabs $2.9m to let AI gut-check health cover, switch policies and stalk buried exclusions—see if your insurer is fleecing you.",
-      "firstSeen": "2026-12-10T08:28:34.042Z",
-      "articles": [
-        {
-          "title": "Former iSelect execs raise $2.9 million for AI health insurance broker",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbjVLc2RlYjZEV0ZkNXZCQ19JaUNMZS1iMDNHRG41ai1ETG5QNDVuVmxrRGVDNEg2MWhnT3RSNVExNzl0TExvczljLXRQZW9rWG51aUwtLXRJYkpRRVdBeEo0TnktZ3pfc1BQbnNfMVZ4YjROSFhiZUJPdWx2MzdZSVlGTHk3OGY2SmtKMzQ5Z2dDeEFLQTFqal9PTzIyUTdseGJMUS1mQ21uOW5mWTJrWFdjRQ?oc=5",
-          "source": "Startup Daily",
-          "pubDate": "Wed, 09 Dec 2026 23:06:39 GMT",
-          "via": "site-startupdaily"
-        },
-        {
-          "title": "Former iSelect execs raise $2.9 million for AI health insurance broker",
-          "link": "https://www.startupdaily.net/topic/funding/former-iselect-execs-raise-2-9-million-for-ai-health-insurance-broker/",
-          "source": "Startup Daily",
-          "pubDate": "Wed, 09 Dec 2026 23:06:39 +0000",
-          "via": "startupdaily"
-        }
-      ],
-      "latestPubDate": "2026-12-09T23:06:39.000Z",
-      "score": 27,
-      "reasons": [
-        "Funding round (+14)",
-        "Australian signal 1/3 (+3)",
-        "recent (6d ago, +8)",
-        "2 articles (+2)"
-      ]
-    },
-    {
       "id": "hl:fresh from a 1 9m capital raise elita gets down",
       "company": null,
       "counterparty": null,
@@ -11505,7 +11589,7 @@
       "reasons": [
         "Funding round (+14)",
         "Australian signal 2/3 (+7)",
-        "recent (8d ago, +4)",
+        "recent (9d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -11539,7 +11623,7 @@
         "Funding round (+14)",
         "late-stage round (+6)",
         "Australian signal 1/3 (+3)",
-        "recent (26d ago, +4)"
+        "recent (27d ago, +4)"
       ]
     },
     {
@@ -11578,7 +11662,47 @@
       "reasons": [
         "Funding round (+14)",
         "Australian signal 2/3 (+7)",
-        "recent (26d ago, +4)",
+        "recent (27d ago, +4)",
+        "2 articles (+2)"
+      ]
+    },
+    {
+      "id": "co:expat",
+      "company": "Expat",
+      "counterparty": null,
+      "type": "funding",
+      "tags": [
+        "funding"
+      ],
+      "amountAudM": 92,
+      "amountText": "$92 million",
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "Expat’s remote surgery medtech scores $92 million Series B for stroke care Expat’s remote surgery medtech scores $92 million Series B for stroke care Startup Daily Expat’s remote surgery medtech scores $92 million Series B for stroke care Remedy Robotics just banked $92m to make remote stroke surgery real.",
+      "firstSeen": "2026-11-17T02:34:03.253Z",
+      "articles": [
+        {
+          "title": "Expat’s remote surgery medtech scores $92 million Series B for stroke care",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY2hwamtRVlowUVJQck1yXzV5b21KeFJjWmFxT1FxUlBscWs4TmRGa3NtX1NsWnotbmlSOC1tYU5RalowUHRJR2g4UjZPX2NITGVDaXZoQUEyTlctM2duNTZlSWRlRDZxTWFPMFBXZFpvMUZYMGp4MkpIdmlSVmw4VkFmdldpTEJuVXdZREtrX3Q1OHUwMXJlbTFwcFpEaUhZTWdSS0MtXzZqWlN1Z21odXc0S3dUMTQ?oc=5",
+          "source": "Startup Daily",
+          "pubDate": "Mon, 16 Nov 2026 23:33:41 GMT",
+          "via": "funding-late"
+        },
+        {
+          "title": "Expat’s remote surgery medtech scores $92 million Series B for stroke care",
+          "link": "https://www.startupdaily.net/topic/funding/expats-remote-surgery-medtech-scores-92-million-series-b-for-stroke-care/",
+          "source": "Startup Daily",
+          "pubDate": "Mon, 16 Nov 2026 23:33:41 +0000",
+          "via": "startupdaily"
+        }
+      ],
+      "latestPubDate": "2026-11-16T23:33:41.000Z",
+      "score": 27,
+      "reasons": [
+        "Funding round (+14)",
+        "~A$92m deal (+8)",
+        "Australian signal 1/3 (+3)",
         "2 articles (+2)"
       ]
     },
@@ -11708,7 +11832,7 @@
         "Funding round (+14)",
         "~A$20m deal (+5)",
         "Australian signal 1/3 (+3)",
-        "recent (9d ago, +4)"
+        "recent (10d ago, +4)"
       ]
     },
     {
@@ -11748,7 +11872,7 @@
         "Funding round (+14)",
         "~A$7.6m deal (+3)",
         "Australian signal 1/3 (+3)",
-        "recent (9d ago, +4)",
+        "recent (10d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -11782,7 +11906,7 @@
         "Funding round (+14)",
         "~A$15m deal (+5)",
         "Australian signal 1/3 (+3)",
-        "recent (14d ago, +4)"
+        "recent (15d ago, +4)"
       ]
     },
     {
@@ -11815,7 +11939,7 @@
         "Funding round (+14)",
         "~A$20m deal (+5)",
         "Australian signal 1/3 (+3)",
-        "recent (14d ago, +4)"
+        "recent (15d ago, +4)"
       ]
     },
     {
@@ -11855,7 +11979,7 @@
         "Funding round (+14)",
         "~A$5.5m deal (+3)",
         "Australian signal 1/3 (+3)",
-        "recent (21d ago, +4)",
+        "recent (22d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -11889,7 +12013,7 @@
         "Funding round (+14)",
         "~A$11m deal (+5)",
         "Australian signal 1/3 (+3)",
-        "recent (28d ago, +4)"
+        "recent (29d ago, +4)"
       ]
     },
     {
@@ -12001,7 +12125,7 @@
       "reasons": [
         "Funding round (+14)",
         "Australian signal 1/3 (+3)",
-        "recent (0d ago, +8)"
+        "recent (1d ago, +8)"
       ]
     },
     {
@@ -12033,7 +12157,7 @@
       "reasons": [
         "Funding round (+14)",
         "Australian signal 1/3 (+3)",
-        "recent (2d ago, +8)"
+        "recent (3d ago, +8)"
       ]
     },
     {
@@ -12065,7 +12189,7 @@
       "reasons": [
         "Funding round (+14)",
         "Australian signal 1/3 (+3)",
-        "recent (5d ago, +8)"
+        "recent (6d ago, +8)"
       ]
     },
     {
@@ -12097,7 +12221,7 @@
       "reasons": [
         "Funding round (+14)",
         "Australian signal 2/3 (+7)",
-        "recent (7d ago, +4)"
+        "recent (8d ago, +4)"
       ]
     },
     {
@@ -12143,7 +12267,7 @@
       "reasons": [
         "Funding round (+14)",
         "Australian signal 1/3 (+3)",
-        "recent (8d ago, +4)",
+        "recent (9d ago, +4)",
         "3 articles (+4)"
       ]
     },
@@ -12190,8 +12314,40 @@
       "reasons": [
         "Funding round (+14)",
         "Australian signal 1/3 (+3)",
-        "recent (21d ago, +4)",
+        "recent (22d ago, +4)",
         "3 articles (+4)"
+      ]
+    },
+    {
+      "id": "co:remedy robotics",
+      "company": "Remedy Robotics",
+      "counterparty": null,
+      "type": "funding",
+      "tags": [
+        "funding"
+      ],
+      "amountAudM": 62,
+      "amountText": "$62 million",
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "Remedy Robotics raises $62 million in round led by DCVC Remedy Robotics raises $62 million in round led by DCVC Capital Brief",
+      "firstSeen": "2026-11-17T02:34:03.253Z",
+      "articles": [
+        {
+          "title": "Remedy Robotics raises $62 million in round led by DCVC",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMkp5T2IzQlJLRHhaLVdUZXV2N1hBOVRVcmtkV2dPYjE2UjE3ZHU0VEZwVHZvYUVLcjRxS0IwaXE3TFZYeWRhdmJNeXJnR1l2MndDMVI0OUREeWZQRERha084QWt6aXhCSTRSNHRjOHBNZEpOSXBUek80QWZXRV9OcjBYQkRMTTVCcWF2TFZUTnl6TkJhaUdabmE2MUN6WjZHSnJiMU5FYk5QUHc3MEpoNXJMakQ3d2xzNDRsUWwyaDlGMHd6R3NGSlR3?oc=5",
+          "source": "Capital Brief",
+          "pubDate": "Mon, 16 Nov 2026 22:58:00 GMT",
+          "via": "site-capitalbrief"
+        }
+      ],
+      "latestPubDate": "2026-11-16T22:58:00.000Z",
+      "score": 25,
+      "reasons": [
+        "Funding round (+14)",
+        "~A$62m deal (+8)",
+        "Australian signal 1/3 (+3)"
       ]
     },
     {
