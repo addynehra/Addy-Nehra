@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T22:57:21.085Z",
+  "generatedAt": "2026-12-18T22:58:20.932Z",
   "lookbackDays": 30,
   "enrichment": "off (no ANTHROPIC_API_KEY secret set)",
   "sources": [
     {
       "id": "founder-exit",
       "ok": true,
-      "count": 80
+      "count": 79
     },
     {
       "id": "trade-sale",
@@ -16,7 +16,7 @@
     {
       "id": "private-equity",
       "ok": true,
-      "count": 54
+      "count": 55
     },
     {
       "id": "pe-firms",
@@ -31,27 +31,27 @@
     {
       "id": "funding-any",
       "ok": true,
-      "count": 70
+      "count": 71
     },
     {
       "id": "ipo",
       "ok": true,
-      "count": 58
+      "count": 57
     },
     {
       "id": "takeover",
       "ok": true,
-      "count": 65
+      "count": 67
     },
     {
       "id": "selldown",
       "ok": true,
-      "count": 6
+      "count": 5
     },
     {
       "id": "site-startupdaily",
       "ok": true,
-      "count": 41
+      "count": 54
     },
     {
       "id": "site-smartcompany",
@@ -61,7 +61,7 @@
     {
       "id": "site-businessnews",
       "ok": true,
-      "count": 21
+      "count": 15
     },
     {
       "id": "site-capitalbrief",
@@ -135,13 +135,13 @@
         }
       ],
       "latestPubDate": "2026-12-11T07:47:53.000Z",
-      "score": 98,
+      "score": 94,
       "reasons": [
         "Acquisition / trade sale (+40)",
         "~A$17140.5m deal (+25)",
         "founder/family-owned mention (+12)",
         "Australian signal 2/3 (+7)",
-        "recent (7d ago, +8)",
+        "recent (8d ago, +4)",
         "4 articles (+6)"
       ]
     },
@@ -175,7 +175,7 @@
         "Acquisition / trade sale (+40)",
         "~A$900m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (3d ago, +8)"
+        "recent (4d ago, +8)"
       ]
     },
     {
@@ -208,7 +208,7 @@
         "Acquisition / trade sale (+40)",
         "~A$2300m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (3d ago, +8)"
+        "recent (4d ago, +8)"
       ]
     },
     {
@@ -248,7 +248,7 @@
         "Acquisition / trade sale (+40)",
         "~A$165m deal (+20)",
         "Australian signal 3/3 (+10)",
-        "recent (10d ago, +4)",
+        "recent (11d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -282,7 +282,7 @@
         "Acquisition / trade sale (+40)",
         "~A$190m deal (+20)",
         "Australian signal 3/3 (+10)",
-        "recent (8d ago, +4)"
+        "recent (9d ago, +4)"
       ]
     },
     {
@@ -315,7 +315,7 @@
         "Acquisition / trade sale (+40)",
         "~A$1300m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (18d ago, +4)"
+        "recent (19d ago, +4)"
       ]
     },
     {
@@ -348,7 +348,7 @@
         "Acquisition / trade sale (+40)",
         "~A$800m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (26d ago, +4)"
+        "recent (27d ago, +4)"
       ]
     },
     {
@@ -381,7 +381,7 @@
         "Acquisition / trade sale (+40)",
         "~A$800m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (26d ago, +4)"
+        "recent (27d ago, +4)"
       ]
     },
     {
@@ -479,7 +479,7 @@
         "Acquisition / trade sale (+40)",
         "~A$450m deal (+20)",
         "Australian signal 2/3 (+7)",
-        "recent (23d ago, +4)"
+        "recent (24d ago, +4)"
       ]
     },
     {
@@ -512,7 +512,7 @@
         "Private equity deal (+34)",
         "~A$52600m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (1d ago, +8)"
+        "recent (2d ago, +8)"
       ]
     },
     {
@@ -545,7 +545,7 @@
         "Private equity deal (+34)",
         "~A$1200m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (4d ago, +8)"
+        "recent (5d ago, +8)"
       ]
     },
     {
@@ -593,7 +593,7 @@
         "Acquisition / trade sale (+40)",
         "~A$62m deal (+15)",
         "Australian signal 2/3 (+7)",
-        "recent (8d ago, +4)",
+        "recent (9d ago, +4)",
         "3 articles (+4)"
       ]
     },
@@ -627,7 +627,7 @@
         "Founder sell-down (+38)",
         "~A$800m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (23d ago, +4)"
+        "recent (24d ago, +4)"
       ]
     },
     {
@@ -765,7 +765,7 @@
         "IPO / listing (+28)",
         "~A$38000m deal (+25)",
         "Australian signal 3/3 (+10)",
-        "recent (9d ago, +4)"
+        "recent (10d ago, +4)"
       ]
     },
     {
@@ -798,7 +798,7 @@
         "Acquisition / trade sale (+40)",
         "~A$450m deal (+20)",
         "Australian signal 1/3 (+3)",
-        "recent (23d ago, +4)"
+        "recent (24d ago, +4)"
       ]
     },
     {
@@ -831,7 +831,7 @@
         "Acquisition / trade sale (+40)",
         "~A$450m deal (+20)",
         "Australian signal 1/3 (+3)",
-        "recent (23d ago, +4)"
+        "recent (24d ago, +4)"
       ]
     },
     {
@@ -864,7 +864,7 @@
         "Acquisition / trade sale (+40)",
         "~A$450m deal (+20)",
         "Australian signal 1/3 (+3)",
-        "recent (23d ago, +4)"
+        "recent (24d ago, +4)"
       ]
     },
     {
@@ -897,7 +897,7 @@
         "Acquisition / trade sale (+40)",
         "~A$450m deal (+20)",
         "Australian signal 1/3 (+3)",
-        "recent (23d ago, +4)"
+        "recent (24d ago, +4)"
       ]
     },
     {
@@ -1122,7 +1122,7 @@
         "Founder sell-down (+38)",
         "~A$117m deal (+20)",
         "Australian signal 1/3 (+3)",
-        "recent (17d ago, +4)"
+        "recent (18d ago, +4)"
       ]
     },
     {
@@ -1155,7 +1155,7 @@
         "Private equity deal (+34)",
         "~A$123m deal (+20)",
         "Australian signal 2/3 (+7)",
-        "recent (25d ago, +4)"
+        "recent (26d ago, +4)"
       ]
     },
     {
@@ -1242,7 +1242,7 @@
         "Takeover / scheme (+28)",
         "~A$1400m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (4d ago, +8)"
+        "recent (5d ago, +8)"
       ]
     },
     {
@@ -1275,7 +1275,7 @@
         "Acquisition / trade sale (+40)",
         "~A$20m deal (+10)",
         "Australian signal 3/3 (+10)",
-        "recent (15d ago, +4)"
+        "recent (16d ago, +4)"
       ]
     },
     {
@@ -1308,7 +1308,7 @@
         "Takeover / scheme (+28)",
         "~A$945m deal (+25)",
         "Australian signal 2/3 (+7)",
-        "recent (15d ago, +4)"
+        "recent (16d ago, +4)"
       ]
     },
     {
@@ -1380,7 +1380,7 @@
         "Takeover / scheme (+28)",
         "~A$3600m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (10d ago, +4)",
+        "recent (11d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -1551,7 +1551,7 @@
         "Acquisition / trade sale (+40)",
         "founder/family-owned mention (+12)",
         "Australian signal 1/3 (+3)",
-        "recent (29d ago, +4)",
+        "recent (30d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -1585,7 +1585,7 @@
         "Takeover / scheme (+28)",
         "~A$39300m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (9d ago, +4)"
+        "recent (10d ago, +4)"
       ]
     },
     {
@@ -1618,7 +1618,7 @@
         "Takeover / scheme (+28)",
         "~A$39300m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (10d ago, +4)"
+        "recent (11d ago, +4)"
       ]
     },
     {
@@ -1651,7 +1651,7 @@
         "Takeover / scheme (+28)",
         "~A$39330m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (10d ago, +4)"
+        "recent (11d ago, +4)"
       ]
     },
     {
@@ -1684,7 +1684,7 @@
         "Takeover / scheme (+28)",
         "~A$38500m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (15d ago, +4)"
+        "recent (16d ago, +4)"
       ]
     },
     {
@@ -1717,7 +1717,7 @@
         "Takeover / scheme (+28)",
         "~A$3600m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (15d ago, +4)"
+        "recent (16d ago, +4)"
       ]
     },
     {
@@ -1750,40 +1750,7 @@
         "IPO / listing (+28)",
         "~A$1300m deal (+25)",
         "Australian signal 1/3 (+3)",
-        "recent (17d ago, +4)"
-      ]
-    },
-    {
-      "id": "hl:nuix shares surge as 945 million haveli takeover bid gains",
-      "company": null,
-      "counterparty": null,
-      "type": "takeover",
-      "tags": [
-        "takeover"
-      ],
-      "amountAudM": 945,
-      "amountText": "$945 million",
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 1,
-      "text": "Nuix shares surge as $945 million Haveli takeover bid gains board support Nuix shares surge as $945 million Haveli takeover bid gains board support Yahoo Finance Australia",
-      "firstSeen": "2026-11-23T11:29:33.522Z",
-      "articles": [
-        {
-          "title": "Nuix shares surge as $945 million Haveli takeover bid gains board support",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNFM1WHozWUJTN2RDTUZUYXFEam9LOTZfaXNOdlF1UG1VeU5CM29CZC1LVzh0TlVYV0Q2Z1QxQzNuWnhpTWNYTmlKUGI4bXRRSldfUEYxYmJBbWlnd2RybWloemYyM0ZQeGNrbU55bEdnREU0NE9Fc1EwaDlkNEhLT3JvX18?oc=5",
-          "source": "Yahoo Finance Australia",
-          "pubDate": "Wed, 18 Nov 2026 00:29:00 GMT",
-          "via": "takeover"
-        }
-      ],
-      "latestPubDate": "2026-11-18T00:29:00.000Z",
-      "score": 60,
-      "reasons": [
-        "Takeover / scheme (+28)",
-        "~A$945m deal (+25)",
-        "Australian signal 1/3 (+3)",
-        "recent (30d ago, +4)"
+        "recent (18d ago, +4)"
       ]
     },
     {
@@ -1881,39 +1848,7 @@
         "Founder sell-down (+38)",
         "~A$25m deal (+10)",
         "Australian signal 2/3 (+7)",
-        "recent (15d ago, +4)"
-      ]
-    },
-    {
-      "id": "co:xpanse",
-      "company": "Xpanse",
-      "counterparty": "R1i Technology",
-      "type": "exit",
-      "tags": [
-        "exit"
-      ],
-      "amountAudM": null,
-      "amountText": null,
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 3,
-      "text": "Perth-based R1i Technology acquires Xpanse to drive growth Perth-based R1i Technology acquires Xpanse to drive growth CRN Australia",
-      "firstSeen": "2026-12-11T09:49:46.720Z",
-      "articles": [
-        {
-          "title": "Perth-based R1i Technology acquires Xpanse to drive growth",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWkJ2T3BnYkxjX3ZENldvTWN5YzZ2ZlkxTWNIZW9uSDV3aE02aVFWVW4taFhVS3daWnVnWWQtc3lIODgtRmRTQlVwZXZEbUsxbi1fSDFTVGF2SUNGWjlyYi1NV19COFpDV1lPeWU1U3Z2X0hwVFRMX0xnenJkTjY1bFN6VlM4MDdaU1dqcmJTLTlVTW00SXR4eTRGQlVVcFhoMVE?oc=5",
-          "source": "CRN Australia",
-          "pubDate": "Fri, 11 Dec 2026 01:55:35 GMT",
-          "via": "trade-sale"
-        }
-      ],
-      "latestPubDate": "2026-12-11T01:55:35.000Z",
-      "score": 58,
-      "reasons": [
-        "Acquisition / trade sale (+40)",
-        "Australian signal 3/3 (+10)",
-        "recent (7d ago, +8)"
+        "recent (16d ago, +4)"
       ]
     },
     {
@@ -2018,7 +1953,7 @@
         "Founder sell-down (+38)",
         "founder/family-owned mention (+12)",
         "Australian signal 1/3 (+3)",
-        "recent (9d ago, +4)"
+        "recent (10d ago, +4)"
       ]
     },
     {
@@ -2051,7 +1986,7 @@
         "IPO / listing (+28)",
         "~A$99m deal (+15)",
         "Australian signal 3/3 (+10)",
-        "recent (12d ago, +4)"
+        "recent (13d ago, +4)"
       ]
     },
     {
@@ -2084,56 +2019,39 @@
         "Acquisition / trade sale (+40)",
         "~A$16m deal (+10)",
         "Australian signal 1/3 (+3)",
-        "recent (25d ago, +4)"
+        "recent (26d ago, +4)"
       ]
     },
     {
-      "id": "co:four aussie",
-      "company": "Four Aussie",
+      "id": "hl:nuix shares surge as 945 million haveli takeover bid gains",
+      "company": null,
       "counterparty": null,
-      "type": "funding",
+      "type": "takeover",
       "tags": [
-        "funding"
+        "takeover"
       ],
-      "amountAudM": 31,
-      "amountText": "$31 million",
-      "founderSignal": true,
+      "amountAudM": 945,
+      "amountText": "$945 million",
+      "founderSignal": false,
       "secondarySignal": false,
-      "auConfidence": 3,
-      "text": "Four Aussie startups that raised $31 million this week Four Aussie startups that raised $31 million this week SmartCompany Four Aussie startups that raised $14.3 million this week Australian startups have banked more than $14 million in fresh funding this week, with investors backing AI, insurtech, biotech and a functional drinks brand co-founded by a former AFL star. The post Four Aussie startups that raised $14.3 million this week appeared first on SmartCompany . Four Aussie startups that raised $14.3 million this week Four Aussie startups that raised $14.3 million this week SmartCompany",
-      "firstSeen": "2026-11-14T23:14:05.714Z",
+      "auConfidence": 1,
+      "text": "Nuix shares surge as $945 million Haveli takeover bid gains board support Nuix shares surge as $945 million Haveli takeover bid gains board support Yahoo Finance Australia",
+      "firstSeen": "2026-11-23T11:29:33.522Z",
       "articles": [
         {
-          "title": "Four Aussie startups that raised $14.3 million this week",
-          "link": "https://www.smartcompany.com.au/startupsmart/four-aussie-startups-raised-14-3-million-this-week/",
-          "source": "SmartCompany",
-          "pubDate": "Fri, 11 Dec 2026 01:12:10 +0000",
-          "via": "smartcompany"
-        },
-        {
-          "title": "Four Aussie startups that raised $14.3 million this week",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSkR5bW5sRU9FOUNUYkQ1YWsyWUxNZ25tWlhGRXpQUGRYc1dJVGdPV0MyUWM3VFY4SllMelV1eVM4bnFZZkJMTGlnSVFsY21fckdaVWdXUk8tNGFfUzNCc0ZpaFFsNG1aRDR5ZEZ5X2g1YjNsaExPUmVDZXBYVkN6akdTakVjVEZieDZqd0Q0d1B1aHRkQXdEQjVkNU8?oc=5",
-          "source": "SmartCompany",
-          "pubDate": "Fri, 11 Dec 2026 01:12:10 GMT",
-          "via": "site-smartcompany"
-        },
-        {
-          "title": "Four Aussie startups that raised $31 million this week",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcUEyTFFLUUN6ejFCeUR5REFHR1cxNENJQjFhQndoMktac09OQW4wdVlCNmFUZFNQWXpUU0p6Zy1mWi1jNXhjS1l6a2NrbU1ZN2ZrR1czdG1CRG51cWxhdXMyb2VuaXA1TWw0SG1WNWxEdl9MNTBuek1yVXdiaTNzcWZQTWhaSFNLejZRblY1QUswMzhxaVY5TThWYVdlMi1R?oc=5",
-          "source": "SmartCompany",
-          "pubDate": "Fri, 30 Oct 2026 07:00:00 GMT",
-          "via": "funding-any"
+          "title": "Nuix shares surge as $945 million Haveli takeover bid gains board support",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNFM1WHozWUJTN2RDTUZUYXFEam9LOTZfaXNOdlF1UG1VeU5CM29CZC1LVzh0TlVYV0Q2Z1QxQzNuWnhpTWNYTmlKUGI4bXRRSldfUEYxYmJBbWlnd2RybWloemYyM0ZQeGNrbU55bEdnREU0NE9Fc1EwaDlkNEhLT3JvX18?oc=5",
+          "source": "Yahoo Finance Australia",
+          "pubDate": "Wed, 18 Nov 2026 00:29:00 GMT",
+          "via": "takeover"
         }
       ],
-      "latestPubDate": "2026-12-11T01:12:10.000Z",
+      "latestPubDate": "2026-11-18T00:29:00.000Z",
       "score": 56,
       "reasons": [
-        "Funding round (+14)",
-        "~A$31m deal (+8)",
-        "founder/family-owned mention (+12)",
-        "Australian signal 3/3 (+10)",
-        "recent (7d ago, +8)",
-        "3 articles (+4)"
+        "Takeover / scheme (+28)",
+        "~A$945m deal (+25)",
+        "Australian signal 1/3 (+3)"
       ]
     },
     {
@@ -2326,7 +2244,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 2/3 (+7)",
-        "recent (1d ago, +8)"
+        "recent (2d ago, +8)"
       ]
     },
     {
@@ -2359,7 +2277,7 @@
         "Takeover / scheme (+28)",
         "~A$243m deal (+20)",
         "Australian signal 1/3 (+3)",
-        "recent (14d ago, +4)"
+        "recent (15d ago, +4)"
       ]
     },
     {
@@ -2392,7 +2310,7 @@
         "Founder sell-down (+38)",
         "~A$20m deal (+10)",
         "Australian signal 1/3 (+3)",
-        "recent (24d ago, +4)"
+        "recent (25d ago, +4)"
       ]
     },
     {
@@ -2426,7 +2344,7 @@
         "IPO / listing (+28)",
         "~A$110m deal (+20)",
         "Australian signal 1/3 (+3)",
-        "recent (29d ago, +4)"
+        "recent (30d ago, +4)"
       ]
     },
     {
@@ -2510,6 +2428,38 @@
       ]
     },
     {
+      "id": "co:xpanse",
+      "company": "Xpanse",
+      "counterparty": "R1i Technology",
+      "type": "exit",
+      "tags": [
+        "exit"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 3,
+      "text": "Perth-based R1i Technology acquires Xpanse to drive growth Perth-based R1i Technology acquires Xpanse to drive growth CRN Australia",
+      "firstSeen": "2026-12-11T09:49:46.720Z",
+      "articles": [
+        {
+          "title": "Perth-based R1i Technology acquires Xpanse to drive growth",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWkJ2T3BnYkxjX3ZENldvTWN5YzZ2ZlkxTWNIZW9uSDV3aE02aVFWVW4taFhVS3daWnVnWWQtc3lIODgtRmRTQlVwZXZEbUsxbi1fSDFTVGF2SUNGWjlyYi1NV19COFpDV1lPeWU1U3Z2X0hwVFRMX0xnenJkTjY1bFN6VlM4MDdaU1dqcmJTLTlVTW00SXR4eTRGQlVVcFhoMVE?oc=5",
+          "source": "CRN Australia",
+          "pubDate": "Fri, 11 Dec 2026 01:55:35 GMT",
+          "via": "trade-sale"
+        }
+      ],
+      "latestPubDate": "2026-12-11T01:55:35.000Z",
+      "score": 54,
+      "reasons": [
+        "Acquisition / trade sale (+40)",
+        "Australian signal 3/3 (+10)",
+        "recent (8d ago, +4)"
+      ]
+    },
+    {
       "id": "co:simcraft products",
       "company": "Simcraft Products",
       "counterparty": "Britex",
@@ -2538,7 +2488,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 3/3 (+10)",
-        "recent (17d ago, +4)"
+        "recent (18d ago, +4)"
       ]
     },
     {
@@ -2606,7 +2556,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (8d ago, +4)",
+        "recent (9d ago, +4)",
         "6 articles (+6)"
       ]
     },
@@ -2640,7 +2590,7 @@
         "Private equity deal (+34)",
         "founder/family-owned mention (+12)",
         "Australian signal 1/3 (+3)",
-        "recent (15d ago, +4)"
+        "recent (16d ago, +4)"
       ]
     },
     {
@@ -2680,8 +2630,57 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 2/3 (+7)",
-        "recent (22d ago, +4)",
+        "recent (23d ago, +4)",
         "2 articles (+2)"
+      ]
+    },
+    {
+      "id": "co:four aussie",
+      "company": "Four Aussie",
+      "counterparty": null,
+      "type": "funding",
+      "tags": [
+        "funding"
+      ],
+      "amountAudM": 31,
+      "amountText": "$31 million",
+      "founderSignal": true,
+      "secondarySignal": false,
+      "auConfidence": 3,
+      "text": "Four Aussie startups that raised $31 million this week Four Aussie startups that raised $31 million this week SmartCompany Four Aussie startups that raised $14.3 million this week Australian startups have banked more than $14 million in fresh funding this week, with investors backing AI, insurtech, biotech and a functional drinks brand co-founded by a former AFL star. The post Four Aussie startups that raised $14.3 million this week appeared first on SmartCompany . Four Aussie startups that raised $14.3 million this week Four Aussie startups that raised $14.3 million this week SmartCompany",
+      "firstSeen": "2026-11-14T23:14:05.714Z",
+      "articles": [
+        {
+          "title": "Four Aussie startups that raised $14.3 million this week",
+          "link": "https://www.smartcompany.com.au/startupsmart/four-aussie-startups-raised-14-3-million-this-week/",
+          "source": "SmartCompany",
+          "pubDate": "Fri, 11 Dec 2026 01:12:10 +0000",
+          "via": "smartcompany"
+        },
+        {
+          "title": "Four Aussie startups that raised $14.3 million this week",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSkR5bW5sRU9FOUNUYkQ1YWsyWUxNZ25tWlhGRXpQUGRYc1dJVGdPV0MyUWM3VFY4SllMelV1eVM4bnFZZkJMTGlnSVFsY21fckdaVWdXUk8tNGFfUzNCc0ZpaFFsNG1aRDR5ZEZ5X2g1YjNsaExPUmVDZXBYVkN6akdTakVjVEZieDZqd0Q0d1B1aHRkQXdEQjVkNU8?oc=5",
+          "source": "SmartCompany",
+          "pubDate": "Fri, 11 Dec 2026 01:12:10 GMT",
+          "via": "site-smartcompany"
+        },
+        {
+          "title": "Four Aussie startups that raised $31 million this week",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcUEyTFFLUUN6ejFCeUR5REFHR1cxNENJQjFhQndoMktac09OQW4wdVlCNmFUZFNQWXpUU0p6Zy1mWi1jNXhjS1l6a2NrbU1ZN2ZrR1czdG1CRG51cWxhdXMyb2VuaXA1TWw0SG1WNWxEdl9MNTBuek1yVXdiaTNzcWZQTWhaSFNLejZRblY1QUswMzhxaVY5TThWYVdlMi1R?oc=5",
+          "source": "SmartCompany",
+          "pubDate": "Fri, 30 Oct 2026 07:00:00 GMT",
+          "via": "funding-any"
+        }
+      ],
+      "latestPubDate": "2026-12-11T01:12:10.000Z",
+      "score": 52,
+      "reasons": [
+        "Funding round (+14)",
+        "~A$31m deal (+8)",
+        "founder/family-owned mention (+12)",
+        "Australian signal 3/3 (+10)",
+        "recent (8d ago, +4)",
+        "3 articles (+4)"
       ]
     },
     {
@@ -2753,7 +2752,39 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (1d ago, +8)"
+        "recent (2d ago, +8)"
+      ]
+    },
+    {
+      "id": "co:john wylies tanarra credit partners",
+      "company": "John Wylie’s Tanarra Credit Partners",
+      "counterparty": "Hong Kong-based",
+      "type": "exit",
+      "tags": [
+        "exit"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "John Wylie’s Tanarra Credit Partners sold to Hong Kong-based manager John Wylie’s Tanarra Credit Partners sold to Hong Kong-based manager AFR",
+      "firstSeen": "2026-12-18T22:58:20.932Z",
+      "articles": [
+        {
+          "title": "John Wylie’s Tanarra Credit Partners sold to Hong Kong-based manager",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaVJ5RzV2ZWU3R0FTNkpRdzhDWDRUOHhjM25hdnd1TFg3MmNEdmFnVmxuSFR2Q2NoQTQ2MVZrNXhHbVdtaHF5UktSZHFLcGM4TVNVaS1nTHpFOFhXUktXc2sydU1VY0pRY01uWU52UFRHVDdpNW9oOWRRZnRkdFdfTjRnSkJ6QmR5Vjluc2IyNXcyenRteVhMd24tOXJaaURucHFPRm55ZG81R0M3YXlxMDBSSHVWNWs?oc=5",
+          "source": "AFR",
+          "pubDate": "Thu, 17 Dec 2026 06:24:00 GMT",
+          "via": "trade-sale"
+        }
+      ],
+      "latestPubDate": "2026-12-17T06:24:00.000Z",
+      "score": 51,
+      "reasons": [
+        "Acquisition / trade sale (+40)",
+        "Australian signal 1/3 (+3)",
+        "recent (2d ago, +8)"
       ]
     },
     {
@@ -2785,7 +2816,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (3d ago, +8)"
+        "recent (4d ago, +8)"
       ]
     },
     {
@@ -2817,39 +2848,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (4d ago, +8)"
-      ]
-    },
-    {
-      "id": "co:8 333 shares through entitlement offer",
-      "company": "8,333 Shares Through Entitlement Offer",
-      "counterparty": null,
-      "type": "exit",
-      "tags": [
-        "exit"
-      ],
-      "amountAudM": null,
-      "amountText": null,
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 1,
-      "text": "Director Christopher Meyer of Solaris Australian Equity Income Plus Acquires 8,333 Shares Through Entitlement Offer Director Christopher Meyer of Solaris Australian Equity Income Plus Acquires 8,333 Shares Through Entitlement Offer Kalkine Media",
-      "firstSeen": "2026-12-12T10:14:23.679Z",
-      "articles": [
-        {
-          "title": "Director Christopher Meyer of Solaris Australian Equity Income Plus Acquires 8,333 Shares Through Entitlement Offer",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNTjJkRlVuaHgtZ1o3bUlSSUxwRXN2SHRTSXR3OVVCek42ZWRlZ2JWWHo0SlQ2ZjBfcHF3QUtIYUtTbmxxbEcyRk92ampDcFJ3LVU5WUc2dmh5enhJSFRqR2F6YjRXWmUwTUN4c29ZcFhoeHlLTlF2MnJrbGE1S190QU5rdmZxajJJSGlDeVhEUEtGcnZmTS02ZWNxbjVYSC0xQ2dzMUpCX2pnYUZwRlFNakF1UVg0OU9odi00eThDX0kxWXpZWldHNVBYcV9QUkVtQzhablpDbjZPbGxDbmVEbWVlWldJeHRESzMxbG9UWFQtNlE?oc=5",
-          "source": "Kalkine Media",
-          "pubDate": "Thu, 10 Dec 2026 23:56:33 GMT",
-          "via": "private-equity"
-        }
-      ],
-      "latestPubDate": "2026-12-10T23:56:33.000Z",
-      "score": 51,
-      "reasons": [
-        "Acquisition / trade sale (+40)",
-        "Australian signal 1/3 (+3)",
-        "recent (7d ago, +8)"
+        "recent (5d ago, +8)"
       ]
     },
     {
@@ -2882,7 +2881,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 2/3 (+7)",
-        "recent (11d ago, +4)"
+        "recent (12d ago, +4)"
       ]
     },
     {
@@ -2914,7 +2913,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 2/3 (+7)",
-        "recent (18d ago, +4)"
+        "recent (19d ago, +4)"
       ]
     },
     {
@@ -2978,7 +2977,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 2/3 (+7)",
-        "recent (1d ago, +8)"
+        "recent (2d ago, +8)"
       ]
     },
     {
@@ -3010,7 +3009,7 @@
       "reasons": [
         "Founder sell-down (+38)",
         "Australian signal 1/3 (+3)",
-        "recent (2d ago, +8)"
+        "recent (3d ago, +8)"
       ]
     },
     {
@@ -3049,7 +3048,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (11d ago, +4)",
+        "recent (12d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -3089,7 +3088,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (22d ago, +4)",
+        "recent (23d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -3129,7 +3128,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (26d ago, +4)",
+        "recent (27d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -3169,8 +3168,40 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (4d ago, +8)",
+        "recent (5d ago, +8)",
         "2 articles (+2)"
+      ]
+    },
+    {
+      "id": "co:8 333 shares through entitlement offer",
+      "company": "8,333 Shares Through Entitlement Offer",
+      "counterparty": null,
+      "type": "exit",
+      "tags": [
+        "exit"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "Director Christopher Meyer of Solaris Australian Equity Income Plus Acquires 8,333 Shares Through Entitlement Offer Director Christopher Meyer of Solaris Australian Equity Income Plus Acquires 8,333 Shares Through Entitlement Offer Kalkine Media",
+      "firstSeen": "2026-12-12T10:14:23.679Z",
+      "articles": [
+        {
+          "title": "Director Christopher Meyer of Solaris Australian Equity Income Plus Acquires 8,333 Shares Through Entitlement Offer",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNTjJkRlVuaHgtZ1o3bUlSSUxwRXN2SHRTSXR3OVVCek42ZWRlZ2JWWHo0SlQ2ZjBfcHF3QUtIYUtTbmxxbEcyRk92ampDcFJ3LVU5WUc2dmh5enhJSFRqR2F6YjRXWmUwTUN4c29ZcFhoeHlLTlF2MnJrbGE1S190QU5rdmZxajJJSGlDeVhEUEtGcnZmTS02ZWNxbjVYSC0xQ2dzMUpCX2pnYUZwRlFNakF1UVg0OU9odi00eThDX0kxWXpZWldHNVBYcV9QUkVtQzhablpDbjZPbGxDbmVEbWVlWldJeHRESzMxbG9UWFQtNlE?oc=5",
+          "source": "Kalkine Media",
+          "pubDate": "Thu, 10 Dec 2026 23:56:33 GMT",
+          "via": "private-equity"
+        }
+      ],
+      "latestPubDate": "2026-12-10T23:56:33.000Z",
+      "score": 47,
+      "reasons": [
+        "Acquisition / trade sale (+40)",
+        "Australian signal 1/3 (+3)",
+        "recent (8d ago, +4)"
       ]
     },
     {
@@ -3202,7 +3233,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (9d ago, +4)"
+        "recent (10d ago, +4)"
       ]
     },
     {
@@ -3234,7 +3265,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (9d ago, +4)"
+        "recent (10d ago, +4)"
       ]
     },
     {
@@ -3266,7 +3297,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (10d ago, +4)"
+        "recent (11d ago, +4)"
       ]
     },
     {
@@ -3298,7 +3329,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (13d ago, +4)"
+        "recent (14d ago, +4)"
       ]
     },
     {
@@ -3330,7 +3361,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (15d ago, +4)"
+        "recent (16d ago, +4)"
       ]
     },
     {
@@ -3362,7 +3393,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (16d ago, +4)"
+        "recent (17d ago, +4)"
       ]
     },
     {
@@ -3394,7 +3425,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (17d ago, +4)"
+        "recent (18d ago, +4)"
       ]
     },
     {
@@ -3427,7 +3458,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (17d ago, +4)"
+        "recent (18d ago, +4)"
       ]
     },
     {
@@ -3459,7 +3490,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (17d ago, +4)"
+        "recent (18d ago, +4)"
       ]
     },
     {
@@ -3491,7 +3522,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (21d ago, +4)"
+        "recent (22d ago, +4)"
       ]
     },
     {
@@ -3523,7 +3554,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (22d ago, +4)"
+        "recent (23d ago, +4)"
       ]
     },
     {
@@ -3555,7 +3586,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (23d ago, +4)"
+        "recent (24d ago, +4)"
       ]
     },
     {
@@ -3587,7 +3618,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (25d ago, +4)"
+        "recent (26d ago, +4)"
       ]
     },
     {
@@ -3626,7 +3657,7 @@
       "reasons": [
         "Founder sell-down (+38)",
         "Australian signal 1/3 (+3)",
-        "recent (28d ago, +4)",
+        "recent (29d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -3659,39 +3690,7 @@
       "reasons": [
         "Acquisition / trade sale (+40)",
         "Australian signal 1/3 (+3)",
-        "recent (28d ago, +4)"
-      ]
-    },
-    {
-      "id": "co:vault minerals becomes effective",
-      "company": "Vault Minerals Becomes Effective",
-      "counterparty": "Genesis Minerals (ASX:GMD) Scheme",
-      "type": "exit",
-      "tags": [
-        "exit"
-      ],
-      "amountAudM": null,
-      "amountText": null,
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 1,
-      "text": "Genesis Minerals (ASX:GMD) Scheme to Acquire Vault Minerals Becomes Effective Genesis Minerals (ASX:GMD) Scheme to Acquire Vault Minerals Becomes Effective Kalkine Media",
-      "firstSeen": "2026-11-23T11:29:33.522Z",
-      "articles": [
-        {
-          "title": "Genesis Minerals (ASX:GMD) Scheme to Acquire Vault Minerals Becomes Effective",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZjJUUEIzUTlKaXQtcklEczR6c1ZCdHlWZW40Snk5ZVhjNEluNFFoVlhmb1lnLVNSZ3BZOWpJWUxFaV8yMnQ0TEhNU2RzbVdHOUNGLVY0VENiODR5MlplZ0lRVTExQ1NuYTE5bHcta2dDNEJYaEVWRTk4VDBKNGh0cUhfc0dWdThIb0JFbDhuaDRSVWl4dGNkZDBzMjZpS1JLdk9paHNQR2VUUzE4MTVBMGVSUm0?oc=5",
-          "source": "Kalkine Media",
-          "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
-          "via": "takeover"
-        }
-      ],
-      "latestPubDate": "2026-11-18T08:00:00.000Z",
-      "score": 47,
-      "reasons": [
-        "Acquisition / trade sale (+40)",
-        "Australian signal 1/3 (+3)",
-        "recent (30d ago, +4)"
+        "recent (29d ago, +4)"
       ]
     },
     {
@@ -3791,6 +3790,38 @@
       ]
     },
     {
+      "id": "co:aidacare",
+      "company": "Aidacare",
+      "counterparty": "Australia: PAG",
+      "type": "pe",
+      "tags": [
+        "pe"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "Australia: PAG takes majority stake in Aidacare Australia: PAG takes majority stake in Aidacare Healthcare Today",
+      "firstSeen": "2026-12-18T22:58:20.932Z",
+      "articles": [
+        {
+          "title": "Australia: PAG takes majority stake in Aidacare",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTmVkREoyOEVUSmdYc1ZDVlhYVk1MNEkyWnNONW1MOVRKVXJTdXdBMGpTSlRUNmFKYUtDeXhZTjF5UUkzX0xmWUhkbjQ1ZDhDUXZPVmI0UWdIQm9tRm9ZaEpOWlNtaEVFLXRiZk5GQkJaOHJxVHVGMU5tc2M3cVprZzBPT2o5Q29Sa1E?oc=5",
+          "source": "Healthcare Today",
+          "pubDate": "Fri, 18 Dec 2026 06:04:56 GMT",
+          "via": "private-equity"
+        }
+      ],
+      "latestPubDate": "2026-12-18T06:04:56.000Z",
+      "score": 45,
+      "reasons": [
+        "Private equity deal (+34)",
+        "Australian signal 1/3 (+3)",
+        "recent (1d ago, +8)"
+      ]
+    },
+    {
       "id": "hl:japan australia drive asia pe revival with surge in take",
       "company": null,
       "counterparty": null,
@@ -3840,7 +3871,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (1d ago, +8)",
+        "recent (2d ago, +8)",
         "4 articles (+6)"
       ]
     },
@@ -3873,7 +3904,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (1d ago, +8)"
+        "recent (2d ago, +8)"
       ]
     },
     {
@@ -3905,7 +3936,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (3d ago, +8)"
+        "recent (4d ago, +8)"
       ]
     },
     {
@@ -3937,47 +3968,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (3d ago, +8)"
-      ]
-    },
-    {
-      "id": "hl:the upcoming ipo with a right royal investment proposition",
-      "company": null,
-      "counterparty": null,
-      "type": "ipo",
-      "tags": [
-        "ipo"
-      ],
-      "amountAudM": null,
-      "amountText": null,
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 2,
-      "text": "The upcoming IPO with a right royal investment proposition The upcoming IPO with a right royal investment proposition Townsville Bulletin The upcoming IPO with a right royal investment proposition The upcoming IPO with a right royal investment proposition Adelaide Now",
-      "firstSeen": "2026-12-11T09:49:46.720Z",
-      "articles": [
-        {
-          "title": "The upcoming IPO with a right royal investment proposition",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOR0JTeFlCYWl4RHJWbUVuYWRkTnEwNm5BdzBsODBHWXpiYjdQUzhockhqcEtFWll4b1NyTlVBaFBCQVlFOFhDUjJDRmYybC1jaWZjTjA0LWFQZXNpNWo0VXRyZEYwaklSY01CaW5uV3VUNzVoTkV4ODRYX2V5VzFRcUpPMU4zR0pCWkdNVmJ3T2x4NU55WXpzc2IwdWRXNF9Ebk5GR0JGdTFsZktwNG5fWmZzSzV5S0tMX3h0M1BpYjZ4VjQxZVhvX2FTNnpIdC0xVk1KR3JTU3U5QV9xVC1wb2xYWmhhdDI3LWJJcVhtbw?oc=5",
-          "source": "Adelaide Now",
-          "pubDate": "Fri, 11 Dec 2026 15:30:25 GMT",
-          "via": "ipo"
-        },
-        {
-          "title": "The upcoming IPO with a right royal investment proposition",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNN3l4N0NPTVdmZFVZSVlhQldKZnV5TGR0VXpoQ3lYSHl2Y3hXN0tVZ2RXQ0NWRHROc2Y2Y0ZtTDVCaHR2QUJ4VnhpSVFPWnZLUFppQktQbVNoSHp1OEF5eVA2Z0VFZzJrWXA2SnRLTjJvRGNIREZNd3drVXF2RzNHRVROZ2xCRVZNZ3lQSVM2QzJoQ2NKcWF3YjFvLVRJV0xjRG1uQm8zWGsxbHNDUlVqbzczMldlRXkwX1VCMGVCYnFncXdySV9qWmEtU0dFM1lnNmxUWEVuajhISGRmU2RqSFVESTNuRFhuUkFFVTdPdUxmQ1RUcWNIOA?oc=5",
-          "source": "Townsville Bulletin",
-          "pubDate": "Fri, 11 Dec 2026 09:42:54 GMT",
-          "via": "ipo"
-        }
-      ],
-      "latestPubDate": "2026-12-11T15:30:25.000Z",
-      "score": 45,
-      "reasons": [
-        "IPO / listing (+28)",
-        "Australian signal 2/3 (+7)",
-        "recent (6d ago, +8)",
-        "2 articles (+2)"
+        "recent (4d ago, +8)"
       ]
     },
     {
@@ -4009,7 +4000,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 2/3 (+7)",
-        "recent (14d ago, +4)"
+        "recent (15d ago, +4)"
       ]
     },
     {
@@ -4042,7 +4033,7 @@
         "IPO / listing (+28)",
         "~A$12m deal (+10)",
         "Australian signal 1/3 (+3)",
-        "recent (14d ago, +4)"
+        "recent (15d ago, +4)"
       ]
     },
     {
@@ -4074,7 +4065,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 2/3 (+7)",
-        "recent (15d ago, +4)"
+        "recent (16d ago, +4)"
       ]
     },
     {
@@ -4141,7 +4132,7 @@
         "~A$8000m deal (+13)",
         "late-stage round (+6)",
         "Australian signal 1/3 (+3)",
-        "recent (2d ago, +8)"
+        "recent (3d ago, +8)"
       ]
     },
     {
@@ -4174,7 +4165,7 @@
         "IPO / listing (+28)",
         "~A$8m deal (+5)",
         "Australian signal 2/3 (+7)",
-        "recent (22d ago, +4)"
+        "recent (23d ago, +4)"
       ]
     },
     {
@@ -4213,7 +4204,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 3/3 (+10)",
-        "recent (28d ago, +4)",
+        "recent (29d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -4293,7 +4284,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (1d ago, +8)"
+        "recent (2d ago, +8)"
       ]
     },
     {
@@ -4325,7 +4316,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (1d ago, +8)"
+        "recent (2d ago, +8)"
       ]
     },
     {
@@ -4357,7 +4348,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (1d ago, +8)"
+        "recent (2d ago, +8)"
       ]
     },
     {
@@ -4419,7 +4410,7 @@
         "~A$160m deal (+10)",
         "late-stage round (+6)",
         "Australian signal 1/3 (+3)",
-        "recent (21d ago, +4)",
+        "recent (22d ago, +4)",
         "5 articles (+6)"
       ]
     },
@@ -4468,8 +4459,39 @@
         "~A$60m deal (+8)",
         "late-stage round (+6)",
         "Australian signal 2/3 (+7)",
-        "recent (24d ago, +4)",
+        "recent (25d ago, +4)",
         "3 articles (+4)"
+      ]
+    },
+    {
+      "id": "co:vault minerals becomes effective",
+      "company": "Vault Minerals Becomes Effective",
+      "counterparty": "Genesis Minerals (ASX:GMD) Scheme",
+      "type": "exit",
+      "tags": [
+        "exit"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "Genesis Minerals (ASX:GMD) Scheme to Acquire Vault Minerals Becomes Effective Genesis Minerals (ASX:GMD) Scheme to Acquire Vault Minerals Becomes Effective Kalkine Media",
+      "firstSeen": "2026-11-23T11:29:33.522Z",
+      "articles": [
+        {
+          "title": "Genesis Minerals (ASX:GMD) Scheme to Acquire Vault Minerals Becomes Effective",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZjJUUEIzUTlKaXQtcklEczR6c1ZCdHlWZW40Snk5ZVhjNEluNFFoVlhmb1lnLVNSZ3BZOWpJWUxFaV8yMnQ0TEhNU2RzbVdHOUNGLVY0VENiODR5MlplZ0lRVTExQ1NuYTE5bHcta2dDNEJYaEVWRTk4VDBKNGh0cUhfc0dWdThIb0JFbDhuaDRSVWl4dGNkZDBzMjZpS1JLdk9paHNQR2VUUzE4MTVBMGVSUm0?oc=5",
+          "source": "Kalkine Media",
+          "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
+          "via": "takeover"
+        }
+      ],
+      "latestPubDate": "2026-11-18T08:00:00.000Z",
+      "score": 43,
+      "reasons": [
+        "Acquisition / trade sale (+40)",
+        "Australian signal 1/3 (+3)"
       ]
     },
     {
@@ -5001,7 +5023,7 @@
         "Funding round (+14)",
         "~A$32000m deal (+13)",
         "Australian signal 2/3 (+7)",
-        "recent (1d ago, +8)"
+        "recent (2d ago, +8)"
       ]
     },
     {
@@ -5034,7 +5056,7 @@
         "Funding round (+14)",
         "~A$8000m deal (+13)",
         "Australian signal 2/3 (+7)",
-        "recent (2d ago, +8)"
+        "recent (3d ago, +8)"
       ]
     },
     {
@@ -5079,6 +5101,47 @@
       ]
     },
     {
+      "id": "co:seven aussie",
+      "company": "Seven Aussie",
+      "counterparty": null,
+      "type": "funding",
+      "tags": [
+        "funding"
+      ],
+      "amountAudM": 424.5,
+      "amountText": "$424.5 million",
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 2,
+      "text": "Seven Aussie startups that raised $424.5 million this week Seven Aussie startups that raised $424.5 million this week SmartCompany Seven Aussie startups that raised $424.5 million this week From Halter’s $385 million mega-raise to fresh capital for robotics, fintech, legaltech and quantum computing startups, here are the companies that secured millions in funding this week. The post Seven Aussie startups that raised $424.5 million this week appeared first on SmartCompany .",
+      "firstSeen": "2026-12-18T22:58:20.932Z",
+      "articles": [
+        {
+          "title": "Seven Aussie startups that raised $424.5 million this week",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWnp3Znp5ekEyY0I1Y2VEVXR2U2ZJOF9YV1psSEFaQUNIaVlIc0EyY0Exb2djRWl5LUFmb3BMRjVOZ1lRSzVIVHduTGw4YUlPOHB5V2NLQVZOVFU4ekFheFFjWVJTMWN3MWgxWHhJZV9HbkY2ZHRWZS1POXM4bnR1bWpxRmRwVkhubThGWDNxUk1JaXNQLWNNRG9HVGJSRVk?oc=5",
+          "source": "SmartCompany",
+          "pubDate": "Fri, 18 Dec 2026 00:46:30 GMT",
+          "via": "funding-any"
+        },
+        {
+          "title": "Seven Aussie startups that raised $424.5 million this week",
+          "link": "https://www.smartcompany.com.au/startupsmart/seven-aussie-startups-raised-424-5-million-this-week/",
+          "source": "SmartCompany",
+          "pubDate": "Fri, 18 Dec 2026 00:46:30 +0000",
+          "via": "smartcompany"
+        }
+      ],
+      "latestPubDate": "2026-12-18T00:46:30.000Z",
+      "score": 41,
+      "reasons": [
+        "Funding round (+14)",
+        "~A$424.5m deal (+10)",
+        "Australian signal 2/3 (+7)",
+        "recent (1d ago, +8)",
+        "2 articles (+2)"
+      ]
+    },
+    {
       "id": "hl:overwatch technologies holds inaugural annual general meeting following asx listing",
       "company": null,
       "counterparty": null,
@@ -5114,48 +5177,47 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (4d ago, +8)",
+        "recent (5d ago, +8)",
         "2 articles (+2)"
       ]
     },
     {
-      "id": "hl:challenger asx cgf shares may be 11 overvalued following raised",
+      "id": "hl:the upcoming ipo with a right royal investment proposition",
       "company": null,
       "counterparty": null,
-      "type": "takeover",
+      "type": "ipo",
       "tags": [
-        "takeover",
-        "funding"
+        "ipo"
       ],
       "amountAudM": null,
       "amountText": null,
       "founderSignal": false,
       "secondarySignal": false,
-      "auConfidence": 1,
-      "text": "Challenger (ASX:CGF) Shares May Be 11% Overvalued Following Raised Takeover Offer Challenger (ASX:CGF) Shares May Be 11% Overvalued Following Raised Takeover Offer Yahoo! Finance Canada Challenger (ASX:CGF) Shares May Be 11% Overvalued Following Raised Takeover Offer Challenger (ASX:CGF) Shares May Be 11% Overvalued Following Raised Takeover Offer Yahoo Finance",
+      "auConfidence": 2,
+      "text": "The upcoming IPO with a right royal investment proposition The upcoming IPO with a right royal investment proposition Townsville Bulletin The upcoming IPO with a right royal investment proposition The upcoming IPO with a right royal investment proposition Adelaide Now",
       "firstSeen": "2026-12-11T09:49:46.720Z",
       "articles": [
         {
-          "title": "Challenger (ASX:CGF) Shares May Be 11% Overvalued Following Raised Takeover Offer",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeC1UUXNKMzlrNXU3RjBPZW83aFZYMUlVVVE5OE1aVDFZczdaN0U2aHB2ZTZESmliOW1GdU13djdKWFZCbDB3TE4tTzhMRFVwTGVkaV94ck5ES0VFSHB1Wnh2LVRkd01JcEJWRmhvTWtnWEF2TUhfWkJVeGRCVmg3N3NiQ2o?oc=5",
-          "source": "Yahoo! Finance Canada",
-          "pubDate": "Fri, 11 Dec 2026 00:19:00 GMT",
-          "via": "takeover"
+          "title": "The upcoming IPO with a right royal investment proposition",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOR0JTeFlCYWl4RHJWbUVuYWRkTnEwNm5BdzBsODBHWXpiYjdQUzhockhqcEtFWll4b1NyTlVBaFBCQVlFOFhDUjJDRmYybC1jaWZjTjA0LWFQZXNpNWo0VXRyZEYwaklSY01CaW5uV3VUNzVoTkV4ODRYX2V5VzFRcUpPMU4zR0pCWkdNVmJ3T2x4NU55WXpzc2IwdWRXNF9Ebk5GR0JGdTFsZktwNG5fWmZzSzV5S0tMX3h0M1BpYjZ4VjQxZVhvX2FTNnpIdC0xVk1KR3JTU3U5QV9xVC1wb2xYWmhhdDI3LWJJcVhtbw?oc=5",
+          "source": "Adelaide Now",
+          "pubDate": "Fri, 11 Dec 2026 15:30:25 GMT",
+          "via": "ipo"
         },
         {
-          "title": "Challenger (ASX:CGF) Shares May Be 11% Overvalued Following Raised Takeover Offer",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeV9RSUFwY0JFWEkxbkQxdG1JenFBRnlOTU9UaGI0TWxBemF5RHNhQ05lMDRQUTZUYTh3U0dxaldJeWF4UkdFbGNpZmpicjdZeUpRMm8yR2FKN3RTU1FPQkFNV09VN21vUUxUNlRqT1BDUVBxX2lHek13RU1jZXREUzYwNGNKQ2l4UTdHNHZSSE02Ry1jTEpRNzZn?oc=5",
-          "source": "Yahoo Finance",
-          "pubDate": "Fri, 11 Dec 2026 00:19:00 GMT",
-          "via": "takeover"
+          "title": "The upcoming IPO with a right royal investment proposition",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNN3l4N0NPTVdmZFVZSVlhQldKZnV5TGR0VXpoQ3lYSHl2Y3hXN0tVZ2RXQ0NWRHROc2Y2Y0ZtTDVCaHR2QUJ4VnhpSVFPWnZLUFppQktQbVNoSHp1OEF5eVA2Z0VFZzJrWXA2SnRLTjJvRGNIREZNd3drVXF2RzNHRVROZ2xCRVZNZ3lQSVM2QzJoQ2NKcWF3YjFvLVRJV0xjRG1uQm8zWGsxbHNDUlVqbzczMldlRXkwX1VCMGVCYnFncXdySV9qWmEtU0dFM1lnNmxUWEVuajhISGRmU2RqSFVESTNuRFhuUkFFVTdPdUxmQ1RUcWNIOA?oc=5",
+          "source": "Townsville Bulletin",
+          "pubDate": "Fri, 11 Dec 2026 09:42:54 GMT",
+          "via": "ipo"
         }
       ],
-      "latestPubDate": "2026-12-11T00:19:00.000Z",
+      "latestPubDate": "2026-12-11T15:30:25.000Z",
       "score": 41,
       "reasons": [
-        "Takeover / scheme (+28)",
-        "Australian signal 1/3 (+3)",
-        "recent (7d ago, +8)",
+        "IPO / listing (+28)",
+        "Australian signal 2/3 (+7)",
+        "recent (7d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -5188,7 +5250,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (9d ago, +4)"
+        "recent (10d ago, +4)"
       ]
     },
     {
@@ -5220,7 +5282,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (10d ago, +4)"
+        "recent (11d ago, +4)"
       ]
     },
     {
@@ -5252,7 +5314,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (11d ago, +4)"
+        "recent (12d ago, +4)"
       ]
     },
     {
@@ -5284,7 +5346,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (14d ago, +4)"
+        "recent (15d ago, +4)"
       ]
     },
     {
@@ -5316,7 +5378,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (15d ago, +4)"
+        "recent (16d ago, +4)"
       ]
     },
     {
@@ -5348,7 +5410,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (17d ago, +4)"
+        "recent (18d ago, +4)"
       ]
     },
     {
@@ -5380,7 +5442,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (17d ago, +4)"
+        "recent (18d ago, +4)"
       ]
     },
     {
@@ -5419,7 +5481,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (18d ago, +4)",
+        "recent (19d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -5452,7 +5514,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (21d ago, +4)"
+        "recent (22d ago, +4)"
       ]
     },
     {
@@ -5484,7 +5546,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (21d ago, +4)"
+        "recent (22d ago, +4)"
       ]
     },
     {
@@ -5516,7 +5578,7 @@
       "reasons": [
         "Private equity deal (+34)",
         "Australian signal 1/3 (+3)",
-        "recent (22d ago, +4)"
+        "recent (23d ago, +4)"
       ]
     },
     {
@@ -5555,7 +5617,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (24d ago, +4)",
+        "recent (25d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -5595,7 +5657,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (29d ago, +4)",
+        "recent (30d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -5729,7 +5791,7 @@
         "Funding round (+14)",
         "~A$8000m deal (+13)",
         "Australian signal 1/3 (+3)",
-        "recent (2d ago, +8)",
+        "recent (3d ago, +8)",
         "2 articles (+2)"
       ]
     },
@@ -5763,7 +5825,7 @@
         "IPO / listing (+28)",
         "~A$8m deal (+5)",
         "Australian signal 1/3 (+3)",
-        "recent (11d ago, +4)"
+        "recent (12d ago, +4)"
       ]
     },
     {
@@ -5871,6 +5933,102 @@
       ]
     },
     {
+      "id": "hl:what a 3 percent rise means for atlas arteria asx",
+      "company": null,
+      "counterparty": null,
+      "type": "takeover",
+      "tags": [
+        "takeover"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "What a 3 Percent Rise Means for Atlas Arteria (ASX:ALX) After Its Takeover Offer Closed and Distribution Guidance Held What a 3 Percent Rise Means for Atlas Arteria (ASX:ALX) After Its Takeover Offer Closed and Distribution Guidance Held Kalkine",
+      "firstSeen": "2026-12-18T22:58:20.932Z",
+      "articles": [
+        {
+          "title": "What a 3 Percent Rise Means for Atlas Arteria (ASX:ALX) After Its Takeover Offer Closed and Distribution Guidance Held",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNY0ptcTgwYjBZRUZKQlZjZWpPaUVLWUxLZG02cDNLZ0dGWjhrMG44c3FPcWladmVGQWZpMTBEeDlfRUVuaEtHeTAzNzdhMzRtN2xXZHRTOVlBa2M5dFpvX0hwQkh4bzNRUEZqZ3FPX3lUTGFKNVRrcC15NjdPUGxCV3ZDQzNQb1VocExxUE55cmZaVVdjVDBLaTUxbXE2RjhCdGdxM2prRDVNNEt5OWkxd3J6LTEtRE5UaHRRR2JWT1hKdUxPd2tWSFN4R0lkMjdoMDE2WWFGeFlPUmc5UHQ1NjlQNWlZZk85Y0hBOGxHang?oc=5",
+          "source": "Kalkine",
+          "pubDate": "Fri, 18 Dec 2026 05:02:00 GMT",
+          "via": "takeover"
+        }
+      ],
+      "latestPubDate": "2026-12-18T05:02:00.000Z",
+      "score": 39,
+      "reasons": [
+        "Takeover / scheme (+28)",
+        "Australian signal 1/3 (+3)",
+        "recent (1d ago, +8)"
+      ]
+    },
+    {
+      "id": "hl:first au limited asx fau extends javelin minerals takeover offer",
+      "company": null,
+      "counterparty": null,
+      "type": "takeover",
+      "tags": [
+        "takeover"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "First Au Limited (ASX:FAU) Extends Javelin Minerals Takeover Offer Closing Date to 28 December 2026 First Au Limited (ASX:FAU) Extends Javelin Minerals Takeover Offer Closing Date to 28 December 2026 Kalkine",
+      "firstSeen": "2026-12-18T22:58:20.932Z",
+      "articles": [
+        {
+          "title": "First Au Limited (ASX:FAU) Extends Javelin Minerals Takeover Offer Closing Date to 28 December 2026",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOblQtNlhRWEJtRVgzMWxzZnlydy1LSXEwaUk1TUFvVEVPTUNieTZycnpONk92UFQ0dkVpLUxCcVZWdFFXbW1sRzAwdWYxQUp0Ty0weElyeVRHTDhQR01QZGhsRkFDMXh2bDJGUFFVTG9PRWRUWXE1aU9veDItekJfSW5ndUNpaGNkR1JEeFRVSktZelRNa1JlTGRXN1NjYXVyZktRNklOa1k2MGZWeFlfWE1SNEgtMUpBX3JGLU1lbi1kLUsxRG9ROUxqWQ?oc=5",
+          "source": "Kalkine",
+          "pubDate": "Fri, 18 Dec 2026 04:51:00 GMT",
+          "via": "takeover"
+        }
+      ],
+      "latestPubDate": "2026-12-18T04:51:00.000Z",
+      "score": 39,
+      "reasons": [
+        "Takeover / scheme (+28)",
+        "Australian signal 1/3 (+3)",
+        "recent (1d ago, +8)"
+      ]
+    },
+    {
+      "id": "co:kingsgate",
+      "company": "Kingsgate",
+      "counterparty": null,
+      "type": "ipo",
+      "tags": [
+        "ipo"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "Kingsgate Plans ASX IPO For Its Nueva Esperanza Project Kingsgate Plans ASX IPO For Its Nueva Esperanza Project Finimize",
+      "firstSeen": "2026-12-18T22:58:20.932Z",
+      "articles": [
+        {
+          "title": "Kingsgate Plans ASX IPO For Its Nueva Esperanza Project",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcEdCc0NzSXFQOF9iSk4yYW92aHZNOUx2Rl9vbEd0ZUJva3VrSi1iUEx6bDlCNVV5QUVmdjFpbW9GeGpKZ0p4dElsNkt0d3BZZzh1WXNmeEhoMlRfaW1lMWFvSkYyc2xJbDJPNVJPbG5ZRzEwNDEyeXRvM2p6U1F1ZF9sRUFwc05SNTNoVA?oc=5",
+          "source": "Finimize",
+          "pubDate": "Fri, 18 Dec 2026 02:46:55 GMT",
+          "via": "ipo"
+        }
+      ],
+      "latestPubDate": "2026-12-18T02:46:55.000Z",
+      "score": 39,
+      "reasons": [
+        "IPO / listing (+28)",
+        "Australian signal 1/3 (+3)",
+        "recent (1d ago, +8)"
+      ]
+    },
+    {
       "id": "co:grapple",
       "company": "Grapple",
       "counterparty": null,
@@ -5914,7 +6072,7 @@
         "Funding round (+14)",
         "~A$165m deal (+10)",
         "Australian signal 1/3 (+3)",
-        "recent (0d ago, +8)",
+        "recent (1d ago, +8)",
         "3 articles (+4)"
       ]
     },
@@ -5947,7 +6105,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (0d ago, +8)"
+        "recent (1d ago, +8)"
       ]
     },
     {
@@ -5979,7 +6137,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (1d ago, +8)"
+        "recent (2d ago, +8)"
       ]
     },
     {
@@ -6011,7 +6169,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (1d ago, +8)"
+        "recent (2d ago, +8)"
       ]
     },
     {
@@ -6043,7 +6201,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (2d ago, +8)"
+        "recent (3d ago, +8)"
       ]
     },
     {
@@ -6075,263 +6233,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (4d ago, +8)"
-      ]
-    },
-    {
-      "id": "hl:tat jumps on copper hits tam flies on takeover bid",
-      "company": null,
-      "counterparty": null,
-      "type": "takeover",
-      "tags": [
-        "takeover"
-      ],
-      "amountAudM": null,
-      "amountText": null,
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 1,
-      "text": "TAT jumps on copper hits, TAM flies on takeover bid TAT jumps on copper hits, TAM flies on takeover bid Herald Sun",
-      "firstSeen": "2026-12-16T08:58:04.593Z",
-      "articles": [
-        {
-          "title": "TAT jumps on copper hits, TAM flies on takeover bid",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNaVhrLVZBYWJfc185Ymh2RVVfZFlWVm96d2ZxdU9HWVNYTEozcXh5cy1Ga0ktT0UtVHV1eUEzMUZ4RlFZQUNXQ0t6TUtCamdwYmdhYWh2OWlpbDIwN1VBUWF1WnkyejRHVUF2Unlfa0J5NGxRcUZxOThqeTc4NXo0aC1ISEFaWGRkeHo0bjNXZ2pTYkpOaUtQWi14MUt0TGlvMURaYlhHOFI2cnpsUmpYQThVeGlZRGJUcWhZcGptTmsxU3lqYklLWG5uYURiWG9qUDBteGxmVkJCYzBFZ1pLOG1DSXBJM0cxXzdJRFl1LUE1aXJNS2RkYXY3VGlPSE0?oc=5",
-          "source": "Herald Sun",
-          "pubDate": "Fri, 11 Dec 2026 18:17:52 GMT",
-          "via": "takeover"
-        }
-      ],
-      "latestPubDate": "2026-12-11T18:17:52.000Z",
-      "score": 39,
-      "reasons": [
-        "Takeover / scheme (+28)",
-        "Australian signal 1/3 (+3)",
-        "recent (6d ago, +8)"
-      ]
-    },
-    {
-      "id": "hl:criterion upcoming ipo with a right royal investment proposition",
-      "company": null,
-      "counterparty": null,
-      "type": "ipo",
-      "tags": [
-        "ipo"
-      ],
-      "amountAudM": null,
-      "amountText": null,
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 1,
-      "text": "Criterion: Upcoming IPO with a right royal investment proposition Criterion: Upcoming IPO with a right royal investment proposition Stockhead",
-      "firstSeen": "2026-12-12T10:14:23.679Z",
-      "articles": [
-        {
-          "title": "Criterion: Upcoming IPO with a right royal investment proposition",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeU8zZGcwLTJyamVFR2JSa1I1cUdIN3dnNU9haURIcHE5UW81YW44aHpqaWVVY2k3blFoc0F6NUxQd2Z6QlNQWlBIaWstWXJpTEZsR1lSWlFqamh2bTZRUWpEbC1sLTZNWGdJZlBzX0QxV2xsMndidGM1SUdHcUp4Y1lwd3NjQXlkU3FOUFY1X0VEajRyTlNzU0w2LWNrVG9TVkpEVw?oc=5",
-          "source": "Stockhead",
-          "pubDate": "Fri, 11 Dec 2026 09:34:53 GMT",
-          "via": "ipo"
-        }
-      ],
-      "latestPubDate": "2026-12-11T09:34:53.000Z",
-      "score": 39,
-      "reasons": [
-        "IPO / listing (+28)",
-        "Australian signal 1/3 (+3)",
-        "recent (7d ago, +8)"
-      ]
-    },
-    {
-      "id": "hl:what does a lighter first quarter mean for boresight asx",
-      "company": null,
-      "counterparty": null,
-      "type": "ipo",
-      "tags": [
-        "ipo"
-      ],
-      "amountAudM": null,
-      "amountText": null,
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 1,
-      "text": "What Does a Lighter First Quarter Mean for Boresight (ASX:BST) After Its IPO? What Does a Lighter First Quarter Mean for Boresight (ASX:BST) After Its IPO? Kalkine",
-      "firstSeen": "2026-12-11T09:49:46.720Z",
-      "articles": [
-        {
-          "title": "What Does a Lighter First Quarter Mean for Boresight (ASX:BST) After Its IPO?",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdWI0MWYyS0FUSlFPUHNpVnRZUFFMNU11aXZ6THpqVjl0aGt4RHpfanpHUWdmQ1IxSHp3eUd5aDlDUVQ5dDJjN0hFQ2lsRTEySTJmUlZTN0t6SWluZXlGMElIUGNXdmE5SmVOY1VuNkF6SEtJRUYyWGJYUDFUWjVaNDZ5VUJTbWVqbk5PZE4tNUJjRmVhQXRuQjVPb2s5cDdFUXNUbThMVHQtLWVKNldTbGlyWHM1TXFvRmc?oc=5",
-          "source": "Kalkine",
-          "pubDate": "Fri, 11 Dec 2026 09:24:00 GMT",
-          "via": "ipo"
-        }
-      ],
-      "latestPubDate": "2026-12-11T09:24:00.000Z",
-      "score": 39,
-      "reasons": [
-        "IPO / listing (+28)",
-        "Australian signal 1/3 (+3)",
-        "recent (7d ago, +8)"
-      ]
-    },
-    {
-      "id": "hl:northern star asx nst faces a new chapter after gold",
-      "company": null,
-      "counterparty": null,
-      "type": "takeover",
-      "tags": [
-        "takeover"
-      ],
-      "amountAudM": null,
-      "amountText": null,
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 1,
-      "text": "Northern Star (ASX:NST) Faces a New Chapter After Gold Fields Withdraws Its Takeover Bid Northern Star (ASX:NST) Faces a New Chapter After Gold Fields Withdraws Its Takeover Bid Kalkine Media",
-      "firstSeen": "2026-12-11T09:49:46.720Z",
-      "articles": [
-        {
-          "title": "Northern Star (ASX:NST) Faces a New Chapter After Gold Fields Withdraws Its Takeover Bid",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWXRlV0dENWoxRmcwMkZKMGdSRE1UOEV0Z0FydkFHNzVYZXdtVGptYVk5UW5qaVJnOXlmeDJPcmIyRjNJREpUaG4tdDMxX3NNdFg1V1ZDTm8xTklOVloyZUJGM1dnOG5OcVhhMmNvdVp2Zm5vakV1TVlaWE1DYXZnS2hNcWpmMkpDd0xEOGo5cmh6UVhvRjc2dHY0Wld5XzNTcndKQUJkM3ZDYnhXRU5PcGI5enR0U3VFdUFHN0VWMGdjM2M?oc=5",
-          "source": "Kalkine Media",
-          "pubDate": "Fri, 11 Dec 2026 08:02:00 GMT",
-          "via": "takeover"
-        }
-      ],
-      "latestPubDate": "2026-12-11T08:02:00.000Z",
-      "score": 39,
-      "reasons": [
-        "Takeover / scheme (+28)",
-        "Australian signal 1/3 (+3)",
-        "recent (7d ago, +8)"
-      ]
-    },
-    {
-      "id": "hl:resources top 5 tartana flies on copper hits tanami gold",
-      "company": null,
-      "counterparty": null,
-      "type": "takeover",
-      "tags": [
-        "takeover"
-      ],
-      "amountAudM": null,
-      "amountText": null,
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 1,
-      "text": "Resources Top 5: Tartana flies on copper hits, Tanami Gold jumps on takeover bid Resources Top 5: Tartana flies on copper hits, Tanami Gold jumps on takeover bid Stockhead",
-      "firstSeen": "2026-12-11T09:49:46.720Z",
-      "articles": [
-        {
-          "title": "Resources Top 5: Tartana flies on copper hits, Tanami Gold jumps on takeover bid",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX21HYXk1UGsxYmktX09jazNkdnhGTzdEWXVrc2hKenlTRjZDNlZ5WFM4THdTMGJkUVpudWllcDRJLW9qRUJCTDF1QVRfTjh2b3VZMHJSV0FPbHA0Y3VsZHhHWGJ2NnhxOThyQkFmVjZNZmJaWkotRTNBOVZTUmYySk14U3gxT1ZrWlJjcHVpTWt5RnhDME5pWW5GTEl3RGpOUlFUYWF0WlRTLXBwUFprRmV6V1o?oc=5",
-          "source": "Stockhead",
-          "pubDate": "Fri, 11 Dec 2026 05:50:43 GMT",
-          "via": "takeover"
-        }
-      ],
-      "latestPubDate": "2026-12-11T05:50:43.000Z",
-      "score": 39,
-      "reasons": [
-        "Takeover / scheme (+28)",
-        "Australian signal 1/3 (+3)",
-        "recent (7d ago, +8)"
-      ]
-    },
-    {
-      "id": "hl:motio asx mxo updates shareholders on permitted dividend as scheme",
-      "company": null,
-      "counterparty": null,
-      "type": "takeover",
-      "tags": [
-        "takeover"
-      ],
-      "amountAudM": null,
-      "amountText": null,
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 1,
-      "text": "Motio (ASX: MXO) Updates Shareholders on Permitted Dividend as Scheme of Arrangement Progresses Motio (ASX: MXO) Updates Shareholders on Permitted Dividend as Scheme of Arrangement Progresses Kalkine",
-      "firstSeen": "2026-12-11T09:49:46.720Z",
-      "articles": [
-        {
-          "title": "Motio (ASX: MXO) Updates Shareholders on Permitted Dividend as Scheme of Arrangement Progresses",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYjBiLXVPZi1LMVptOUU2b0daQ3VUSFRGSEtnOGZQZlFQVkhXQU04OFVUZUNNRmxmeC1Fd3JwUE5PdUR5QWhjTUlYSkVlUDJuZ2VHTS1SZzJ2UlZSdGVVZ3lMQVlIRy1VQVJXNXdyMk1MeVlRUk8yYk0xOGY5cndHYXR0OUdPZzVPRURudS0xelVaLTZqa2laU1ZpamlycjJWU2htVWdGck5lVWhWS2tEQTNLd0gtMGU3YTgtQ3d4dHpEY1dxWEJGa2Vremw3QQ?oc=5",
-          "source": "Kalkine",
-          "pubDate": "Fri, 11 Dec 2026 02:08:00 GMT",
-          "via": "takeover"
-        }
-      ],
-      "latestPubDate": "2026-12-11T02:08:00.000Z",
-      "score": 39,
-      "reasons": [
-        "Takeover / scheme (+28)",
-        "Australian signal 1/3 (+3)",
-        "recent (7d ago, +8)"
-      ]
-    },
-    {
-      "id": "hl:fleetpartners group asx fpr nz regulatory clearance scheme of arrangement",
-      "company": null,
-      "counterparty": null,
-      "type": "takeover",
-      "tags": [
-        "takeover"
-      ],
-      "amountAudM": null,
-      "amountText": null,
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 1,
-      "text": "FleetPartners Group (ASX: FPR) NZ Regulatory Clearance: Scheme of Arrangement Update FleetPartners Group (ASX: FPR) NZ Regulatory Clearance: Scheme of Arrangement Update Kalkine",
-      "firstSeen": "2026-12-11T09:49:46.720Z",
-      "articles": [
-        {
-          "title": "FleetPartners Group (ASX: FPR) NZ Regulatory Clearance: Scheme of Arrangement Update",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZUE1WndOSzJHVU9XM0I5NktHTVczeGM3YmNYOUVkUW1GNnYzV21NbnJKUkdPdTRJT0EwMWg5Z05adll0djI1amRON2lBb25GbEVpSC1tVWhBUnA0WFJvdWt5TGFoeUZNVnNGN2sybGs3c3NUSU9ycGZoaEJXTnZNQlk0LXlFMkxwaW1yOFVYZEZiRXpRZ1AwSjVLbW9VdDVkX3Z0ajRyOWx5bFlpUjlFR3l4WjFuNWs5NXc?oc=5",
-          "source": "Kalkine",
-          "pubDate": "Fri, 11 Dec 2026 02:07:00 GMT",
-          "via": "takeover"
-        }
-      ],
-      "latestPubDate": "2026-12-11T02:07:00.000Z",
-      "score": 39,
-      "reasons": [
-        "Takeover / scheme (+28)",
-        "Australian signal 1/3 (+3)",
-        "recent (7d ago, +8)"
-      ]
-    },
-    {
-      "id": "hl:what is next for ingenia communities group asx ina as",
-      "company": null,
-      "counterparty": null,
-      "type": "takeover",
-      "tags": [
-        "takeover"
-      ],
-      "amountAudM": null,
-      "amountText": null,
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 1,
-      "text": "What Is Next for Ingenia Communities Group (ASX:INA) as AVID Holds Off on a Binding Offer? What Is Next for Ingenia Communities Group (ASX:INA) as AVID Holds Off on a Binding Offer? Kalkine",
-      "firstSeen": "2026-12-11T09:49:46.720Z",
-      "articles": [
-        {
-          "title": "What Is Next for Ingenia Communities Group (ASX:INA) as AVID Holds Off on a Binding Offer?",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMng0U1B4QnpJajVmdC1iSmo3TTY3eUZhTFM3allTTU1sV1dZSElpWVl6X29ZOEJjMlhyeHZZLTZQZUFWcVdWbGg5TzFtQmtWeGtSN3dpRFVvSUYzQS1xTmpOWG5rZ1J3OHBGOVc1cmV2UC1YcHFLUEN1Ym9sazlIVkQzeGw1bUF3WGVDMzhHd3BaeVNvWjRGQldpQmRnMG1xbFlISkw1Nngtbk5NUkc0WlBKcGhpZW4xbjdUU2d5S3RPa2pB?oc=5",
-          "source": "Kalkine",
-          "pubDate": "Fri, 11 Dec 2026 01:35:00 GMT",
-          "via": "takeover"
-        }
-      ],
-      "latestPubDate": "2026-12-11T01:35:00.000Z",
-      "score": 39,
-      "reasons": [
-        "Takeover / scheme (+28)",
-        "Australian signal 1/3 (+3)",
-        "recent (7d ago, +8)"
+        "recent (5d ago, +8)"
       ]
     },
     {
@@ -6363,7 +6265,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (8d ago, +4)"
+        "recent (9d ago, +4)"
       ]
     },
     {
@@ -6395,7 +6297,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (14d ago, +4)"
+        "recent (15d ago, +4)"
       ]
     },
     {
@@ -6427,7 +6329,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (15d ago, +4)"
+        "recent (16d ago, +4)"
       ]
     },
     {
@@ -6459,7 +6361,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (15d ago, +4)"
+        "recent (16d ago, +4)"
       ]
     },
     {
@@ -6491,7 +6393,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (16d ago, +4)"
+        "recent (17d ago, +4)"
       ]
     },
     {
@@ -6532,7 +6434,7 @@
         "~A$186m deal (+10)",
         "late-stage round (+6)",
         "Australian signal 1/3 (+3)",
-        "recent (16d ago, +4)",
+        "recent (17d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -6565,7 +6467,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (17d ago, +4)"
+        "recent (18d ago, +4)"
       ]
     },
     {
@@ -6597,7 +6499,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (21d ago, +4)"
+        "recent (22d ago, +4)"
       ]
     },
     {
@@ -6629,7 +6531,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (22d ago, +4)"
+        "recent (23d ago, +4)"
       ]
     },
     {
@@ -6661,7 +6563,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (22d ago, +4)"
+        "recent (23d ago, +4)"
       ]
     },
     {
@@ -6693,7 +6595,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (23d ago, +4)"
+        "recent (24d ago, +4)"
       ]
     },
     {
@@ -6739,7 +6641,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (24d ago, +4)",
+        "recent (25d ago, +4)",
         "3 articles (+4)"
       ]
     },
@@ -6772,7 +6674,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (24d ago, +4)"
+        "recent (25d ago, +4)"
       ]
     },
     {
@@ -6804,7 +6706,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (25d ago, +4)"
+        "recent (26d ago, +4)"
       ]
     },
     {
@@ -6836,7 +6738,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (25d ago, +4)"
+        "recent (26d ago, +4)"
       ]
     },
     {
@@ -6868,7 +6770,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (25d ago, +4)"
+        "recent (26d ago, +4)"
       ]
     },
     {
@@ -6900,7 +6802,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (28d ago, +4)"
+        "recent (29d ago, +4)"
       ]
     },
     {
@@ -6932,7 +6834,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (29d ago, +4)"
+        "recent (30d ago, +4)"
       ]
     },
     {
@@ -6964,7 +6866,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 2/3 (+7)",
-        "recent (29d ago, +4)"
+        "recent (30d ago, +4)"
       ]
     },
     {
@@ -7099,7 +7001,48 @@
         "Funding round (+14)",
         "founder/family-owned mention (+12)",
         "Australian signal 1/3 (+3)",
-        "recent (1d ago, +8)"
+        "recent (2d ago, +8)"
+      ]
+    },
+    {
+      "id": "hl:challenger asx cgf shares may be 11 overvalued following raised",
+      "company": null,
+      "counterparty": null,
+      "type": "takeover",
+      "tags": [
+        "takeover",
+        "funding"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "Challenger (ASX:CGF) Shares May Be 11% Overvalued Following Raised Takeover Offer Challenger (ASX:CGF) Shares May Be 11% Overvalued Following Raised Takeover Offer Yahoo! Finance Canada Challenger (ASX:CGF) Shares May Be 11% Overvalued Following Raised Takeover Offer Challenger (ASX:CGF) Shares May Be 11% Overvalued Following Raised Takeover Offer Yahoo Finance",
+      "firstSeen": "2026-12-11T09:49:46.720Z",
+      "articles": [
+        {
+          "title": "Challenger (ASX:CGF) Shares May Be 11% Overvalued Following Raised Takeover Offer",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeC1UUXNKMzlrNXU3RjBPZW83aFZYMUlVVVE5OE1aVDFZczdaN0U2aHB2ZTZESmliOW1GdU13djdKWFZCbDB3TE4tTzhMRFVwTGVkaV94ck5ES0VFSHB1Wnh2LVRkd01JcEJWRmhvTWtnWEF2TUhfWkJVeGRCVmg3N3NiQ2o?oc=5",
+          "source": "Yahoo! Finance Canada",
+          "pubDate": "Fri, 11 Dec 2026 00:19:00 GMT",
+          "via": "takeover"
+        },
+        {
+          "title": "Challenger (ASX:CGF) Shares May Be 11% Overvalued Following Raised Takeover Offer",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeV9RSUFwY0JFWEkxbkQxdG1JenFBRnlOTU9UaGI0TWxBemF5RHNhQ05lMDRQUTZUYTh3U0dxaldJeWF4UkdFbGNpZmpicjdZeUpRMm8yR2FKN3RTU1FPQkFNV09VN21vUUxUNlRqT1BDUVBxX2lHek13RU1jZXREUzYwNGNKQ2l4UTdHNHZSSE02Ry1jTEpRNzZn?oc=5",
+          "source": "Yahoo Finance",
+          "pubDate": "Fri, 11 Dec 2026 00:19:00 GMT",
+          "via": "takeover"
+        }
+      ],
+      "latestPubDate": "2026-12-11T00:19:00.000Z",
+      "score": 37,
+      "reasons": [
+        "Takeover / scheme (+28)",
+        "Australian signal 1/3 (+3)",
+        "recent (8d ago, +4)",
+        "2 articles (+2)"
       ]
     },
     {
@@ -7139,7 +7082,7 @@
         "Funding round (+14)",
         "~A$111.2m deal (+10)",
         "Australian signal 2/3 (+7)",
-        "recent (21d ago, +4)",
+        "recent (22d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -7506,6 +7449,262 @@
       ]
     },
     {
+      "id": "hl:tat jumps on copper hits tam flies on takeover bid",
+      "company": null,
+      "counterparty": null,
+      "type": "takeover",
+      "tags": [
+        "takeover"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "TAT jumps on copper hits, TAM flies on takeover bid TAT jumps on copper hits, TAM flies on takeover bid Herald Sun",
+      "firstSeen": "2026-12-16T08:58:04.593Z",
+      "articles": [
+        {
+          "title": "TAT jumps on copper hits, TAM flies on takeover bid",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNaVhrLVZBYWJfc185Ymh2RVVfZFlWVm96d2ZxdU9HWVNYTEozcXh5cy1Ga0ktT0UtVHV1eUEzMUZ4RlFZQUNXQ0t6TUtCamdwYmdhYWh2OWlpbDIwN1VBUWF1WnkyejRHVUF2Unlfa0J5NGxRcUZxOThqeTc4NXo0aC1ISEFaWGRkeHo0bjNXZ2pTYkpOaUtQWi14MUt0TGlvMURaYlhHOFI2cnpsUmpYQThVeGlZRGJUcWhZcGptTmsxU3lqYklLWG5uYURiWG9qUDBteGxmVkJCYzBFZ1pLOG1DSXBJM0cxXzdJRFl1LUE1aXJNS2RkYXY3VGlPSE0?oc=5",
+          "source": "Herald Sun",
+          "pubDate": "Fri, 11 Dec 2026 18:17:52 GMT",
+          "via": "takeover"
+        }
+      ],
+      "latestPubDate": "2026-12-11T18:17:52.000Z",
+      "score": 35,
+      "reasons": [
+        "Takeover / scheme (+28)",
+        "Australian signal 1/3 (+3)",
+        "recent (7d ago, +4)"
+      ]
+    },
+    {
+      "id": "hl:criterion upcoming ipo with a right royal investment proposition",
+      "company": null,
+      "counterparty": null,
+      "type": "ipo",
+      "tags": [
+        "ipo"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "Criterion: Upcoming IPO with a right royal investment proposition Criterion: Upcoming IPO with a right royal investment proposition Stockhead",
+      "firstSeen": "2026-12-12T10:14:23.679Z",
+      "articles": [
+        {
+          "title": "Criterion: Upcoming IPO with a right royal investment proposition",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeU8zZGcwLTJyamVFR2JSa1I1cUdIN3dnNU9haURIcHE5UW81YW44aHpqaWVVY2k3blFoc0F6NUxQd2Z6QlNQWlBIaWstWXJpTEZsR1lSWlFqamh2bTZRUWpEbC1sLTZNWGdJZlBzX0QxV2xsMndidGM1SUdHcUp4Y1lwd3NjQXlkU3FOUFY1X0VEajRyTlNzU0w2LWNrVG9TVkpEVw?oc=5",
+          "source": "Stockhead",
+          "pubDate": "Fri, 11 Dec 2026 09:34:53 GMT",
+          "via": "ipo"
+        }
+      ],
+      "latestPubDate": "2026-12-11T09:34:53.000Z",
+      "score": 35,
+      "reasons": [
+        "IPO / listing (+28)",
+        "Australian signal 1/3 (+3)",
+        "recent (8d ago, +4)"
+      ]
+    },
+    {
+      "id": "hl:what does a lighter first quarter mean for boresight asx",
+      "company": null,
+      "counterparty": null,
+      "type": "ipo",
+      "tags": [
+        "ipo"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "What Does a Lighter First Quarter Mean for Boresight (ASX:BST) After Its IPO? What Does a Lighter First Quarter Mean for Boresight (ASX:BST) After Its IPO? Kalkine",
+      "firstSeen": "2026-12-11T09:49:46.720Z",
+      "articles": [
+        {
+          "title": "What Does a Lighter First Quarter Mean for Boresight (ASX:BST) After Its IPO?",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdWI0MWYyS0FUSlFPUHNpVnRZUFFMNU11aXZ6THpqVjl0aGt4RHpfanpHUWdmQ1IxSHp3eUd5aDlDUVQ5dDJjN0hFQ2lsRTEySTJmUlZTN0t6SWluZXlGMElIUGNXdmE5SmVOY1VuNkF6SEtJRUYyWGJYUDFUWjVaNDZ5VUJTbWVqbk5PZE4tNUJjRmVhQXRuQjVPb2s5cDdFUXNUbThMVHQtLWVKNldTbGlyWHM1TXFvRmc?oc=5",
+          "source": "Kalkine",
+          "pubDate": "Fri, 11 Dec 2026 09:24:00 GMT",
+          "via": "ipo"
+        }
+      ],
+      "latestPubDate": "2026-12-11T09:24:00.000Z",
+      "score": 35,
+      "reasons": [
+        "IPO / listing (+28)",
+        "Australian signal 1/3 (+3)",
+        "recent (8d ago, +4)"
+      ]
+    },
+    {
+      "id": "hl:northern star asx nst faces a new chapter after gold",
+      "company": null,
+      "counterparty": null,
+      "type": "takeover",
+      "tags": [
+        "takeover"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "Northern Star (ASX:NST) Faces a New Chapter After Gold Fields Withdraws Its Takeover Bid Northern Star (ASX:NST) Faces a New Chapter After Gold Fields Withdraws Its Takeover Bid Kalkine Media",
+      "firstSeen": "2026-12-11T09:49:46.720Z",
+      "articles": [
+        {
+          "title": "Northern Star (ASX:NST) Faces a New Chapter After Gold Fields Withdraws Its Takeover Bid",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWXRlV0dENWoxRmcwMkZKMGdSRE1UOEV0Z0FydkFHNzVYZXdtVGptYVk5UW5qaVJnOXlmeDJPcmIyRjNJREpUaG4tdDMxX3NNdFg1V1ZDTm8xTklOVloyZUJGM1dnOG5OcVhhMmNvdVp2Zm5vakV1TVlaWE1DYXZnS2hNcWpmMkpDd0xEOGo5cmh6UVhvRjc2dHY0Wld5XzNTcndKQUJkM3ZDYnhXRU5PcGI5enR0U3VFdUFHN0VWMGdjM2M?oc=5",
+          "source": "Kalkine Media",
+          "pubDate": "Fri, 11 Dec 2026 08:02:00 GMT",
+          "via": "takeover"
+        }
+      ],
+      "latestPubDate": "2026-12-11T08:02:00.000Z",
+      "score": 35,
+      "reasons": [
+        "Takeover / scheme (+28)",
+        "Australian signal 1/3 (+3)",
+        "recent (8d ago, +4)"
+      ]
+    },
+    {
+      "id": "hl:resources top 5 tartana flies on copper hits tanami gold",
+      "company": null,
+      "counterparty": null,
+      "type": "takeover",
+      "tags": [
+        "takeover"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "Resources Top 5: Tartana flies on copper hits, Tanami Gold jumps on takeover bid Resources Top 5: Tartana flies on copper hits, Tanami Gold jumps on takeover bid Stockhead",
+      "firstSeen": "2026-12-11T09:49:46.720Z",
+      "articles": [
+        {
+          "title": "Resources Top 5: Tartana flies on copper hits, Tanami Gold jumps on takeover bid",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX21HYXk1UGsxYmktX09jazNkdnhGTzdEWXVrc2hKenlTRjZDNlZ5WFM4THdTMGJkUVpudWllcDRJLW9qRUJCTDF1QVRfTjh2b3VZMHJSV0FPbHA0Y3VsZHhHWGJ2NnhxOThyQkFmVjZNZmJaWkotRTNBOVZTUmYySk14U3gxT1ZrWlJjcHVpTWt5RnhDME5pWW5GTEl3RGpOUlFUYWF0WlRTLXBwUFprRmV6V1o?oc=5",
+          "source": "Stockhead",
+          "pubDate": "Fri, 11 Dec 2026 05:50:43 GMT",
+          "via": "takeover"
+        }
+      ],
+      "latestPubDate": "2026-12-11T05:50:43.000Z",
+      "score": 35,
+      "reasons": [
+        "Takeover / scheme (+28)",
+        "Australian signal 1/3 (+3)",
+        "recent (8d ago, +4)"
+      ]
+    },
+    {
+      "id": "hl:motio asx mxo updates shareholders on permitted dividend as scheme",
+      "company": null,
+      "counterparty": null,
+      "type": "takeover",
+      "tags": [
+        "takeover"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "Motio (ASX: MXO) Updates Shareholders on Permitted Dividend as Scheme of Arrangement Progresses Motio (ASX: MXO) Updates Shareholders on Permitted Dividend as Scheme of Arrangement Progresses Kalkine",
+      "firstSeen": "2026-12-11T09:49:46.720Z",
+      "articles": [
+        {
+          "title": "Motio (ASX: MXO) Updates Shareholders on Permitted Dividend as Scheme of Arrangement Progresses",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYjBiLXVPZi1LMVptOUU2b0daQ3VUSFRGSEtnOGZQZlFQVkhXQU04OFVUZUNNRmxmeC1Fd3JwUE5PdUR5QWhjTUlYSkVlUDJuZ2VHTS1SZzJ2UlZSdGVVZ3lMQVlIRy1VQVJXNXdyMk1MeVlRUk8yYk0xOGY5cndHYXR0OUdPZzVPRURudS0xelVaLTZqa2laU1ZpamlycjJWU2htVWdGck5lVWhWS2tEQTNLd0gtMGU3YTgtQ3d4dHpEY1dxWEJGa2Vremw3QQ?oc=5",
+          "source": "Kalkine",
+          "pubDate": "Fri, 11 Dec 2026 02:08:00 GMT",
+          "via": "takeover"
+        }
+      ],
+      "latestPubDate": "2026-12-11T02:08:00.000Z",
+      "score": 35,
+      "reasons": [
+        "Takeover / scheme (+28)",
+        "Australian signal 1/3 (+3)",
+        "recent (8d ago, +4)"
+      ]
+    },
+    {
+      "id": "hl:fleetpartners group asx fpr nz regulatory clearance scheme of arrangement",
+      "company": null,
+      "counterparty": null,
+      "type": "takeover",
+      "tags": [
+        "takeover"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "FleetPartners Group (ASX: FPR) NZ Regulatory Clearance: Scheme of Arrangement Update FleetPartners Group (ASX: FPR) NZ Regulatory Clearance: Scheme of Arrangement Update Kalkine",
+      "firstSeen": "2026-12-11T09:49:46.720Z",
+      "articles": [
+        {
+          "title": "FleetPartners Group (ASX: FPR) NZ Regulatory Clearance: Scheme of Arrangement Update",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZUE1WndOSzJHVU9XM0I5NktHTVczeGM3YmNYOUVkUW1GNnYzV21NbnJKUkdPdTRJT0EwMWg5Z05adll0djI1amRON2lBb25GbEVpSC1tVWhBUnA0WFJvdWt5TGFoeUZNVnNGN2sybGs3c3NUSU9ycGZoaEJXTnZNQlk0LXlFMkxwaW1yOFVYZEZiRXpRZ1AwSjVLbW9VdDVkX3Z0ajRyOWx5bFlpUjlFR3l4WjFuNWs5NXc?oc=5",
+          "source": "Kalkine",
+          "pubDate": "Fri, 11 Dec 2026 02:07:00 GMT",
+          "via": "takeover"
+        }
+      ],
+      "latestPubDate": "2026-12-11T02:07:00.000Z",
+      "score": 35,
+      "reasons": [
+        "Takeover / scheme (+28)",
+        "Australian signal 1/3 (+3)",
+        "recent (8d ago, +4)"
+      ]
+    },
+    {
+      "id": "hl:what is next for ingenia communities group asx ina as",
+      "company": null,
+      "counterparty": null,
+      "type": "takeover",
+      "tags": [
+        "takeover"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "What Is Next for Ingenia Communities Group (ASX:INA) as AVID Holds Off on a Binding Offer? What Is Next for Ingenia Communities Group (ASX:INA) as AVID Holds Off on a Binding Offer? Kalkine",
+      "firstSeen": "2026-12-11T09:49:46.720Z",
+      "articles": [
+        {
+          "title": "What Is Next for Ingenia Communities Group (ASX:INA) as AVID Holds Off on a Binding Offer?",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMng0U1B4QnpJajVmdC1iSmo3TTY3eUZhTFM3allTTU1sV1dZSElpWVl6X29ZOEJjMlhyeHZZLTZQZUFWcVdWbGg5TzFtQmtWeGtSN3dpRFVvSUYzQS1xTmpOWG5rZ1J3OHBGOVc1cmV2UC1YcHFLUEN1Ym9sazlIVkQzeGw1bUF3WGVDMzhHd3BaeVNvWjRGQldpQmRnMG1xbFlISkw1Nngtbk5NUkc0WlBKcGhpZW4xbjdUU2d5S3RPa2pB?oc=5",
+          "source": "Kalkine",
+          "pubDate": "Fri, 11 Dec 2026 01:35:00 GMT",
+          "via": "takeover"
+        }
+      ],
+      "latestPubDate": "2026-12-11T01:35:00.000Z",
+      "score": 35,
+      "reasons": [
+        "Takeover / scheme (+28)",
+        "Australian signal 1/3 (+3)",
+        "recent (8d ago, +4)"
+      ]
+    },
+    {
       "id": "hl:first au limited asx fau extends takeover offer for javelin",
       "company": null,
       "counterparty": null,
@@ -7534,7 +7733,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (8d ago, +4)"
+        "recent (9d ago, +4)"
       ]
     },
     {
@@ -7566,7 +7765,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (8d ago, +4)"
+        "recent (9d ago, +4)"
       ]
     },
     {
@@ -7598,7 +7797,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (9d ago, +4)"
+        "recent (10d ago, +4)"
       ]
     },
     {
@@ -7630,7 +7829,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (9d ago, +4)"
+        "recent (10d ago, +4)"
       ]
     },
     {
@@ -7662,7 +7861,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (9d ago, +4)"
+        "recent (10d ago, +4)"
       ]
     },
     {
@@ -7694,7 +7893,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (10d ago, +4)"
+        "recent (11d ago, +4)"
       ]
     },
     {
@@ -7726,7 +7925,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (10d ago, +4)"
+        "recent (11d ago, +4)"
       ]
     },
     {
@@ -7758,7 +7957,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (10d ago, +4)"
+        "recent (11d ago, +4)"
       ]
     },
     {
@@ -7790,7 +7989,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (11d ago, +4)"
+        "recent (12d ago, +4)"
       ]
     },
     {
@@ -7822,7 +8021,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (13d ago, +4)"
+        "recent (14d ago, +4)"
       ]
     },
     {
@@ -7854,7 +8053,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (13d ago, +4)"
+        "recent (14d ago, +4)"
       ]
     },
     {
@@ -7886,7 +8085,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (14d ago, +4)"
+        "recent (15d ago, +4)"
       ]
     },
     {
@@ -7918,7 +8117,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (14d ago, +4)"
+        "recent (15d ago, +4)"
       ]
     },
     {
@@ -7950,7 +8149,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (14d ago, +4)"
+        "recent (15d ago, +4)"
       ]
     },
     {
@@ -7982,7 +8181,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (14d ago, +4)"
+        "recent (15d ago, +4)"
       ]
     },
     {
@@ -8014,7 +8213,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (15d ago, +4)"
+        "recent (16d ago, +4)"
       ]
     },
     {
@@ -8046,7 +8245,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (15d ago, +4)"
+        "recent (16d ago, +4)"
       ]
     },
     {
@@ -8078,7 +8277,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (15d ago, +4)"
+        "recent (16d ago, +4)"
       ]
     },
     {
@@ -8110,7 +8309,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (15d ago, +4)"
+        "recent (16d ago, +4)"
       ]
     },
     {
@@ -8142,7 +8341,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (17d ago, +4)"
+        "recent (18d ago, +4)"
       ]
     },
     {
@@ -8174,7 +8373,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (17d ago, +4)"
+        "recent (18d ago, +4)"
       ]
     },
     {
@@ -8207,7 +8406,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (17d ago, +4)"
+        "recent (18d ago, +4)"
       ]
     },
     {
@@ -8239,7 +8438,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (17d ago, +4)"
+        "recent (18d ago, +4)"
       ]
     },
     {
@@ -8271,7 +8470,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (18d ago, +4)"
+        "recent (19d ago, +4)"
       ]
     },
     {
@@ -8303,7 +8502,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (18d ago, +4)"
+        "recent (19d ago, +4)"
       ]
     },
     {
@@ -8335,7 +8534,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (18d ago, +4)"
+        "recent (19d ago, +4)"
       ]
     },
     {
@@ -8367,7 +8566,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (18d ago, +4)"
+        "recent (19d ago, +4)"
       ]
     },
     {
@@ -8399,7 +8598,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (20d ago, +4)"
+        "recent (21d ago, +4)"
       ]
     },
     {
@@ -8431,7 +8630,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (21d ago, +4)"
+        "recent (22d ago, +4)"
       ]
     },
     {
@@ -8463,7 +8662,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (21d ago, +4)"
+        "recent (22d ago, +4)"
       ]
     },
     {
@@ -8496,7 +8695,7 @@
         "Funding round (+14)",
         "~A$111.2m deal (+10)",
         "Australian signal 2/3 (+7)",
-        "recent (21d ago, +4)"
+        "recent (22d ago, +4)"
       ]
     },
     {
@@ -8528,7 +8727,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (21d ago, +4)"
+        "recent (22d ago, +4)"
       ]
     },
     {
@@ -8560,7 +8759,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (21d ago, +4)"
+        "recent (22d ago, +4)"
       ]
     },
     {
@@ -8592,7 +8791,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (22d ago, +4)"
+        "recent (23d ago, +4)"
       ]
     },
     {
@@ -8624,7 +8823,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (22d ago, +4)"
+        "recent (23d ago, +4)"
       ]
     },
     {
@@ -8658,7 +8857,7 @@
         "~A$40m deal (+8)",
         "late-stage round (+6)",
         "Australian signal 1/3 (+3)",
-        "recent (23d ago, +4)"
+        "recent (24d ago, +4)"
       ]
     },
     {
@@ -8690,7 +8889,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (23d ago, +4)"
+        "recent (24d ago, +4)"
       ]
     },
     {
@@ -8722,7 +8921,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (23d ago, +4)"
+        "recent (24d ago, +4)"
       ]
     },
     {
@@ -8754,7 +8953,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (23d ago, +4)"
+        "recent (24d ago, +4)"
       ]
     },
     {
@@ -8786,7 +8985,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (23d ago, +4)"
+        "recent (24d ago, +4)"
       ]
     },
     {
@@ -8818,7 +9017,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (24d ago, +4)"
+        "recent (25d ago, +4)"
       ]
     },
     {
@@ -8850,7 +9049,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (24d ago, +4)"
+        "recent (25d ago, +4)"
       ]
     },
     {
@@ -8884,7 +9083,7 @@
         "~A$60m deal (+8)",
         "late-stage round (+6)",
         "Australian signal 1/3 (+3)",
-        "recent (24d ago, +4)"
+        "recent (25d ago, +4)"
       ]
     },
     {
@@ -8916,7 +9115,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (25d ago, +4)"
+        "recent (26d ago, +4)"
       ]
     },
     {
@@ -8948,7 +9147,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (28d ago, +4)"
+        "recent (29d ago, +4)"
       ]
     },
     {
@@ -8980,7 +9179,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (28d ago, +4)"
+        "recent (29d ago, +4)"
       ]
     },
     {
@@ -9012,7 +9211,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (28d ago, +4)"
+        "recent (29d ago, +4)"
       ]
     },
     {
@@ -9044,7 +9243,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (29d ago, +4)"
+        "recent (30d ago, +4)"
       ]
     },
     {
@@ -9076,7 +9275,7 @@
       "reasons": [
         "IPO / listing (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (29d ago, +4)"
+        "recent (30d ago, +4)"
       ]
     },
     {
@@ -9108,7 +9307,7 @@
       "reasons": [
         "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
-        "recent (29d ago, +4)"
+        "recent (30d ago, +4)"
       ]
     },
     {
@@ -9139,134 +9338,6 @@
       "score": 35,
       "reasons": [
         "IPO / listing (+28)",
-        "Australian signal 1/3 (+3)",
-        "recent (29d ago, +4)"
-      ]
-    },
-    {
-      "id": "hl:anthropic ant pricing largest ipo in history what to expect",
-      "company": null,
-      "counterparty": null,
-      "type": "ipo",
-      "tags": [
-        "ipo"
-      ],
-      "amountAudM": null,
-      "amountText": null,
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 1,
-      "text": "Anthropic (ANT) Pricing Largest IPO in History: What To Expect Anthropic (ANT) Pricing Largest IPO in History: What To Expect TheBull.com.au",
-      "firstSeen": "2026-11-23T00:24:23.983Z",
-      "articles": [
-        {
-          "title": "Anthropic (ANT) Pricing Largest IPO in History: What To Expect",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdDRLNHd0dDZ0TkRyUTZFTzhNNHVPWDlJc1NmZG5RTGh5M2JJallPX1UxQjJ0RnFIVHZ0dGczdDZaRkRaTXlYbjRudW5ySDNhMkpQYzhWVm9sV2VER09PSGFuU21DRjFCUE1qcTBySFBqMEE3WGJPT3g4SnZ0ZURuSmkySVdrUnR5Z2doZ2JpZTJCRThWd3c?oc=5",
-          "source": "TheBull.com.au",
-          "pubDate": "Wed, 18 Nov 2026 11:13:50 GMT",
-          "via": "ipo"
-        }
-      ],
-      "latestPubDate": "2026-11-18T11:13:50.000Z",
-      "score": 35,
-      "reasons": [
-        "IPO / listing (+28)",
-        "Australian signal 1/3 (+3)",
-        "recent (29d ago, +4)"
-      ]
-    },
-    {
-      "id": "hl:nuix takeover offer caps off a wild six year rollercoaster",
-      "company": null,
-      "counterparty": null,
-      "type": "takeover",
-      "tags": [
-        "takeover"
-      ],
-      "amountAudM": null,
-      "amountText": null,
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 1,
-      "text": "Nuix takeover offer caps off a wild six-year rollercoaster ride Nuix takeover offer caps off a wild six-year rollercoaster ride AFR",
-      "firstSeen": "2026-11-19T01:20:51.225Z",
-      "articles": [
-        {
-          "title": "Nuix takeover offer caps off a wild six-year rollercoaster ride",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSTI5Y1ZKMVN3al9ZNHdQQURZTGNoX2VyLUIwRFgtZzNQcFdjZzFOVk9LUUdRSzhKdURmeU5nYTU0cVJCZmtpV0o4bXgtenJYNFNZbXZWcW1hV0tzcGczRXFPNWExYWJtbDlUNnZDUHBhd1k2UlNZS0VlQnRlc3NaVk9mZ094NGdYNlNoc3JWTEZQLVNOZUVDblM3cW5meW5NRV9mRGZtZC14S2JteUZqcw?oc=5",
-          "source": "AFR",
-          "pubDate": "Wed, 18 Nov 2026 06:48:00 GMT",
-          "via": "takeover"
-        }
-      ],
-      "latestPubDate": "2026-11-18T06:48:00.000Z",
-      "score": 35,
-      "reasons": [
-        "Takeover / scheme (+28)",
-        "Australian signal 1/3 (+3)",
-        "recent (30d ago, +4)"
-      ]
-    },
-    {
-      "id": "hl:david jones to slash 1500 jobs nuix soars on takeover",
-      "company": null,
-      "counterparty": null,
-      "type": "takeover",
-      "tags": [
-        "takeover"
-      ],
-      "amountAudM": null,
-      "amountText": null,
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 1,
-      "text": "David Jones to slash 1500 jobs; Nuix soars on takeover bid; Nvidia’s partners are on notice David Jones to slash 1500 jobs; Nuix soars on takeover bid; Nvidia’s partners are on notice AFR",
-      "firstSeen": "2026-11-23T11:29:33.522Z",
-      "articles": [
-        {
-          "title": "David Jones to slash 1500 jobs; Nuix soars on takeover bid; Nvidia’s partners are on notice",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPOThiUnEwb2RmeXJOQVpjOTZSZkV4SGRYZGZWVWpOMkhycjB4R1JzaGF1LURaeGM4c2FLUndJblFRWlZuRXlSRjFIXy1UYTF3OEI5YmkwWG8yVzF0WFFNRHdmMnlJR1FweDNveEotVjNQa0ptOUFKR0xWVV9FbnR1ZXJBUFpkUU8xUDJfRHBRRE9FZy1XdzBfMVNsaW9DbmQzQURudXBaNVg3d3dTbFhTalJRS2FvTmtUYmkxUkFtdlhVTTlHUWN4LS1XUWw2RUtKNGc3bkVIY011SlVEbnNyMlln?oc=5",
-          "source": "AFR",
-          "pubDate": "Wed, 18 Nov 2026 00:58:00 GMT",
-          "via": "takeover"
-        }
-      ],
-      "latestPubDate": "2026-11-18T00:58:00.000Z",
-      "score": 35,
-      "reasons": [
-        "Takeover / scheme (+28)",
-        "Australian signal 1/3 (+3)",
-        "recent (30d ago, +4)"
-      ]
-    },
-    {
-      "id": "hl:nuix limited asx nxl gets a 2 75 takeover bid",
-      "company": null,
-      "counterparty": null,
-      "type": "takeover",
-      "tags": [
-        "takeover"
-      ],
-      "amountAudM": null,
-      "amountText": null,
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 1,
-      "text": "Nuix Limited (ASX:NXL) Gets A$2.75 Takeover Bid at a 73% Premium Nuix Limited (ASX:NXL) Gets A$2.75 Takeover Bid at a 73% Premium Stocks Down Under",
-      "firstSeen": "2026-11-18T01:46:18.390Z",
-      "articles": [
-        {
-          "title": "Nuix Limited (ASX:NXL) Gets A$2.75 Takeover Bid at a 73% Premium",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sa2tHeGw3T0V1QXNVbTBNVUpiZHVoUUZGOU9JWEg1Y3ZIdzNMMnpmLWVUTjNOTnlTV1g5TzYwQnVpMGx5dVJuazBCemxJbXd5U19MNmVGdDlqMjFULVBUYzgyYmtEM3M?oc=5",
-          "source": "Stocks Down Under",
-          "pubDate": "Tue, 17 Nov 2026 23:24:11 GMT",
-          "via": "takeover"
-        }
-      ],
-      "latestPubDate": "2026-11-17T23:24:11.000Z",
-      "score": 35,
-      "reasons": [
-        "Takeover / scheme (+28)",
         "Australian signal 1/3 (+3)",
         "recent (30d ago, +4)"
       ]
@@ -9611,7 +9682,7 @@
         "Funding round (+14)",
         "~A$10.5m deal (+5)",
         "Australian signal 2/3 (+7)",
-        "recent (1d ago, +8)"
+        "recent (2d ago, +8)"
       ]
     },
     {
@@ -9644,7 +9715,7 @@
         "Funding round (+14)",
         "~A$600m deal (+13)",
         "Australian signal 1/3 (+3)",
-        "recent (12d ago, +4)"
+        "recent (13d ago, +4)"
       ]
     },
     {
@@ -9677,7 +9748,7 @@
         "Funding round (+14)",
         "~A$9300m deal (+13)",
         "Australian signal 1/3 (+3)",
-        "recent (15d ago, +4)"
+        "recent (16d ago, +4)"
       ]
     },
     {
@@ -9710,40 +9781,7 @@
         "Funding round (+14)",
         "~A$60m deal (+8)",
         "Australian signal 2/3 (+7)",
-        "recent (24d ago, +4)"
-      ]
-    },
-    {
-      "id": "co:larvotto",
-      "company": "Larvotto",
-      "counterparty": null,
-      "type": "funding",
-      "tags": [
-        "funding"
-      ],
-      "amountAudM": 46.5,
-      "amountText": "US$30M",
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 2,
-      "text": "Larvotto bags US$30M prepayment to fuel NSW gold-antimony ramp-up Larvotto bags US$30M prepayment to fuel NSW gold-antimony ramp-up Business News",
-      "firstSeen": "2026-11-19T01:20:51.225Z",
-      "articles": [
-        {
-          "title": "Larvotto bags US$30M prepayment to fuel NSW gold-antimony ramp-up",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX25XcVhkNWFhUEZuS0tnNWtJMFkyeXJzTVNlbllzcUcyUnVwbmVSa0xiTFh1Z1dzWVN6bXNhdXZGTTVwel9kdlhHc0JLY1Y0RVE3b1J2c2V3eW01NXQ1b0lHbEZyVHpZZEJWd3BhM1FNVHJQakZwU2k1cGxEQVlXU3BRUWhMSEVvZ3RDZ1J4dzNyelQySUdWQjlqTGk5SnVCNTA0Um5oUWI?oc=5",
-          "source": "Business News",
-          "pubDate": "Wed, 18 Nov 2026 05:46:31 GMT",
-          "via": "site-businessnews"
-        }
-      ],
-      "latestPubDate": "2026-11-18T05:46:31.000Z",
-      "score": 33,
-      "reasons": [
-        "Funding round (+14)",
-        "~A$46.5m deal (+8)",
-        "Australian signal 2/3 (+7)",
-        "recent (30d ago, +4)"
+        "recent (25d ago, +4)"
       ]
     },
     {
@@ -9808,7 +9846,7 @@
       "reasons": [
         "Funding round (+14)",
         "Australian signal 3/3 (+10)",
-        "recent (2d ago, +8)"
+        "recent (3d ago, +8)"
       ]
     },
     {
@@ -9914,7 +9952,7 @@
         "Funding round (+14)",
         "~A$232.7m deal (+10)",
         "Australian signal 1/3 (+3)",
-        "recent (14d ago, +4)"
+        "recent (15d ago, +4)"
       ]
     },
     {
@@ -9947,7 +9985,7 @@
         "Funding round (+14)",
         "~A$232.7m deal (+10)",
         "Australian signal 1/3 (+3)",
-        "recent (14d ago, +4)"
+        "recent (15d ago, +4)"
       ]
     },
     {
@@ -9980,7 +10018,7 @@
         "Funding round (+14)",
         "~A$111.2m deal (+10)",
         "Australian signal 1/3 (+3)",
-        "recent (18d ago, +4)"
+        "recent (19d ago, +4)"
       ]
     },
     {
@@ -10013,7 +10051,7 @@
         "Funding round (+14)",
         "~A$100m deal (+10)",
         "Australian signal 1/3 (+3)",
-        "recent (19d ago, +4)"
+        "recent (20d ago, +4)"
       ]
     },
     {
@@ -10046,7 +10084,7 @@
         "Funding round (+14)",
         "~A$111.2m deal (+10)",
         "Australian signal 1/3 (+3)",
-        "recent (22d ago, +4)"
+        "recent (23d ago, +4)"
       ]
     },
     {
@@ -10079,7 +10117,131 @@
         "Funding round (+14)",
         "~A$240m deal (+10)",
         "Australian signal 1/3 (+3)",
-        "recent (23d ago, +4)"
+        "recent (24d ago, +4)"
+      ]
+    },
+    {
+      "id": "hl:anthropic ant pricing largest ipo in history what to expect",
+      "company": null,
+      "counterparty": null,
+      "type": "ipo",
+      "tags": [
+        "ipo"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "Anthropic (ANT) Pricing Largest IPO in History: What To Expect Anthropic (ANT) Pricing Largest IPO in History: What To Expect TheBull.com.au",
+      "firstSeen": "2026-11-23T00:24:23.983Z",
+      "articles": [
+        {
+          "title": "Anthropic (ANT) Pricing Largest IPO in History: What To Expect",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdDRLNHd0dDZ0TkRyUTZFTzhNNHVPWDlJc1NmZG5RTGh5M2JJallPX1UxQjJ0RnFIVHZ0dGczdDZaRkRaTXlYbjRudW5ySDNhMkpQYzhWVm9sV2VER09PSGFuU21DRjFCUE1qcTBySFBqMEE3WGJPT3g4SnZ0ZURuSmkySVdrUnR5Z2doZ2JpZTJCRThWd3c?oc=5",
+          "source": "TheBull.com.au",
+          "pubDate": "Wed, 18 Nov 2026 11:13:50 GMT",
+          "via": "ipo"
+        }
+      ],
+      "latestPubDate": "2026-11-18T11:13:50.000Z",
+      "score": 31,
+      "reasons": [
+        "IPO / listing (+28)",
+        "Australian signal 1/3 (+3)"
+      ]
+    },
+    {
+      "id": "hl:nuix takeover offer caps off a wild six year rollercoaster",
+      "company": null,
+      "counterparty": null,
+      "type": "takeover",
+      "tags": [
+        "takeover"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "Nuix takeover offer caps off a wild six-year rollercoaster ride Nuix takeover offer caps off a wild six-year rollercoaster ride AFR",
+      "firstSeen": "2026-11-19T01:20:51.225Z",
+      "articles": [
+        {
+          "title": "Nuix takeover offer caps off a wild six-year rollercoaster ride",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSTI5Y1ZKMVN3al9ZNHdQQURZTGNoX2VyLUIwRFgtZzNQcFdjZzFOVk9LUUdRSzhKdURmeU5nYTU0cVJCZmtpV0o4bXgtenJYNFNZbXZWcW1hV0tzcGczRXFPNWExYWJtbDlUNnZDUHBhd1k2UlNZS0VlQnRlc3NaVk9mZ094NGdYNlNoc3JWTEZQLVNOZUVDblM3cW5meW5NRV9mRGZtZC14S2JteUZqcw?oc=5",
+          "source": "AFR",
+          "pubDate": "Wed, 18 Nov 2026 06:48:00 GMT",
+          "via": "takeover"
+        }
+      ],
+      "latestPubDate": "2026-11-18T06:48:00.000Z",
+      "score": 31,
+      "reasons": [
+        "Takeover / scheme (+28)",
+        "Australian signal 1/3 (+3)"
+      ]
+    },
+    {
+      "id": "hl:david jones to slash 1500 jobs nuix soars on takeover",
+      "company": null,
+      "counterparty": null,
+      "type": "takeover",
+      "tags": [
+        "takeover"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "David Jones to slash 1500 jobs; Nuix soars on takeover bid; Nvidia’s partners are on notice David Jones to slash 1500 jobs; Nuix soars on takeover bid; Nvidia’s partners are on notice AFR",
+      "firstSeen": "2026-11-23T11:29:33.522Z",
+      "articles": [
+        {
+          "title": "David Jones to slash 1500 jobs; Nuix soars on takeover bid; Nvidia’s partners are on notice",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPOThiUnEwb2RmeXJOQVpjOTZSZkV4SGRYZGZWVWpOMkhycjB4R1JzaGF1LURaeGM4c2FLUndJblFRWlZuRXlSRjFIXy1UYTF3OEI5YmkwWG8yVzF0WFFNRHdmMnlJR1FweDNveEotVjNQa0ptOUFKR0xWVV9FbnR1ZXJBUFpkUU8xUDJfRHBRRE9FZy1XdzBfMVNsaW9DbmQzQURudXBaNVg3d3dTbFhTalJRS2FvTmtUYmkxUkFtdlhVTTlHUWN4LS1XUWw2RUtKNGc3bkVIY011SlVEbnNyMlln?oc=5",
+          "source": "AFR",
+          "pubDate": "Wed, 18 Nov 2026 00:58:00 GMT",
+          "via": "takeover"
+        }
+      ],
+      "latestPubDate": "2026-11-18T00:58:00.000Z",
+      "score": 31,
+      "reasons": [
+        "Takeover / scheme (+28)",
+        "Australian signal 1/3 (+3)"
+      ]
+    },
+    {
+      "id": "hl:nuix limited asx nxl gets a 2 75 takeover bid",
+      "company": null,
+      "counterparty": null,
+      "type": "takeover",
+      "tags": [
+        "takeover"
+      ],
+      "amountAudM": null,
+      "amountText": null,
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "Nuix Limited (ASX:NXL) Gets A$2.75 Takeover Bid at a 73% Premium Nuix Limited (ASX:NXL) Gets A$2.75 Takeover Bid at a 73% Premium Stocks Down Under",
+      "firstSeen": "2026-11-18T01:46:18.390Z",
+      "articles": [
+        {
+          "title": "Nuix Limited (ASX:NXL) Gets A$2.75 Takeover Bid at a 73% Premium",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sa2tHeGw3T0V1QXNVbTBNVUpiZHVoUUZGOU9JWEg1Y3ZIdzNMMnpmLWVUTjNOTnlTV1g5TzYwQnVpMGx5dVJuazBCemxJbXd5U19MNmVGdDlqMjFULVBUYzgyYmtEM3M?oc=5",
+          "source": "Stocks Down Under",
+          "pubDate": "Tue, 17 Nov 2026 23:24:11 GMT",
+          "via": "takeover"
+        }
+      ],
+      "latestPubDate": "2026-11-17T23:24:11.000Z",
+      "score": 31,
+      "reasons": [
+        "Takeover / scheme (+28)",
+        "Australian signal 1/3 (+3)"
       ]
     },
     {
@@ -11636,6 +11798,39 @@
       ]
     },
     {
+      "id": "hl:five australian startups raised about 16 3 million",
+      "company": null,
+      "counterparty": null,
+      "type": "funding",
+      "tags": [
+        "funding"
+      ],
+      "amountAudM": 16.3,
+      "amountText": "$16.3 million",
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "Five Australian startups raised about $16.3 million Five Australian startups raised about $16.3 million Dynamic Business",
+      "firstSeen": "2026-12-18T22:58:20.932Z",
+      "articles": [
+        {
+          "title": "Five Australian startups raised about $16.3 million",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOODdaVi1jWVAxTk5GNVlFbkRaMjF2VlNaUHVXYXNIbzVuMVkzU2tvd1NIcHNDUkZhVGM1LThqdllzUVlROHdWN05Ya2lVX0EtdHZNZGZQV2FNZC1paFhPY3djdW01ZF8wQmN3NVZMcFBpZGszbkhKRG9hRFBudllNQmpQYWI1WGZ0YlhxR3RBYUJLZnBXSTEyS21YVUNEZmdCODVn?oc=5",
+          "source": "Dynamic Business",
+          "pubDate": "Fri, 18 Dec 2026 04:00:47 GMT",
+          "via": "funding-late"
+        }
+      ],
+      "latestPubDate": "2026-12-18T04:00:47.000Z",
+      "score": 30,
+      "reasons": [
+        "Funding round (+14)",
+        "~A$16.3m deal (+5)",
+        "Australian signal 1/3 (+3)",
+        "recent (1d ago, +8)"
+      ]
+    },
+    {
       "id": "co:cheque in 4",
       "company": "Cheque-in: 4",
       "counterparty": null,
@@ -11665,7 +11860,40 @@
         "Funding round (+14)",
         "~A$14.3m deal (+5)",
         "Australian signal 1/3 (+3)",
-        "recent (6d ago, +8)"
+        "recent (7d ago, +8)"
+      ]
+    },
+    {
+      "id": "hl:social impact startup on the houses valuation hits 20 5m",
+      "company": null,
+      "counterparty": null,
+      "type": "funding",
+      "tags": [
+        "funding"
+      ],
+      "amountAudM": 20.5,
+      "amountText": "$20.5m",
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 2,
+      "text": "Social impact startup On The House's valuation hits $20.5m after closing $5.5m Series A Social impact startup On The House's valuation hits $20.5m after closing $5.5m Series A Business News Australia",
+      "firstSeen": "2026-12-18T22:58:20.932Z",
+      "articles": [
+        {
+          "title": "Social impact startup On The House's valuation hits $20.5m after closing $5.5m Series A",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTTBtczBCYUVMYVlWNlRqa0M1c1lBSVBHdTVRdjA4VWZiNURJdlBBclZFX0RYc2labkRfMzR2M3R0WXdEa2dQTTRYYklHWlFQbTJnRHVURG1tY0RmQ2NRZDFpdnh4c096UFR0WTZvQjBWV2RrU0hoN1FCM2EydjdfQ1F1S3dtUUt6dUdPRDY0VTBaem1DQU5Td3NQam9mS3ZwbTJzZjg3aEFIOVUzMlVMZ0g3N2RDaG9xbkRNM0I5dk1WNzluOE1jR25ud1RpUdIB2gFBVV95cUxOaVVFWUVWOWp3ZG80QllPVV9reHFMOHlxM2RfUFZEV0VkY3d0WWhTTkhCME1xb3ZPYVc2VEIyNVFFYjh0Ql9sNmdyTlMwS0wtYkVCUVc4M2tkZ251cmFpTmZBUGJ1NjZTVVEySlBfcXhMUkRKNklPVFMtV3R0eU9MQUJ3ZGo5MUdyZlFBdEpQWmxua1JuVVBnaFJiSmNoczV3WUc5WUpKZHJUU0tqUks3XzhmcjRjdURXZlVxRWtHUUI3YU1rYlRLVmIwSjRkdVVTVGxkZjBCN3cxQQ?oc=5",
+          "source": "Business News Australia",
+          "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
+          "via": "funding-any"
+        }
+      ],
+      "latestPubDate": "2026-11-25T08:00:00.000Z",
+      "score": 30,
+      "reasons": [
+        "Funding round (+14)",
+        "~A$20.5m deal (+5)",
+        "Australian signal 2/3 (+7)",
+        "recent (24d ago, +4)"
       ]
     },
     {
@@ -11705,48 +11933,7 @@
         "Funding round (+14)",
         "~A$5m deal (+3)",
         "Australian signal 2/3 (+7)",
-        "recent (25d ago, +4)",
-        "2 articles (+2)"
-      ]
-    },
-    {
-      "id": "co:celosia therapeutics",
-      "company": "Celosia Therapeutics",
-      "counterparty": null,
-      "type": "funding",
-      "tags": [
-        "funding"
-      ],
-      "amountAudM": 7,
-      "amountText": "$7m",
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 2,
-      "text": "MND biotech Celosia Therapeutics bags $2 million as six startups score NSW govt commercialisation grants MND biotech Celosia Therapeutics bags $2 million as six startups score NSW govt commercialisation grants Startup Daily MND biotech Celosia Therapeutics bags $2 million as six startups score NSW govt commercialisation grants Six NSW startups shared in $7m from the NSW government's new tech commercialisation fund.",
-      "firstSeen": "2026-11-19T01:20:51.225Z",
-      "articles": [
-        {
-          "title": "MND biotech Celosia Therapeutics bags $2 million as six startups score NSW govt commercialisation grants",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbXBNZHNWalE2eVBaaXFjYzVNNEZOT2lfYncwNWJnODR2d05mTktYVlJVb0dWWkRrZVVJTDhBV2lrUS13NHczemxURnlMR195aENxcEVUdWtNdDlid2lGQVE4SGE3eUs1T3JDNGJTbEZCOEh4LTBaN0hnMlRrSVFtemVYUGl5ZEM3YzN0azA4MWV3WGdteVVhOWtMOVBYaTZZZ24ydzlJZ1RCQ2ozc3ZTdWMzc0FsZF9wYTgybl9DcHdlZGNYTGNLbzlPMGRwVEZyUWFMSHI5bjM0VU9JczJjQg?oc=5",
-          "source": "Startup Daily",
-          "pubDate": "Wed, 18 Nov 2026 05:04:08 GMT",
-          "via": "site-startupdaily"
-        },
-        {
-          "title": "MND biotech Celosia Therapeutics bags $2 million as six startups score NSW govt commercialisation grants",
-          "link": "https://www.startupdaily.net/topic/funding/mnd-biotech-celosia-therapeutics-bags-2-million-as-six-startups-score-nsw-govt-commercialisation-grants/",
-          "source": "Startup Daily",
-          "pubDate": "Wed, 18 Nov 2026 05:04:08 +0000",
-          "via": "startupdaily"
-        }
-      ],
-      "latestPubDate": "2026-11-18T05:04:08.000Z",
-      "score": 30,
-      "reasons": [
-        "Funding round (+14)",
-        "~A$7m deal (+3)",
-        "Australian signal 2/3 (+7)",
-        "recent (30d ago, +4)",
+        "recent (26d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -11780,7 +11967,7 @@
         "Funding round (+14)",
         "~A$62m deal (+8)",
         "Australian signal 1/3 (+3)",
-        "recent (8d ago, +4)"
+        "recent (9d ago, +4)"
       ]
     },
     {
@@ -11813,7 +12000,72 @@
         "Funding round (+14)",
         "~A$62m deal (+8)",
         "Australian signal 1/3 (+3)",
-        "recent (16d ago, +4)"
+        "recent (17d ago, +4)"
+      ]
+    },
+    {
+      "id": "co:larvotto",
+      "company": "Larvotto",
+      "counterparty": null,
+      "type": "funding",
+      "tags": [
+        "funding"
+      ],
+      "amountAudM": 46.5,
+      "amountText": "US$30M",
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 2,
+      "text": "Larvotto bags US$30M prepayment to fuel NSW gold-antimony ramp-up Larvotto bags US$30M prepayment to fuel NSW gold-antimony ramp-up Business News",
+      "firstSeen": "2026-11-19T01:20:51.225Z",
+      "articles": [
+        {
+          "title": "Larvotto bags US$30M prepayment to fuel NSW gold-antimony ramp-up",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX25XcVhkNWFhUEZuS0tnNWtJMFkyeXJzTVNlbllzcUcyUnVwbmVSa0xiTFh1Z1dzWVN6bXNhdXZGTTVwel9kdlhHc0JLY1Y0RVE3b1J2c2V3eW01NXQ1b0lHbEZyVHpZZEJWd3BhM1FNVHJQakZwU2k1cGxEQVlXU3BRUWhMSEVvZ3RDZ1J4dzNyelQySUdWQjlqTGk5SnVCNTA0Um5oUWI?oc=5",
+          "source": "Business News",
+          "pubDate": "Wed, 18 Nov 2026 05:46:31 GMT",
+          "via": "site-businessnews"
+        }
+      ],
+      "latestPubDate": "2026-11-18T05:46:31.000Z",
+      "score": 29,
+      "reasons": [
+        "Funding round (+14)",
+        "~A$46.5m deal (+8)",
+        "Australian signal 2/3 (+7)"
+      ]
+    },
+    {
+      "id": "co:clean slate clinic",
+      "company": "Clean Slate Clinic",
+      "counterparty": null,
+      "type": "funding",
+      "tags": [
+        "funding"
+      ],
+      "amountAudM": 9.3,
+      "amountText": "$9.3 million",
+      "founderSignal": false,
+      "secondarySignal": false,
+      "auConfidence": 1,
+      "text": "Alcohol detox startup Clean Slate Clinic lands $9.3 million Series A Telehealth startup Clean Slate Clinic has raised a $9.3 million a Series A. Existing backer Giant Leap co-led the round, alongside European VC Rubio Impact Ventures and No Brand Holdings,...",
+      "firstSeen": "2026-12-18T22:58:20.932Z",
+      "articles": [
+        {
+          "title": "Alcohol detox startup Clean Slate Clinic lands $9.3 million Series A",
+          "link": "https://www.startupdaily.net/topic/funding/alcohol-detox-startup-clean-slate-clinic-lands-9-3-million-series-a/",
+          "source": "Startup Daily",
+          "pubDate": "Thu, 17 Dec 2026 21:07:00 +0000",
+          "via": "startupdaily"
+        }
+      ],
+      "latestPubDate": "2026-12-17T21:07:00.000Z",
+      "score": 28,
+      "reasons": [
+        "Funding round (+14)",
+        "~A$9.3m deal (+3)",
+        "Australian signal 1/3 (+3)",
+        "recent (1d ago, +8)"
       ]
     },
     {
@@ -11846,7 +12098,7 @@
         "Funding round (+14)",
         "~A$9.3m deal (+3)",
         "Australian signal 1/3 (+3)",
-        "recent (2d ago, +8)"
+        "recent (3d ago, +8)"
       ]
     },
     {
@@ -11878,7 +12130,7 @@
       "reasons": [
         "Funding round (+14)",
         "Australian signal 3/3 (+10)",
-        "recent (18d ago, +4)"
+        "recent (19d ago, +4)"
       ]
     },
     {
@@ -11911,7 +12163,7 @@
         "Funding round (+14)",
         "~A$9.5m deal (+3)",
         "Australian signal 2/3 (+7)",
-        "recent (24d ago, +4)"
+        "recent (25d ago, +4)"
       ]
     },
     {
@@ -11944,7 +12196,7 @@
         "Funding round (+14)",
         "~A$9.5m deal (+3)",
         "Australian signal 2/3 (+7)",
-        "recent (24d ago, +4)"
+        "recent (25d ago, +4)"
       ]
     },
     {
@@ -11984,7 +12236,7 @@
         "Funding round (+14)",
         "~A$16.7m deal (+5)",
         "Australian signal 1/3 (+3)",
-        "recent (28d ago, +4)",
+        "recent (29d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -12064,7 +12316,7 @@
       "reasons": [
         "Funding round (+14)",
         "Australian signal 1/3 (+3)",
-        "recent (2d ago, +8)",
+        "recent (3d ago, +8)",
         "2 articles (+2)"
       ]
     },
@@ -12104,7 +12356,7 @@
       "reasons": [
         "Funding round (+14)",
         "Australian signal 2/3 (+7)",
-        "recent (10d ago, +4)",
+        "recent (11d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -12138,7 +12390,7 @@
         "Funding round (+14)",
         "late-stage round (+6)",
         "Australian signal 1/3 (+3)",
-        "recent (28d ago, +4)"
+        "recent (29d ago, +4)"
       ]
     },
     {
@@ -12177,7 +12429,7 @@
       "reasons": [
         "Funding round (+14)",
         "Australian signal 2/3 (+7)",
-        "recent (28d ago, +4)",
+        "recent (29d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -12347,7 +12599,7 @@
         "Funding round (+14)",
         "~A$20m deal (+5)",
         "Australian signal 1/3 (+3)",
-        "recent (11d ago, +4)"
+        "recent (12d ago, +4)"
       ]
     },
     {
@@ -12387,7 +12639,7 @@
         "Funding round (+14)",
         "~A$7.6m deal (+3)",
         "Australian signal 1/3 (+3)",
-        "recent (11d ago, +4)",
+        "recent (12d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -12421,7 +12673,7 @@
         "Funding round (+14)",
         "~A$15m deal (+5)",
         "Australian signal 1/3 (+3)",
-        "recent (16d ago, +4)"
+        "recent (17d ago, +4)"
       ]
     },
     {
@@ -12454,7 +12706,7 @@
         "Funding round (+14)",
         "~A$20m deal (+5)",
         "Australian signal 1/3 (+3)",
-        "recent (16d ago, +4)"
+        "recent (17d ago, +4)"
       ]
     },
     {
@@ -12494,41 +12746,48 @@
         "Funding round (+14)",
         "~A$5.5m deal (+3)",
         "Australian signal 1/3 (+3)",
-        "recent (23d ago, +4)",
+        "recent (24d ago, +4)",
         "2 articles (+2)"
       ]
     },
     {
-      "id": "co:botsync",
-      "company": "Botsync",
+      "id": "co:celosia therapeutics",
+      "company": "Celosia Therapeutics",
       "counterparty": null,
       "type": "funding",
       "tags": [
         "funding"
       ],
-      "amountAudM": 11,
-      "amountText": "$11 million",
+      "amountAudM": 7,
+      "amountText": "$7m",
       "founderSignal": false,
       "secondarySignal": false,
-      "auConfidence": 1,
-      "text": "Botsync raises $11 million to expand robots to Australia, US. Botsync raises $11 million to expand robots to Australia, US. NewsBytes",
+      "auConfidence": 2,
+      "text": "MND biotech Celosia Therapeutics bags $2 million as six startups score NSW govt commercialisation grants MND biotech Celosia Therapeutics bags $2 million as six startups score NSW govt commercialisation grants Startup Daily MND biotech Celosia Therapeutics bags $2 million as six startups score NSW govt commercialisation grants Six NSW startups shared in $7m from the NSW government's new tech commercialisation fund.",
       "firstSeen": "2026-11-19T01:20:51.225Z",
       "articles": [
         {
-          "title": "Botsync raises $11 million to expand robots to Australia, US.",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORmNQQ0V6UWlEZFJBQkxibklqcUpScFBIbk5WckRoZ3NoSE0xS1BVWnRTVXN3dmI5aFEzMXQtTkMwSVo1NDk5ZWJsYllscE5QcG93MzhIaDQtNUYtS0ZBcXlFY1lKdkVuYXhQUjRsQTBTTlB0dmpUV1JGc0hQWGQwOGVoYUFybGJJRjVFbWQ3SUttbEgwMTV1VDNZcWhFQmt2a25ncHhxTE1NUQ?oc=5",
-          "source": "NewsBytes",
-          "pubDate": "Wed, 18 Nov 2026 09:22:22 GMT",
-          "via": "funding-any"
+          "title": "MND biotech Celosia Therapeutics bags $2 million as six startups score NSW govt commercialisation grants",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbXBNZHNWalE2eVBaaXFjYzVNNEZOT2lfYncwNWJnODR2d05mTktYVlJVb0dWWkRrZVVJTDhBV2lrUS13NHczemxURnlMR195aENxcEVUdWtNdDlid2lGQVE4SGE3eUs1T3JDNGJTbEZCOEh4LTBaN0hnMlRrSVFtemVYUGl5ZEM3YzN0azA4MWV3WGdteVVhOWtMOVBYaTZZZ24ydzlJZ1RCQ2ozc3ZTdWMzc0FsZF9wYTgybl9DcHdlZGNYTGNLbzlPMGRwVEZyUWFMSHI5bjM0VU9JczJjQg?oc=5",
+          "source": "Startup Daily",
+          "pubDate": "Wed, 18 Nov 2026 05:04:08 GMT",
+          "via": "site-startupdaily"
+        },
+        {
+          "title": "MND biotech Celosia Therapeutics bags $2 million as six startups score NSW govt commercialisation grants",
+          "link": "https://www.startupdaily.net/topic/funding/mnd-biotech-celosia-therapeutics-bags-2-million-as-six-startups-score-nsw-govt-commercialisation-grants/",
+          "source": "Startup Daily",
+          "pubDate": "Wed, 18 Nov 2026 05:04:08 +0000",
+          "via": "startupdaily"
         }
       ],
-      "latestPubDate": "2026-11-18T09:22:22.000Z",
+      "latestPubDate": "2026-11-18T05:04:08.000Z",
       "score": 26,
       "reasons": [
         "Funding round (+14)",
-        "~A$11m deal (+5)",
-        "Australian signal 1/3 (+3)",
-        "recent (30d ago, +4)"
+        "~A$7m deal (+3)",
+        "Australian signal 2/3 (+7)",
+        "2 articles (+2)"
       ]
     },
     {
@@ -12640,7 +12899,7 @@
       "reasons": [
         "Funding round (+14)",
         "Australian signal 1/3 (+3)",
-        "recent (2d ago, +8)"
+        "recent (3d ago, +8)"
       ]
     },
     {
@@ -12672,39 +12931,7 @@
       "reasons": [
         "Funding round (+14)",
         "Australian signal 1/3 (+3)",
-        "recent (4d ago, +8)"
-      ]
-    },
-    {
-      "id": "co:konkrd",
-      "company": "Konkrd",
-      "counterparty": null,
-      "type": "funding",
-      "tags": [
-        "funding"
-      ],
-      "amountAudM": 2.9,
-      "amountText": "$2.9m",
-      "founderSignal": false,
-      "secondarySignal": false,
-      "auConfidence": 1,
-      "text": "Melbourne insurtech Konkrd raises $2.9m for AI health insurance broker Melbourne insurtech Konkrd raises $2.9m for AI health insurance broker Insurance Business",
-      "firstSeen": "2026-12-12T10:14:23.679Z",
-      "articles": [
-        {
-          "title": "Melbourne insurtech Konkrd raises $2.9m for AI health insurance broker",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLWhteFhhX3RJZllvVHJlenVsblFibkNwSkJrdjNsSXNfbEFJQ2RwdVRJcmVrUWNwVWx1eWhDZXR4eGlKNXFjWFk3YW9CazZKZE1QRlprWFB4bGRWSi1NLThYanJvalhlNllWQk5DNXdGemxSOWtwRmJuakt2LWNEMk9ZYjRmV3lOR1BQTkZ6OFRENDA1d0N3RTZpT3pDZFNUZG43REJPNmtjTDJ4MFF6SU9SWkNzNUl2aFJpalVvQmhHYUM4S1I1S25iUmUwbTMzU0pn?oc=5",
-          "source": "Insurance Business",
-          "pubDate": "Fri, 11 Dec 2026 12:32:55 GMT",
-          "via": "funding-any"
-        }
-      ],
-      "latestPubDate": "2026-12-11T12:32:55.000Z",
-      "score": 25,
-      "reasons": [
-        "Funding round (+14)",
-        "Australian signal 1/3 (+3)",
-        "recent (6d ago, +8)"
+        "recent (5d ago, +8)"
       ]
     },
     {
@@ -12736,7 +12963,7 @@
       "reasons": [
         "Funding round (+14)",
         "Australian signal 2/3 (+7)",
-        "recent (9d ago, +4)"
+        "recent (10d ago, +4)"
       ]
     },
     {
@@ -12782,7 +13009,7 @@
       "reasons": [
         "Funding round (+14)",
         "Australian signal 1/3 (+3)",
-        "recent (10d ago, +4)",
+        "recent (11d ago, +4)",
         "3 articles (+4)"
       ]
     },
@@ -12829,7 +13056,7 @@
       "reasons": [
         "Funding round (+14)",
         "Australian signal 1/3 (+3)",
-        "recent (23d ago, +4)",
+        "recent (24d ago, +4)",
         "3 articles (+4)"
       ]
     },
