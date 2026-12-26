@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-25T23:30:24.602Z",
+  "generatedAt": "2026-12-26T22:56:03.543Z",
   "lookbackDays": 180,
   "enrichment": "off (no ANTHROPIC_API_KEY secret set)",
   "sources": [
     {
       "id": "w-founder-exit",
       "ok": true,
-      "count": 55
+      "count": 57
     },
     {
       "id": "w-founder-raise",
       "ok": true,
-      "count": 99
+      "count": 97
     },
     {
       "id": "w-founder-ipo",
@@ -21,17 +21,17 @@
     {
       "id": "w-founder-pe",
       "ok": true,
-      "count": 77
+      "count": 75
     },
     {
       "id": "w-site-startupdaily",
       "ok": true,
-      "count": 30
+      "count": 28
     },
     {
       "id": "w-site-smartcompany",
       "ok": true,
-      "count": 22
+      "count": 21
     },
     {
       "id": "w-site-capitalbrief",
@@ -51,27 +51,27 @@
     {
       "id": "w-awards",
       "ok": true,
-      "count": 77
+      "count": 78
     },
     {
       "id": "w-family",
       "ok": true,
-      "count": 77
+      "count": 75
     },
     {
       "id": "w-family-chair",
       "ok": true,
-      "count": 34
+      "count": 33
     },
     {
       "id": "w-family-office",
       "ok": true,
-      "count": 57
+      "count": 56
     },
     {
       "id": "w-philanthropy",
       "ok": true,
-      "count": 71
+      "count": 77
     },
     {
       "id": "w-philanthropy-orgs",
@@ -81,7 +81,7 @@
     {
       "id": "w-invest-women",
       "ok": true,
-      "count": 78
+      "count": 79
     },
     {
       "id": "w-angels",
@@ -91,30 +91,27 @@
     {
       "id": "w-angel-groups",
       "ok": true,
-      "count": 47
+      "count": 52
     },
     {
       "id": "w-networks",
       "ok": true,
-      "count": 14
+      "count": 13
     },
     {
       "id": "w-women-wealth",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 429"
+      "ok": true,
+      "count": 50
     },
     {
       "id": "w-ref-law",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 429"
+      "ok": true,
+      "count": 100
     },
     {
       "id": "w-ref-accounting",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 429"
+      "ok": true,
+      "count": 71
     },
     {
       "id": "w-site-lawyersweekly",
@@ -123,21 +120,18 @@
     },
     {
       "id": "w-site-accountantsdaily",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 429"
+      "ok": true,
+      "count": 80
     },
     {
       "id": "w-site-ifa",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 429"
+      "ok": true,
+      "count": 55
     },
     {
       "id": "w-ref-networks",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 429"
+      "ok": true,
+      "count": 57
     },
     {
       "id": "w-site-womensagenda",
@@ -169,60 +163,60 @@
     "referral_partner": "Referral partner (law / accounting)"
   },
   "diagnostics": {
-    "articlesFetched": 1276,
-    "added": 94,
+    "articlesFetched": 1692,
+    "added": 99,
     "merged": 0,
-    "prunedByNewRules": 3,
-    "belowMinScore": 92,
+    "prunedByNewRules": 2,
+    "belowMinScore": 97,
     "dropped": {
-      "not_australian": 141,
-      "no_signal_type": 375,
-      "foreign": 55,
-      "older_than_lookback": 509,
-      "sensitive": 21,
-      "no_female_signal": 32,
+      "older_than_lookback": 739,
+      "no_signal_type": 501,
+      "not_australian": 177,
+      "foreign": 57,
+      "sensitive": 22,
+      "no_female_signal": 34,
       "about_a_man": 1
     },
     "droppedSamples": {
+      "older_than_lookback": [
+        "It's not just business, it's personal: navigating personal names in trade mark law - Clifford Chance",
+        "The Apprentice winner says she's done 'something huge' - BBC",
+        "Erdoğan replaces Turkish trade minister, forms two new ministries - Duvar English",
+        "Trump tariffs to cause ‘untold damage’, UK business groups warn - Al Jazeera",
+        "Is this Australia's oldest entrepreneur? - SMH.com.au",
+        "What U.S. tariffs look like from a Chinese trade city - Oregon Public Broadcasting - OPB",
+        "Successful Businesswoman Inspires Entrepreneurs in Tanzania - Business Fights Poverty",
+        "KZN businesswoman linked to R18 million UIF Ters claims has assets frozen - The Citizen"
+      ],
+      "no_signal_type": [
+        "Nvidia Chief Seen as Target of Chinese Spy Plot - The New York Times",
+        "Who is Alice Huang? Chinese businesswoman at centre of Nvidia spy scandal - The Times of India",
+        "Alice Huang’s links to the chip underworld - The Business Times",
+        "What will be sold at Gibraltar Trade Center 2 at the Mall of Monroe? - Monroe News",
+        "Trading across borders…Mwoonde builds her business in Oshikango - New Era",
+        "Influencer who sold Louis Vuitton and Dior fakes must pay £200,000 - The Times",
+        "Women Turn Fish Trading Into A Path To Economic Independence - Global News Network Liberia",
+        "How a personal tragedy inspired this Cork business that has sold over one million boxes of eggs - Irish Independent"
+      ],
       "not_australian": [
         "Kim Kardashian shares cheeky response after sister Kourtney sells her business for $1 billion - The Sun",
         "How Women Founders Raised A Record Amount Of Funding In 2026 - Forbes",
         "AgriFood Signals: Edonia raises funds to scale spirulina protein, AI agents for restaurants, PepsiCo does VR - AgFunderNews",
-        "I’m a female founder with a liberal arts degree and my company has raised $280 million. You don’t need a PhD to build a robotics startup - Yahoo Finance",
         "Tailevu businesswoman raises concerns over cattle theft, market access and ice plant - Fijivillage",
+        "I’m a female founder with a liberal arts degree and my company has raised $280 million. You don’t need a PhD to build a robotics startup - Yahoo Finance",
         "Lubbock-raised businesswoman shares Palestinian roots with food brand - Yahoo",
         "Aquis IPO Academy reveals inaugural 2026 cohort - businesscloud.co.uk",
         "Travel agency Yes Group launches ACE Market IPO at 18 sen per share - The Edge Malaysia"
       ],
-      "no_signal_type": [
-        "US intel isn’t sure if businesswoman spied on Nvidia for China, doesn’t mean she wasn’t a risk, sources say - CNN",
-        "Nvidia Chief, Jensen Huang, Is Seen as Target of Chinese Spy Plot - The New York Times",
-        "Alice Huang’s links to the chip underworld - The Business Times",
-        "Who is Alice Huang? Chinese businesswoman at centre of Nvidia spy scandal - The Times of India",
-        "What will be sold at Gibraltar Trade Center 2 at the Mall of Monroe? - Monroe News",
-        "Trading across borders…Mwoonde builds her business in Oshikango - New Era",
-        "Influencer who sold Louis Vuitton and Dior fakes must pay £200,000 - The Times",
-        "Women Turn Fish Trading Into A Path To Economic Independence - Global News Network Liberia"
-      ],
       "foreign": [
         "This Liverpool mum-of-four ran an Instagram counterfeit clothing trade and had over £4m deposited into her business accounts. All while claiming Universal Credit. 😡\n\nMegan Carney-Borrowman sold fake luxury items from brands like Chanel, Burberry, Hugo Boss, and Versace through social media.\n\nBetween 2019 and 2023, more than £4m was deposited into business accounts linked to the 35-year-old, with at least £750,000 transferred directly into her personal account.\n\nWhile generating those funds, Carney-Borrowman lived in a newbuild, three-storey house in Southport, drove a car with a personalised number plate, and claimed thousands in Universal Credit.\n\nThe investigation began after a dissatisfied customer sent a letter to Chanel complaining she was unable to return a bag she bought from an Instagram account.\n\nWhen officers searched her home, they found £158,000 in cash hidden in her baby's bedroom, which she claimed was her children's savings.\n\nShe also claimed an £8,000 insurance payout f - Facebook",
-        "Invest in Women Taskforce raises £140M in new funding, amid female founder investment drought - Tech.eu",
         "German female-founded startup Finches raises €2 million to bring AI early warnings to agricultural sourcing - EU-Startups",
+        "Invest in Women Taskforce raises £140M in new funding, amid female founder investment drought - Tech.eu",
         "This Finnish female founder, who left the lab for a startup, raises €10M to repair knee cartilage - Tech Funding News",
         "Female-founded AI LegalTech startup Aavalynx raises €1.75 million to bring “death to disputes” - EU-Startups",
         "Exclusive: Female-founded AI startup raises £1M to grade exams. Here’s the pitch deck - Tech Funding News",
         "‘I thought, why not run a half marathon five months post-partum with no training?’ - Award-winning businesswoman raises over £2,000 for Caithness schools - John O'Groat Journal",
         "Meet the 8 women powering India’s deeptech future; Anthropic raises a record $81.3B in IPO - YourStory.com"
-      ],
-      "older_than_lookback": [
-        "It's not just business, it's personal: navigating personal names in trade mark law - Clifford Chance",
-        "Erdoğan replaces Turkish trade minister, forms two new ministries - Duvar English",
-        "The Apprentice winner says she's done 'something huge' - BBC",
-        "Is this Australia's oldest entrepreneur? - SMH.com.au",
-        "What U.S. tariffs look like from a Chinese trade city - Oregon Public Broadcasting - OPB",
-        "Successful Businesswoman Inspires Entrepreneurs in Tanzania - Business Fights Poverty",
-        "This famous perfume entrepreneur sold her name to Estée Lauder. It's her only regret - CNBC",
-        "Main opposition asks Trade Minister to address corruption allegations - Duvar English"
       ],
       "sensitive": [
         "This female founder nearly lost her family home to probate. She just raised $5M from Emergence to fix it - Tech Funding News",
@@ -231,8 +225,8 @@
         "Jensen Huang's wife could become one of world's richest women in divorce - The Business Standard",
         "Would Lori Huang become the world’s richest woman if she divorced Jensen Huang? No, but she would be close - Nacionale",
         "Woman loses claim to home promised by dying parents - Real Estate",
-        "Mike Cannon-Brookes settles with former company secretary, in divorce dispute - AFR",
-        "Ann Clinton - View Obituary & Service Information - John Vincent Scalia Home for Funerals Inc."
+        "Ann Clinton - View Obituary & Service Information - John Vincent Scalia Home for Funerals Inc.",
+        "Janis Kaye Dvoracek Obituary Aug 26, 2026 - https://www.cremationsociety-wi.com/"
       ],
       "no_female_signal": [
         "Baillieu v Baillieu: Insider attack on Melbourne family office - AFR",
@@ -240,9 +234,9 @@
         "Kerry Stokes’ family office grows to $3.23bn thanks to unglamorous investments - SMH.com.au",
         "Navigating leadership change in a family business - Arnold Bloch Leibler",
         "Zagga reels in family office backing amid private credit turmoil - AFR",
+        "Senior exec quits Cannon-Brookes’ family office - The Australian",
         "ABL advises Melbourne Storm on landmark private equity investment - Arnold Bloch Leibler",
-        "Private credit jitters? Tell that to Zagga’s family office backers - AFR",
-        "Senior exec quits Cannon-Brookes’ family office - The Australian"
+        "Private credit jitters? Tell that to Zagga’s family office backers - AFR"
       ],
       "about_a_man": [
         "Felix Lee tries to dodge his billionaire family’s long shadow - AFR"
@@ -252,30 +246,30 @@
       "w-founder-exit": {
         "kept": 0,
         "samples": [
+          "[no_signal_type] Nvidia Chief Seen as Target of Chinese Spy Plot - The New York Times",
           "[not_australian] Kim Kardashian shares cheeky response after sister Kourtney sells her business for $1 billion - The Sun",
-          "[no_signal_type] US intel isn’t sure if businesswoman spied on Nvidia for China, doesn’t mean she wasn’t a risk, sources say - CNN",
-          "[no_signal_type] Nvidia Chief, Jensen Huang, Is Seen as Target of Chinese Spy Plot - The New York Times",
           "[foreign] This Liverpool mum-of-four ran an Instagram counterfeit clothing trade and had over £4m deposited into her business accounts. All while claiming Universal Credit. 😡\n\nMegan Carney-Borrowman sold fake luxury items from brands like Chanel, Burberry, Hugo Boss, and Versace through social media.\n\nBetween 2019 and 2023, more than £4m was deposited into business accounts linked to the 35-year-old, with at least £750,000 transferred directly into her personal account.\n\nWhile generating those funds, Carney-Borrowman lived in a newbuild, three-storey house in Southport, drove a car with a personalised number plate, and claimed thousands in Universal Credit.\n\nThe investigation began after a dissatisfied customer sent a letter to Chanel complaining she was unable to return a bag she bought from an Instagram account.\n\nWhen officers searched her home, they found £158,000 in cash hidden in her baby's bedroom, which she claimed was her children's savings.\n\nShe also claimed an £8,000 insurance payout f - Facebook",
+          "[no_signal_type] Who is Alice Huang? Chinese businesswoman at centre of Nvidia spy scandal - The Times of India",
           "[no_signal_type] Alice Huang’s links to the chip underworld - The Business Times"
         ],
+        "older_than_lookback": 46,
+        "no_signal_type": 9,
         "not_australian": 1,
-        "no_signal_type": 10,
-        "foreign": 1,
-        "older_than_lookback": 43
+        "foreign": 1
       },
       "w-founder-raise": {
         "kept": 0,
         "samples": [
           "[not_australian] How Women Founders Raised A Record Amount Of Funding In 2026 - Forbes",
-          "[no_signal_type] 'Committed to making changes': Wayne Brown responds to latest conduct allegation - NZ Herald",
-          "[foreign] Invest in Women Taskforce raises £140M in new funding, amid female founder investment drought - Tech.eu",
           "[foreign] German female-founded startup Finches raises €2 million to bring AI early warnings to agricultural sourcing - EU-Startups",
+          "[foreign] Invest in Women Taskforce raises £140M in new funding, amid female founder investment drought - Tech.eu",
+          "[no_signal_type] 'Committed to making changes': Wayne Brown responds to latest conduct allegation - NZ Herald",
           "[not_australian] AgriFood Signals: Edonia raises funds to scale spirulina protein, AI agents for restaurants, PepsiCo does VR - AgFunderNews"
         ],
         "not_australian": 5,
-        "no_signal_type": 2,
         "foreign": 6,
-        "older_than_lookback": 85,
+        "no_signal_type": 2,
+        "older_than_lookback": 83,
         "sensitive": 1
       },
       "w-founder-ipo": {
@@ -288,9 +282,9 @@
           "[foreign] Anthropic co-founder Daniela Amodei becomes richest self-made woman in America - Georgia Today"
         ],
         "not_australian": 3,
-        "older_than_lookback": 66,
+        "older_than_lookback": 65,
         "foreign": 3,
-        "no_signal_type": 4
+        "no_signal_type": 5
       },
       "w-founder-pe": {
         "kept": 0,
@@ -298,12 +292,12 @@
           "[no_signal_type] Reese Witherspoon Is Buying Back Hello Sunshine 5 Years After Its $900 Million Deal - Inc.com",
           "[not_australian] In 2021, Reese Witherspoon sold a majority stake in Hello Sunshine at a $900 million valuation; five year - The Times of India",
           "[no_signal_type] Winston Taylor advises Blume Equity on investment in AI-powered fleet intelligence platform CameraMatics - Winston Taylor",
-          "[not_australian] Meet venture capital’s 2026 Women of Influence - PEI Private Equity",
-          "[no_signal_type] Her Startup opens second cohort for African women founders - Africa Business Communities"
+          "[no_signal_type] Her Startup opens second cohort for African women founders - Africa Business Communities",
+          "[not_australian] \"I got my first job at 18\" — Billionaire Businesswoman Adesuwa Okunbo Rhodes - GistReel"
         ],
         "no_signal_type": 3,
-        "older_than_lookback": 71,
-        "not_australian": 3
+        "older_than_lookback": 70,
+        "not_australian": 2
       },
       "w-site-startupdaily": {
         "kept": 0,
@@ -314,7 +308,7 @@
           "[no_signal_type] Backing women is not about the pipeline – it’s about the pipes - Startup Daily",
           "[no_signal_type] Innovation Victoria's startup fund has a bumper $166 million return as it faces the axe after the state election - Startup Daily"
         ],
-        "older_than_lookback": 4,
+        "older_than_lookback": 2,
         "no_signal_type": 18,
         "foreign": 1,
         "sensitive": 2
@@ -322,13 +316,13 @@
       "w-site-smartcompany": {
         "kept": 0,
         "samples": [
-          "[no_signal_type] Businesses We Love: Madebox founder Samantha Finnegan on why gifting is a missed branding opportunity - SmartCompany",
           "[no_signal_type] 30. Sunny Balcony - SmartCompany",
           "[no_signal_type] Small retailers seek answers from Australia Post over customer data breach - SmartCompany",
-          "[no_signal_type] By appointment only: How fashion labels are rethinking the traditional shopfront - SmartCompany",
-          "[no_signal_type] ‘Have to be a rocket scientist’: Red tape frustrates SMEs in Australia’s best state to run a business - SmartCompany"
+          "[no_signal_type] ‘Have to be a rocket scientist’: Red tape frustrates SMEs in Australia’s best state to run a business - SmartCompany",
+          "[no_signal_type] Alice Anderson Fund scores $10 million funding boost - SmartCompany",
+          "[no_signal_type] Regional SA businesses lose workers and contracts amid housing shortages - SmartCompany"
         ],
-        "no_signal_type": 22
+        "no_signal_type": 21
       },
       "w-site-capitalbrief": {
         "kept": 0,
@@ -352,18 +346,18 @@
         ],
         "no_signal_type": 5,
         "older_than_lookback": 22,
-        "foreign": 27,
-        "not_australian": 38,
+        "foreign": 25,
+        "not_australian": 40,
         "sensitive": 2
       },
       "w-site-forbes": {
         "kept": 0,
         "samples": [
           "[no_signal_type] More Nvidia chips found at Chinese companies tied to Alice Huang, report says - Forbes Australia",
+          "[no_signal_type] Dilan Gomih - Forbes Australia",
           "[no_signal_type] How Alexandra Murray built Be Seen Socials by 21 - Forbes Australia",
           "[no_signal_type] Jane Goodall’s lasting lessons for our planet - Forbes Australia",
-          "[no_signal_type] Forbes Australia’s 30 Under 30 2026: Meet This Year’s Class - Forbes Australia",
-          "[no_signal_type] Dolly Parton’s life at 80 taught women to live fully at every age - Forbes Australia"
+          "[no_signal_type] OpenAI reportedly fires 3 researchers over allegedly mishandling confidential information - Forbes Australia"
         ],
         "no_signal_type": 25
       },
@@ -376,7 +370,7 @@
           "[not_australian] Women of Influence 2026: L-P - PEI Private Equity",
           "[no_signal_type] Chapel Hill Media Group CEO Aubrey Williams Awarded ‘Businesswoman of the Year’ - Chapelboro.com"
         ],
-        "no_signal_type": 75,
+        "no_signal_type": 76,
         "not_australian": 2
       },
       "w-family": {
@@ -389,7 +383,7 @@
           "[no_signal_type] Jacqueline Donoghue: A life of courage, compassion and achievement - Gunnedah Times"
         ],
         "not_australian": 3,
-        "older_than_lookback": 65,
+        "older_than_lookback": 63,
         "no_signal_type": 4,
         "foreign": 1,
         "sensitive": 1
@@ -398,12 +392,12 @@
         "kept": 0,
         "samples": [
           "[no_signal_type] Kudu Investment Management Announces Executive Appointments - TradingView",
-          "[no_signal_type] Making it official: Adelaide’s largest hotel debuts - www.hotelmanagement.com.au",
           "[no_signal_type] Pearl Expeditions celebrates its first anniversary as demand grows - travelweekly.com.au",
+          "[no_signal_type] Making it official: Adelaide’s largest hotel debuts - www.hotelmanagement.com.au",
           "[no_signal_type] Kudu Investment Management Names Chris Shin As CEO And Susannah Apuzzo As COO - Pulse 2.0"
         ],
         "no_signal_type": 4,
-        "older_than_lookback": 30
+        "older_than_lookback": 29
       },
       "w-family-office": {
         "kept": 0,
@@ -416,8 +410,7 @@
         ],
         "no_female_signal": 20,
         "no_signal_type": 32,
-        "about_a_man": 1,
-        "sensitive": 1
+        "about_a_man": 1
       },
       "w-philanthropy": {
         "kept": 0,
@@ -425,12 +418,12 @@
           "[no_signal_type] Gina’s heartfelt gift to pensioners and vets this Christmas - The West Australian",
           "[no_signal_type] ‘I feel free’: Why Emma and her family have holidayed in the same place for generations - The Age",
           "[no_signal_type] ‘I feel free’: Why Emma and her family have holidayed in the same place for generations - SMH.com.au",
-          "[no_signal_type] ‘Forever in our hearts’: Jockey Izzy Neale’s final gift after fatal racing fall - News24",
-          "[no_signal_type] Ren Barlow to Rewrite the Score in new podcast - RadioInfo Australia"
+          "[no_signal_type] The major overhaul set to bring ‘a little bit of New York and London’ to a neglected Freo icon - WAtoday",
+          "[no_signal_type] ‘Forever in our hearts’: Jockey Izzy Neale’s final gift after fatal racing fall - News24"
         ],
-        "no_signal_type": 9,
-        "older_than_lookback": 58,
-        "not_australian": 3
+        "no_signal_type": 11,
+        "older_than_lookback": 62,
+        "not_australian": 4
       },
       "w-philanthropy-orgs": {
         "kept": 0,
@@ -443,19 +436,19 @@
         ],
         "no_female_signal": 6,
         "no_signal_type": 24,
-        "not_australian": 12,
-        "sensitive": 4
+        "not_australian": 11,
+        "sensitive": 5
       },
       "w-invest-women": {
         "kept": 1,
         "samples": [
           "[not_australian] New guidance on applying a child perspective within gender lens investing (2X Criteria) - Unicef",
+          "[not_australian] Why investing in women’s education pays off - World Economic Forum",
           "[not_australian] Breakthrough Event Session – Beyond recognition: Investing in women as food system leaders - Food and Agriculture Organization",
           "[not_australian] UN Women calls for stronger gender-lens investment through gender bonds in Asia and the Pacific - UN Women Asia and the Pacific",
-          "[not_australian] The business case for investing in women? New evidence on how 2X qualification is giving funds an edge - New Private Markets",
-          "[not_australian] Investing in Women Powers Climate Resilience, Spurs Local Economic Growth in the Philippines - United Nations Sustainable Development Group"
+          "[not_australian] The business case for investing in women? New evidence on how 2X qualification is giving funds an edge - New Private Markets"
         ],
-        "not_australian": 58,
+        "not_australian": 59,
         "foreign": 12,
         "sensitive": 1,
         "no_signal_type": 1
@@ -471,44 +464,115 @@
         "not_australian": 1
       },
       "w-angel-groups": {
-        "kept": 1,
+        "kept": 2,
         "samples": [
           "[no_female_signal] VC fund backed by Zampatti and Forrest families looks to raise $50m - AFR",
           "[not_australian] The Next Giant Leap: Women and the Future of Spaceflight - Women’s Media Center",
           "[no_signal_type] Melbourne startup Elita doubles down on dog longevity - Capital Brief",
-          "[no_signal_type] Yuen dominates dirt meeting with treble as Wong and Ting break through - South China Morning Post",
+          "[no_signal_type] Canine health startup gets $1.9 million treat - Startup Daily",
           "[no_signal_type] 'A giant leap forward': Nasa launches powerful new space telescope - BBC"
         ],
         "no_female_signal": 2,
         "not_australian": 6,
-        "no_signal_type": 35,
-        "foreign": 1,
+        "no_signal_type": 38,
+        "foreign": 2,
         "sensitive": 2
       },
       "w-networks": {
-        "kept": 3,
+        "kept": 4,
         "samples": [
-          "[not_australian] Women in Super puts data at the heart of retirement equity push - Investment Magazine",
+          "[not_australian] Where the retirement system falls short for women - Investment Magazine",
           "[no_signal_type] CEW urges ASX to set gender diversity goal for boards - Financial Newswire",
           "[no_signal_type] ASX urged to set 40:40:20 board gender benchmark - InvestorDaily",
-          "[not_australian] Where the retirement system falls short for women - Investment Magazine",
+          "[no_signal_type] Watch Australia's Gender Pay Gap Could Persist for Decades - Bloomberg.com",
           "[not_australian] Zim Women in Super Six - Herald.co.zw"
         ],
+        "not_australian": 5,
+        "no_signal_type": 4
+      },
+      "w-women-wealth": {
+        "kept": 1,
+        "samples": [],
+        "older_than_lookback": 47
+      },
+      "w-ref-law": {
+        "kept": 0,
+        "samples": [
+          "[no_signal_type] Law firm to investigate Uber sexual misconduct complaints - Drive",
+          "[no_signal_type] How to recognise the warning signs of domestic abuse - Gold Coast Bulletin",
+          "[no_signal_type] Swans allegations ‘disgusting’: lawyer - The Nightly",
+          "[not_australian] Supreme Court Directs States To Provide Exclusive Bar Rooms, Washrooms For Women Lawyers In All District Courts - The Bar Bulletin",
+          "[not_australian] Second girl who argued for women’s rights in viral 1970s clip became top lawyer - The Independent"
+        ],
+        "no_signal_type": 5,
+        "older_than_lookback": 66,
+        "not_australian": 23,
+        "foreign": 3,
+        "sensitive": 1
+      },
+      "w-ref-accounting": {
+        "kept": 0,
+        "samples": [
+          "[not_australian] ASB Awards celebrate changing role of Scottish women in business - Edinburgh Chamber of Commerce",
+          "[not_australian] Women accountants push for greater leadership opportunities - Punch Newspapers",
+          "[not_australian] Time for women to shift savings from dabba to demat: Rachana Ranade - Business Standard",
+          "[not_australian] AWCA looks to keep more women in the profession and move them into leadership - Mail & Guardian",
+          "[no_signal_type] Autumn Budget 2026: Government support for businesses - TaxAssist Accountants"
+        ],
+        "older_than_lookback": 62,
         "not_australian": 6,
-        "no_signal_type": 5
+        "no_signal_type": 1
       },
       "w-site-lawyersweekly": {
         "kept": 3,
         "samples": [
           "[no_signal_type] Redefining Family Law: How Samantha Lewis Is Building a Fully Remote Firm with a Culture of Giving - Lawyers Weekly",
-          "[no_signal_type] Contract review in 15 minutes: What a lawyer still has to catch - Lawyers Weekly",
           "[no_signal_type] Q&A: Lana White, Boudica Criminal Law - Lawyers Weekly",
           "[no_signal_type] Q&A: Taz Dunstan, Ponsonby Chambers - Lawyers Weekly",
-          "[no_signal_type] Cultivate a mindset of continuous learning - Lawyers Weekly"
+          "[no_signal_type] Cultivate a mindset of continuous learning - Lawyers Weekly",
+          "[no_signal_type] How motherhood inspired a more inclusive boutique law firm - Lawyers Weekly"
         ],
         "no_signal_type": 64,
-        "older_than_lookback": 19,
-        "sensitive": 4
+        "older_than_lookback": 18,
+        "sensitive": 4,
+        "no_female_signal": 1
+      },
+      "w-site-accountantsdaily": {
+        "kept": 0,
+        "samples": [
+          "[no_signal_type] Q&A: WLM Accounting - Accountants Daily",
+          "[no_signal_type] Keryn Stack | Accounts All Sorted – More Than Bookkeeping – A Partner in Business Success - Accountants Daily",
+          "[no_signal_type] Moved abroad? Nika Widanage on what Australia can still tax - Accountants Daily",
+          "[no_signal_type] QC Accountants appoints new partner - Accountants Daily",
+          "[no_signal_type] What’s a leading finance team doing with AI that you’re not? - Accountants Daily"
+        ],
+        "no_signal_type": 69,
+        "no_female_signal": 1,
+        "older_than_lookback": 2
+      },
+      "w-site-ifa": {
+        "kept": 2,
+        "samples": [
+          "[no_signal_type] The $3.2 trillion wealth transfer begins with trust - Money Management",
+          "[no_signal_type] CALI unveils 2026 ReCALIbrate recipients - ifa",
+          "[no_signal_type] ASX Investor Study reveals opportunities for advisers - Money Management",
+          "[no_signal_type] Why cybersecurity is top of the menu of concerns - ifa",
+          "[no_signal_type] ETF knowledge gap leaves many Aussies hesitant to start investing - InvestorDaily"
+        ],
+        "no_signal_type": 47,
+        "older_than_lookback": 5
+      },
+      "w-ref-networks": {
+        "kept": 0,
+        "samples": [
+          "[not_australian] AI 'will liberate women in law', event on practice note hears - The Law Society Gazette",
+          "[not_australian] Future Faces member recognised with inspirational women in law award - Greater Birmingham Chambers of Commerce",
+          "[not_australian] Florida association marks two years of advancing women in law enforcement - Caribbean National Weekly",
+          "[not_australian] Illinois State Police Host 'Career Pathway' Event For Women In Law Enforcement - Patch",
+          "[not_australian] Hon. Madam Justice Cornelius Thorne Addresses Gender-Sensitive Adjudication at Women in Law Event - TCI SUN Newspaper"
+        ],
+        "not_australian": 6,
+        "older_than_lookback": 51
       },
       "w-site-womensagenda": {
         "kept": 84,
@@ -855,7 +919,7 @@
         "also women investing initiative (+5)",
         "clearly about a woman (+7)",
         "Australian signal 1/3 (+3)",
-        "recent (23d ago, +4)",
+        "recent (24d ago, +4)",
         "2 articles (+2)"
       ]
     },
@@ -960,7 +1024,7 @@
         "~A$70m mentioned (+12)",
         "clearly about a woman (+4)",
         "Australian signal 1/3 (+3)",
-        "recent (16d ago, +4)"
+        "recent (17d ago, +4)"
       ]
     },
     {
@@ -1098,7 +1162,7 @@
         "Women investing initiative (+28)",
         "clearly about a woman (+4)",
         "Australian signal 3/3 (+10)",
-        "recent (3d ago, +8)",
+        "recent (4d ago, +8)",
         "2 articles (+2)"
       ]
     },
@@ -1652,7 +1716,7 @@
         "Referral partner (law / accounting) (+26)",
         "clearly about a woman (+4)",
         "Australian signal 1/3 (+3)",
-        "recent (3d ago, +8)",
+        "recent (4d ago, +8)",
         "2 articles (+2)"
       ]
     },
@@ -2120,7 +2184,7 @@
         "signal type inferred from the search, not the headline (−15)",
         "named person in headline (+6)",
         "Australian signal 2/3 (+7)",
-        "recent (12d ago, +4)"
+        "recent (13d ago, +4)"
       ]
     },
     {
@@ -2259,7 +2323,7 @@
         "Women investing initiative (+28)",
         "clearly about a woman (+4)",
         "Australian signal 1/3 (+3)",
-        "recent (9d ago, +4)"
+        "recent (10d ago, +4)"
       ]
     },
     {
@@ -2630,7 +2694,7 @@
         "Referral partner (law / accounting) (+26)",
         "clearly about a woman (+4)",
         "Australian signal 1/3 (+3)",
-        "recent (9d ago, +4)"
+        "recent (10d ago, +4)"
       ]
     },
     {
@@ -2664,7 +2728,7 @@
         "Referral partner (law / accounting) (+26)",
         "clearly about a woman (+4)",
         "Australian signal 1/3 (+3)",
-        "recent (25d ago, +4)"
+        "recent (26d ago, +4)"
       ]
     },
     {
@@ -2946,7 +3010,7 @@
         "signal type inferred from the search, not the headline (−15)",
         "named person in headline (+6)",
         "Australian signal 1/3 (+3)",
-        "recent (19d ago, +4)"
+        "recent (20d ago, +4)"
       ]
     },
     {
@@ -3256,7 +3320,7 @@
         "signal type inferred from the search, not the headline (−15)",
         "named person in headline (+6)",
         "Australian signal 2/3 (+7)",
-        "recent (9d ago, +4)"
+        "recent (10d ago, +4)"
       ]
     },
     {
@@ -3291,7 +3355,7 @@
         "clearly about a woman (+10)",
         "signal type inferred from the search, not the headline (−15)",
         "Australian signal 2/3 (+7)",
-        "recent (26d ago, +4)"
+        "recent (27d ago, +4)"
       ]
     },
     {
@@ -4023,7 +4087,7 @@
         "clearly about a woman (+7)",
         "signal type inferred from the search, not the headline (−15)",
         "Australian signal 2/3 (+7)",
-        "recent (28d ago, +4)"
+        "recent (29d ago, +4)"
       ]
     },
     {
@@ -4071,7 +4135,7 @@
       "femaleFromSearch": false,
       "auConfidence": 1,
       "headline": "Dr Tracy Westerman is building a new generation of First Nations psychologists to help save young lives",
-      "firstSeen": "2026-12-25T23:30:24.602Z",
+      "firstSeen": "2026-12-26T22:56:03.543Z",
       "articles": [
         {
           "title": "Dr Tracy Westerman is building a new generation of First Nations psychologists to help save young lives",
@@ -4089,7 +4153,7 @@
         "signal type inferred from the search, not the headline (−15)",
         "named person in headline (+6)",
         "Australian signal 1/3 (+3)",
-        "recent (17d ago, +4)"
+        "recent (18d ago, +4)"
       ]
     },
     {
@@ -4142,7 +4206,7 @@
       "femaleFromSearch": false,
       "auConfidence": 2,
       "headline": "Professor Fiona Coulson to lead Charles Darwin University as Vice-Chancellor and President",
-      "firstSeen": "2026-12-25T23:30:24.602Z",
+      "firstSeen": "2026-12-26T22:56:03.543Z",
       "articles": [
         {
           "title": "Professor Fiona Coulson to lead Charles Darwin University as Vice-Chancellor and President",
